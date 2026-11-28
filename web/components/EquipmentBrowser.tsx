@@ -135,7 +135,7 @@ export default function EquipmentBrowser({ instruments, asOf, method }: { instru
           <span className="flex items-center gap-1"><span className="w-px h-3 bg-neutral-900" /> today ({asOf})</span>
         </div>
         <div className="mt-3">
-          <div className="grid sm:grid-cols-[13rem_1fr] gap-x-3">
+          <div className="grid sm:grid-cols-[15rem_1fr] gap-x-3">
             <div className="hidden sm:block" />
             <div className="relative h-5 text-[10px] text-neutral-500">
               {tk.map((t) => <span key={t.t} className="absolute -translate-x-1/2 whitespace-nowrap" style={{ left: pct(t.t) }}>{t.label}</span>)}
@@ -146,13 +146,14 @@ export default function EquipmentBrowser({ instruments, asOf, method }: { instru
             {timeline.map((i) => (
               <li key={i.id}>
                 <button onClick={() => choose(i.id)}
-                        className={`w-full text-left grid sm:grid-cols-[13rem_1fr] gap-x-3 gap-y-1 items-center py-2 px-1 rounded ${sel === i.id ? "bg-neutral-100" : "hover:bg-neutral-50"}`}>
-                  <span className="flex items-center justify-between gap-2 min-w-0">
-                    <span className="min-w-0">
+                        className={`w-full text-left grid sm:grid-cols-[15rem_1fr] gap-x-3 gap-y-1 items-center py-2 px-1 rounded ${sel === i.id ? "bg-neutral-100" : "hover:bg-neutral-50"}`}>
+                  <span className="min-w-0">
+                    <span className="flex items-center justify-between gap-2">
                       <span className="text-sm font-medium tabular-nums">{i.id}</span>
-                      <span className="block text-xs text-neutral-500 truncate">{i.name}</span>
+                      <StatusPill i={i} />
                     </span>
-                    <StatusPill i={i} />
+                    {/* full name, wrapping instead of being cut off */}
+                    <span className="block text-xs text-neutral-500 leading-snug break-words mt-0.5">{i.name}</span>
                   </span>
                   {i.status === "not_required"
                     ? <span className="text-xs text-neutral-400">No calibration required per register</span>
@@ -177,7 +178,7 @@ export default function EquipmentBrowser({ instruments, asOf, method }: { instru
                   <span className="flex-1 min-w-0">
                     <span className="flex flex-wrap items-baseline gap-x-2">
                       <span className="font-medium text-sm">{i.id}</span>
-                      <span className="text-xs text-neutral-500 truncate">{i.name}</span>
+                      <span className="text-xs text-neutral-500 break-words">{i.name}</span>
                     </span>
                     <span className="block text-xs text-neutral-700 mt-0.5">{i.why}</span>
                   </span>
