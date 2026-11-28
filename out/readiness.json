@@ -1,0 +1,1120 @@
+{
+ "as_of": "2026-11-28",
+ "ai_estimated_pct": 44.6,
+ "human_verified_pct": 0.0,
+ "method": "Met=1, Partly=0.5, Missing=0 averaged over clauses 4.1-10.3. AI-estimated only; a quality professional must confirm each clause.",
+ "clauses": [
+  {
+   "id": "4.1",
+   "title": "Understanding the organization and its context",
+   "summary": "Know the internal and external issues that affect the business.",
+   "status": "Partly",
+   "why": "Only described in the draft manual (QM-001_Quality_Manual_v0-3_DRAFT.docx); no records yet.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 4.1"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "4.2",
+   "title": "Needs and expectations of interested parties",
+   "summary": "Know who has a stake in quality (customers, regulators) and what they need.",
+   "status": "Partly",
+   "why": "Only described in the draft manual (QM-001_Quality_Manual_v0-3_DRAFT.docx); no records yet.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 4.2"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "4.3",
+   "title": "Scope of the QMS",
+   "summary": "State what the QMS covers and justify any exclusion.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 4.3"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [
+    "F-017"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "4.4",
+   "title": "QMS and its processes",
+   "summary": "Define the processes, their order and how they interact.",
+   "status": "Met",
+   "why": "Evidence found and no open findings (AI estimate; confirm by sampling).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 4.4"
+    },
+    {
+     "path": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "category": "Register",
+     "subtype": "Approved supplier list"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-02_Internal_Audit_DRAFT_v0-1.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-04_Nonconformity_and_Corrective_Action_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-05_Purchasing_and_Supplier_Evaluation_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-06_Receiving_Inspection_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-07_Calibration_Control_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-08_Training_and_Competence_DRAFT.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-10_Production_Control_and_Traceability_DRAFT.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-11_Welding_Control_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-12_Final_Inspection_and_Release_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Procedures/Welding/WPDS-07_Rev2.pdf",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    }
+   ],
+   "evidence_count": 16,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "5.1",
+   "title": "Leadership and commitment",
+   "summary": "Top management visibly leads and resources the QMS.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 5.1"
+    },
+    {
+     "path": "06_Quality/Manual/Quality_Policy_signed_2025.pdf",
+     "category": "Policy",
+     "subtype": "Quality policy"
+    },
+    {
+     "path": "06_Quality/Records/Mgmt_Review/MR_Agenda_June2026.docx",
+     "category": "Record",
+     "subtype": "Management review"
+    }
+   ],
+   "evidence_count": 2,
+   "findings": [
+    "F-014",
+    "F-019"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "5.2",
+   "title": "Quality policy",
+   "summary": "A quality policy exists, is approved and communicated.",
+   "status": "Met",
+   "why": "Evidence found and no open findings (AI estimate; confirm by sampling).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 5.2"
+    },
+    {
+     "path": "06_Quality/Manual/Quality_Policy_signed_2025.pdf",
+     "category": "Policy",
+     "subtype": "Quality policy"
+    }
+   ],
+   "evidence_count": 1,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "5.3",
+   "title": "Roles, responsibilities and authorities",
+   "summary": "Roles and authorities for quality are assigned.",
+   "status": "Met",
+   "why": "Evidence found and no open findings (AI estimate; confirm by sampling).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 5.3"
+    },
+    {
+     "path": "01_Company/Profile/Org_Chart_Nov2026.pdf",
+     "category": "Company",
+     "subtype": "Company profile"
+    }
+   ],
+   "evidence_count": 1,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "6.1",
+   "title": "Actions to address risks and opportunities",
+   "summary": "Risks and opportunities are identified, rated and acted on.",
+   "status": "Partly",
+   "why": "Only described in the draft manual (QM-001_Quality_Manual_v0-3_DRAFT.docx); no records yet.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 6.1"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "6.2",
+   "title": "Quality objectives and planning",
+   "summary": "Measurable quality objectives with plans and tracking.",
+   "status": "Partly",
+   "why": "Evidence exists, but 3 open finding(s) (0 major).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 6.2"
+    },
+    {
+     "path": "06_Quality/Manual/Quality_Objectives_2025.xlsx",
+     "category": "Register",
+     "subtype": "Quality objectives"
+    }
+   ],
+   "evidence_count": 1,
+   "findings": [
+    "F-032",
+    "F-033",
+    "F-034"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "6.3",
+   "title": "Planning of changes",
+   "summary": "Changes to the QMS are planned.",
+   "status": "Partly",
+   "why": "Only described in the draft manual (QM-001_Quality_Manual_v0-3_DRAFT.docx); no records yet.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 6.3"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "7.1",
+   "title": "Resources",
+   "summary": "People, equipment and environment are adequate.",
+   "status": "Met",
+   "why": "Evidence found and no open findings (AI estimate; confirm by sampling).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 7.1"
+    },
+    {
+     "path": "01_Company/Equipment/equipment_list_2024_v2.xlsx",
+     "category": "Register",
+     "subtype": "Equipment list"
+    },
+    {
+     "path": "01_Company/Equipment/Equipment_List_2026.xlsx",
+     "category": "Register",
+     "subtype": "Equipment list"
+    },
+    {
+     "path": "99_Misc/Copy_of_Equipment_List_2026.xlsx",
+     "category": "Register",
+     "subtype": "Equipment list"
+    }
+   ],
+   "evidence_count": 3,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "7.1.5",
+   "title": "Monitoring and measuring resources",
+   "summary": "Measuring equipment is calibrated, identified and protected.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 7.1.5"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-07_Calibration_Control_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "category": "Register",
+     "subtype": "Calibration register"
+    },
+    {
+     "path": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-002.pdf",
+     "category": "Certificate",
+     "subtype": "Calibration"
+    },
+    {
+     "path": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-004.pdf",
+     "category": "Certificate",
+     "subtype": "Calibration"
+    },
+    {
+     "path": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-010.pdf",
+     "category": "Certificate",
+     "subtype": "Calibration"
+    }
+   ],
+   "evidence_count": 5,
+   "findings": [
+    "F-001",
+    "F-002",
+    "F-003",
+    "F-004",
+    "F-005",
+    "F-006",
+    "F-007",
+    "F-008",
+    "F-009"
+   ],
+   "supported": [
+    "V-001",
+    "V-002",
+    "V-003",
+    "V-006"
+   ],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "7.2",
+   "title": "Competence",
+   "summary": "People are competent, with training records.",
+   "status": "Partly",
+   "why": "Evidence exists, but 6 open finding(s) (1 major).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 7.2"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-08_Training_and_Competence_DRAFT.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Records/Training/Orientation_Checklist_HFortin_2023.pdf",
+     "category": "Record",
+     "subtype": "Training"
+    },
+    {
+     "path": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "category": "Register",
+     "subtype": "Training matrix"
+    }
+   ],
+   "evidence_count": 3,
+   "findings": [
+    "F-024",
+    "F-037",
+    "F-038",
+    "F-039",
+    "F-040",
+    "F-045"
+   ],
+   "supported": [
+    "V-007",
+    "V-008"
+   ],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "7.3",
+   "title": "Awareness",
+   "summary": "People know the policy, objectives and their part in quality.",
+   "status": "Partly",
+   "why": "Evidence exists, but 1 open finding(s) (0 major).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 7.3"
+    },
+    {
+     "path": "06_Quality/Records/Training/Orientation_Checklist_HFortin_2023.pdf",
+     "category": "Record",
+     "subtype": "Training"
+    }
+   ],
+   "evidence_count": 1,
+   "findings": [
+    "F-037"
+   ],
+   "supported": [
+    "V-007",
+    "V-008"
+   ],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "7.4",
+   "title": "Communication",
+   "summary": "What is communicated, to whom and when.",
+   "status": "Partly",
+   "why": "Only described in the draft manual (QM-001_Quality_Manual_v0-3_DRAFT.docx); no records yet.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 7.4"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "7.5",
+   "title": "Documented information",
+   "summary": "Documents are controlled (approved, versioned) and records kept.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 7.5"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    }
+   ],
+   "evidence_count": 1,
+   "findings": [
+    "F-007",
+    "F-008",
+    "F-015",
+    "F-016",
+    "F-026",
+    "F-027",
+    "F-028",
+    "F-029",
+    "F-030",
+    "F-041",
+    "F-042",
+    "F-043"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "8.1",
+   "title": "Operational planning and control",
+   "summary": "Operations are planned (routings, criteria).",
+   "status": "Met",
+   "why": "Evidence found and no open findings (AI estimate; confirm by sampling).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 8.1"
+    },
+    {
+     "path": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "category": "Engineering",
+     "subtype": "Routing"
+    },
+    {
+     "path": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+     "category": "Record",
+     "subtype": "Job traveller"
+    }
+   ],
+   "evidence_count": 2,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "8.2",
+   "title": "Requirements for products and services",
+   "summary": "Customer requirements are reviewed before accepting orders.",
+   "status": "Met",
+   "why": "Evidence found and no open findings (AI estimate; confirm by sampling).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 8.2"
+    },
+    {
+     "path": "01_Company/Prequal_Certs/Harrowgate_Contractor_Prequal_Form_2026.pdf",
+     "category": "Company",
+     "subtype": "Company profile"
+    },
+    {
+     "path": "02_Sales/Brennick/Q-25-112_Quote_AMB-240.pdf",
+     "category": "Quote",
+     "subtype": "Quote / pricing"
+    },
+    {
+     "path": "02_Sales/Quotes/AMB_Price_List_2026.xlsx",
+     "category": "Quote",
+     "subtype": "Quote / pricing"
+    },
+    {
+     "path": "02_Sales/Quotes/Q-26-044_misc_customer_weldment.pdf",
+     "category": "Quote",
+     "subtype": "Quote / pricing"
+    },
+    {
+     "path": "02_Sales/Sales_Pipeline_2026.xlsx",
+     "category": "Quote",
+     "subtype": "Quote / pricing"
+    },
+    {
+     "path": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "category": "Log",
+     "subtype": "Log"
+    },
+    {
+     "path": "04_Engineering/BOMs/AMB_Series_Costing_2026.xlsx",
+     "category": "Quote",
+     "subtype": "Quote / pricing"
+    },
+    {
+     "path": "06_Quality/ISO_Project/Ashcombe_Certification_Quote_2026-11.pdf",
+     "category": "Quote",
+     "subtype": "Quote / pricing"
+    }
+   ],
+   "evidence_count": 8,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "8.3",
+   "title": "Design and development",
+   "summary": "Design is controlled if the company designs products.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 8.3"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [
+    "F-017"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "8.4",
+   "title": "Control of externally provided processes, products and services",
+   "summary": "Suppliers are evaluated, approved and monitored.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 8.4"
+    },
+    {
+     "path": "02_Sales/Harrowgate/Harrowgate_Supplier_Scorecard_Q3-2026.xlsx",
+     "category": "Record",
+     "subtype": "Supplier evaluation"
+    },
+    {
+     "path": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "category": "Register",
+     "subtype": "Approved supplier list"
+    },
+    {
+     "path": "03_Purchasing/AP/vendor_master_export.csv",
+     "category": "Register",
+     "subtype": "System export"
+    },
+    {
+     "path": "03_Purchasing/Bayline/Bayline_Supplier_Declaration_May2026.pdf",
+     "category": "Record",
+     "subtype": "Supplier evaluation"
+    },
+    {
+     "path": "03_Purchasing/Valdora/Valdora_Supplier_Questionnaire.docx",
+     "category": "Record",
+     "subtype": "Supplier evaluation"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-05_Purchasing_and_Supplier_Evaluation_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "category": "Report",
+     "subtype": "Audit / assessment / inspection"
+    },
+    {
+     "path": "06_Quality/Records/Supplier_Eval/Supplier_Eval_Valdora_2025.pdf",
+     "category": "Record",
+     "subtype": "Supplier evaluation"
+    }
+   ],
+   "evidence_count": 8,
+   "findings": [
+    "F-021",
+    "F-022",
+    "F-023",
+    "F-035",
+    "F-036",
+    "F-044"
+   ],
+   "supported": [
+    "V-004",
+    "V-005"
+   ],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "8.5",
+   "title": "Production and service provision",
+   "summary": "Production runs under controlled conditions.",
+   "status": "Met",
+   "why": "Evidence found and no open findings (AI estimate; confirm by sampling).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 8.5"
+    },
+    {
+     "path": "03_Purchasing/AP/AP_Invoice_Register_2026.xlsx",
+     "category": "Log",
+     "subtype": "Log"
+    },
+    {
+     "path": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "category": "Log",
+     "subtype": "Log"
+    },
+    {
+     "path": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "category": "Engineering",
+     "subtype": "Routing"
+    },
+    {
+     "path": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-002.pdf",
+     "category": "Certificate",
+     "subtype": "Calibration"
+    },
+    {
+     "path": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-004.pdf",
+     "category": "Certificate",
+     "subtype": "Calibration"
+    },
+    {
+     "path": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-010.pdf",
+     "category": "Certificate",
+     "subtype": "Calibration"
+    },
+    {
+     "path": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+     "category": "Log",
+     "subtype": "Log"
+    },
+    {
+     "path": "06_Quality/Records/Inspection/receiving_log_2026.xlsx",
+     "category": "Log",
+     "subtype": "Log"
+    },
+    {
+     "path": "06_Quality/Records/Inspection/Receiving_Log_Sep2026_page1.jpg",
+     "category": "Log",
+     "subtype": "Log"
+    },
+    {
+     "path": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+     "category": "Record",
+     "subtype": "Job traveller"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+     "category": "Log",
+     "subtype": "Log"
+    }
+   ],
+   "evidence_count": 11,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "8.5.2",
+   "title": "Identification and traceability",
+   "summary": "Products can be traced (job, lot, heat).",
+   "status": "Met",
+   "why": "Evidence found and no open findings (AI estimate; confirm by sampling).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 8.5.2"
+    },
+    {
+     "path": "03_Purchasing/Alumarel_FR/Certificat_usine_CU-25-0187.pdf",
+     "category": "Certificate",
+     "subtype": "Mill (MTR)"
+    },
+    {
+     "path": "03_Purchasing/Alumarel_FR/Certificat_usine_CU-26-0611.pdf",
+     "category": "Certificate",
+     "subtype": "Mill (MTR)"
+    },
+    {
+     "path": "03_Purchasing/Kestwood/Kestwood_Cert_of_Conformance_lot_K26-311.pdf",
+     "category": "Certificate",
+     "subtype": "Conformance (CoC)"
+    },
+    {
+     "path": "03_Purchasing/Ridgeharbour/MTR_2K4417_304_SS.jpg",
+     "category": "Certificate",
+     "subtype": "Mill (MTR)"
+    },
+    {
+     "path": "03_Purchasing/Ridgeharbour/MTR_B71204_tube.pdf",
+     "category": "Certificate",
+     "subtype": "Mill (MTR)"
+    },
+    {
+     "path": "03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf",
+     "category": "Certificate",
+     "subtype": "Mill (MTR)"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-10_Production_Control_and_Traceability_DRAFT.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    }
+   ],
+   "evidence_count": 7,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "8.6",
+   "title": "Release of products and services",
+   "summary": "Product is released only after required checks.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 8.6"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-12_Final_Inspection_and_Release_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Records/Inspection/FAI_AMB-230_CMM_printout.pdf",
+     "category": "Record",
+     "subtype": "Inspection"
+    }
+   ],
+   "evidence_count": 2,
+   "findings": [
+    "F-002",
+    "F-003",
+    "F-004",
+    "F-005",
+    "F-006"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "8.7",
+   "title": "Control of nonconforming outputs",
+   "summary": "Nonconforming product is identified and handled.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 8.7"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-04_Nonconformity_and_Corrective_Action_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+     "category": "Log",
+     "subtype": "Log"
+    }
+   ],
+   "evidence_count": 5,
+   "findings": [
+    "F-013",
+    "F-020",
+    "F-031"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "9.1",
+   "title": "Monitoring, measurement, analysis and evaluation",
+   "summary": "Performance is measured and analysed.",
+   "status": "Partly",
+   "why": "Evidence exists, but 3 open finding(s) (0 major).",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 9.1"
+    },
+    {
+     "path": "02_Sales/Harrowgate/Harrowgate_Supplier_Scorecard_Q3-2026.xlsx",
+     "category": "Record",
+     "subtype": "Supplier evaluation"
+    },
+    {
+     "path": "06_Quality/Manual/Quality_Objectives_2025.xlsx",
+     "category": "Register",
+     "subtype": "Quality objectives"
+    }
+   ],
+   "evidence_count": 2,
+   "findings": [
+    "F-032",
+    "F-033",
+    "F-034"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "9.1.2",
+   "title": "Customer satisfaction",
+   "summary": "Customer satisfaction is monitored.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 9.1.2"
+    },
+    {
+     "path": "02_Sales/Harrowgate/Harrowgate_Supplier_Scorecard_Q3-2026.xlsx",
+     "category": "Record",
+     "subtype": "Supplier evaluation"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    }
+   ],
+   "evidence_count": 4,
+   "findings": [
+    "F-011",
+    "F-013",
+    "F-014"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "9.2",
+   "title": "Internal audit",
+   "summary": "Internal audits are planned and carried out.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 9.2"
+    },
+    {
+     "path": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "category": "Register",
+     "subtype": "Internal audit programme"
+    }
+   ],
+   "evidence_count": 1,
+   "findings": [
+    "F-018"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "9.3",
+   "title": "Management review",
+   "summary": "Top management reviews the QMS and records decisions.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 9.3"
+    },
+    {
+     "path": "06_Quality/Records/Mgmt_Review/MR_Agenda_June2026.docx",
+     "category": "Record",
+     "subtype": "Management review"
+    }
+   ],
+   "evidence_count": 1,
+   "findings": [
+    "F-019"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "10.1",
+   "title": "Improvement",
+   "summary": "Opportunities for improvement are pursued.",
+   "status": "Partly",
+   "why": "Only described in the draft manual (QM-001_Quality_Manual_v0-3_DRAFT.docx); no records yet.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 10.1"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "10.2",
+   "title": "Nonconformity and corrective action",
+   "summary": "Nonconformities get root cause and corrective action.",
+   "status": "Missing",
+   "why": "Major gaps: required records are absent or the evidence contradicts the claims.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 10.2"
+    },
+    {
+     "path": "06_Quality/Procedures/QP-04_Nonconformity_and_Corrective_Action_RevA.docx",
+     "category": "Procedure",
+     "subtype": "Procedure"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    },
+    {
+     "path": "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
+     "category": "Record",
+     "subtype": "NCR / CAR / complaint"
+    }
+   ],
+   "evidence_count": 4,
+   "findings": [
+    "F-009",
+    "F-010",
+    "F-011",
+    "F-012",
+    "F-013",
+    "F-014",
+    "F-020",
+    "F-025",
+    "F-031",
+    "F-032",
+    "F-033"
+   ],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  },
+  {
+   "id": "10.3",
+   "title": "Continual improvement",
+   "summary": "The QMS keeps getting better.",
+   "status": "Partly",
+   "why": "Only described in the draft manual (QM-001_Quality_Manual_v0-3_DRAFT.docx); no records yet.",
+   "evidence": [
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "category": "Manual",
+     "subtype": "draft section 10.3"
+    }
+   ],
+   "evidence_count": 0,
+   "findings": [],
+   "supported": [],
+   "human_status": null,
+   "verified": false
+  }
+ ]
+}

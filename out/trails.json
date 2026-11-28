@@ -929,18 +929,18 @@
      "customer": "Brennick",
      "evidence": [
       {
-       "source_file": "02_Sales/Brennick/4500011234_Brennick_PO_2025.pdf",
+       "source_file": "02_Sales/Brennick/4500012877.pdf",
        "loc": "p.1",
-       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000112…",
-       "role": "AMB-220 on po for Brennick",
+       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000128…",
+       "role": "AMB-240 on po for Brennick",
        "confidence": 0.95,
        "verified": false
       },
       {
-       "source_file": "02_Sales/Brennick/4500012877.pdf",
+       "source_file": "02_Sales/Brennick/INV-26-0877_Brennick.pdf",
        "loc": "p.1",
-       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000128…",
-       "role": "AMB-220 on po for Brennick",
+       "quote": "Page 1 Avonbrook Precision Works (Example) Inc.77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142 · info@avonbrook.fabieworks.com Business…",
+       "role": "AMB-240 on invoice for Brennick",
        "confidence": 0.95,
        "verified": false
       }
@@ -1246,18 +1246,18 @@
      "customer": "Brennick",
      "evidence": [
       {
-       "source_file": "02_Sales/Brennick/4500011234_Brennick_PO_2025.pdf",
+       "source_file": "02_Sales/Brennick/4500012877.pdf",
        "loc": "p.1",
-       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000112…",
-       "role": "AMB-220 on po for Brennick",
+       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000128…",
+       "role": "AMB-240 on po for Brennick",
        "confidence": 0.95,
        "verified": false
       },
       {
-       "source_file": "02_Sales/Brennick/4500012877.pdf",
+       "source_file": "02_Sales/Brennick/INV-26-0877_Brennick.pdf",
        "loc": "p.1",
-       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000128…",
-       "role": "AMB-220 on po for Brennick",
+       "quote": "Page 1 Avonbrook Precision Works (Example) Inc.77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142 · info@avonbrook.fabieworks.com Business…",
+       "role": "AMB-240 on invoice for Brennick",
        "confidence": 0.95,
        "verified": false
       }

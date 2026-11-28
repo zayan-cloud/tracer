@@ -2,9 +2,9 @@
  "as_of": "2026-11-28",
  "generated_by": "pipeline/checks.py (deterministic rules)",
  "summary": {
-  "findings": 44,
+  "findings": 45,
   "by_severity": {
-   "major": 23,
+   "major": 24,
    "minor": 16,
    "observation": 5
   },
@@ -14,6 +14,7 @@
    "corrective_action": 5,
    "deadlines": 1,
    "doc_control": 10,
+   "exclusions": 1,
    "internal_audit": 1,
    "management_review": 1,
    "ncr": 2,
@@ -23,8 +24,8 @@
   },
   "supported_claims": 8,
   "claim_status": {
-   "unchecked": 1108,
-   "contradicted": 4,
+   "unchecked": 1107,
+   "contradicted": 5,
    "supported": 6
   }
  },
@@ -977,6 +978,112 @@
   },
   {
    "id": "F-017",
+   "check": "exclusions",
+   "title": "Design (8.3) exclusion in the quality manual is contradicted by design work for a customer",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "8.3",
+     "title": "Design and development"
+    },
+    {
+     "id": "4.3",
+     "title": "Scope of the QMS"
+    }
+   ],
+   "verdict": "contradicted",
+   "claims": [
+    {
+     "id": "CLM-00544",
+     "subject": "8.3",
+     "subject_type": "clause",
+     "predicate": "excluded",
+     "value": "excluded",
+     "source_file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "loc": "para 24",
+     "quote": "Design and development (clause 8.3) is excluded, as Avonbrook manufactures to customer-supplied drawings.",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.855
+    }
+   ],
+   "evidence_against": [
+    {
+     "source_file": "02_Sales/Brennick/FW_Bracket_envelope_sketch_AMB240.eml",
+     "loc": "header Subject",
+     "quote": "Subject: FW: Bracket envelope sketch AMB240",
+     "role": "email showing design work",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "02_Sales/Brennick/FW_Bracket_envelope_sketch_AMB240.eml",
+     "loc": "body line 1",
+     "quote": "Wen, can you design this one? They only have the envelope. Quote due 5 Dec.",
+     "role": "email showing design work",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "02_Sales/Brennick/FW_Bracket_envelope_sketch_AMB240.eml",
+     "loc": "body line 10",
+     "quote": "> Brennick needs an isolated equipment mount for a new drive module. We have NO drawing, only an envelope sketch (attached). Could Avonbrook design this for us? It needs vibration isolation, target p…",
+     "role": "email showing design work",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "02_Sales/Brennick/Q-25-112_Quote_AMB-240.pdf",
+     "loc": "p.1",
+     "quote": "Page 1 Avonbrook Precision Works (Example) Inc.77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142 · info@avonbrook.fabieworks.com Business Number 100000001 RT0001 (SAMPLE) QUOTAT…",
+     "role": "quote showing design work",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Drawings/Drawing_Register.xlsx",
+     "loc": "sheet 'Register' row 10",
+     "quote": "Drawing no.: AMB-240-D01 | Rev: B | Title: Hybrid steel/aluminium isolated equipment mount | Part no.: AMB-240 | Customer P/N: BMH-IM-5120 | Status: Current | Rev date: 2026-01-09 | Drawn by: W. Li |…",
+     "role": "register showing design work",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 23",
+     "quote": "Design exclusion. The manual excludes design (8.3) because we build to customer prints. I'm not sure our design exclusion still holds since Wen designed the Brennick mount. That needs a decision from…",
+     "role": "record showing design work",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 23",
+     "quote": "I'm not sure our design exclusion still holds since Wen designed the Brennick mount.",
+     "role": "company's own doubt",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/Meridale_Gap_Assessment_Report_2025-03.pdf",
+     "loc": "p.2",
+     "quote": "determine whether internal fixture/simple bracket design warrants formal exclusion or inclusion",
+     "role": "company's own doubt",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "explanation": "The manual excludes design because products are built to customer drawings. Correspondence and quotes show a customer supplied only an envelope sketch and Avonbrook was asked to design the part. An exclusion is only valid if the activity is genuinely not done; this one is likely invalid and would block Stage 1. Top management must decide: include 8.3 (and write a design procedure) or stop design work.",
+   "recommended_action": "Management decision on 8.3 scope before the Stage 1 audit; record it in the manual.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-018",
    "check": "internal_audit",
    "title": "9 planned internal audits have no status or report",
    "severity": "major",
@@ -1071,7 +1178,7 @@
    "tags": []
   },
   {
-   "id": "F-018",
+   "id": "F-019",
    "check": "management_review",
    "title": "No record of a management review (no minutes, decisions or actions)",
    "severity": "major",
@@ -1131,7 +1238,7 @@
    "tags": []
   },
   {
-   "id": "F-019",
+   "id": "F-020",
    "check": "ncr",
    "title": "NCR-26-006 open for 254 days with a 'use as is' disposition",
    "severity": "major",
@@ -1190,7 +1297,7 @@
    "tags": []
   },
   {
-   "id": "F-020",
+   "id": "F-021",
    "check": "suppliers",
    "title": "Alumarel inc.: ASL says 'ISO 9001 - valid' but the certificate expired 2026-06-30",
    "severity": "major",
@@ -1238,7 +1345,7 @@
    "tags": []
   },
   {
-   "id": "F-021",
+   "id": "F-022",
    "check": "suppliers",
    "title": "Jorvantek Components Co., Ltd. is bought from but is not on the approved supplier list",
    "severity": "major",
@@ -1301,7 +1408,7 @@
    "tags": []
   },
   {
-   "id": "F-022",
+   "id": "F-023",
    "check": "suppliers",
    "title": "Bayline Industrial Supply (Example) Ltd. is bought from but is not on the approved supplier list",
    "severity": "major",
@@ -1364,7 +1471,7 @@
    "tags": []
   },
   {
-   "id": "F-023",
+   "id": "F-024",
    "check": "training",
    "title": "Ewa Zielinski: welding qualification lapsed (LAPSED May-2026) but still assigned welding work",
    "severity": "major",
@@ -1403,7 +1510,7 @@
    "tags": []
   },
   {
-   "id": "F-024",
+   "id": "F-025",
    "check": "corrective_action",
    "title": "NCR-26-006: root cause / corrective action not recorded",
    "severity": "minor",
@@ -1442,7 +1549,7 @@
    "tags": []
   },
   {
-   "id": "F-025",
+   "id": "F-026",
    "check": "doc_control",
    "title": "QP-03 is referenced but not in the data room",
    "severity": "minor",
@@ -1492,7 +1599,7 @@
    ]
   },
   {
-   "id": "F-026",
+   "id": "F-027",
    "check": "doc_control",
    "title": "QP-09 is referenced but not in the data room",
    "severity": "minor",
@@ -1542,7 +1649,7 @@
    ]
   },
   {
-   "id": "F-027",
+   "id": "F-028",
    "check": "doc_control",
    "title": "QP-13 is referenced but not in the data room",
    "severity": "minor",
@@ -1592,7 +1699,7 @@
    ]
   },
   {
-   "id": "F-028",
+   "id": "F-029",
    "check": "doc_control",
    "title": "QP-14 is referenced but not in the data room",
    "severity": "minor",
@@ -1642,7 +1749,7 @@
    ]
   },
   {
-   "id": "F-029",
+   "id": "F-030",
    "check": "doc_control",
    "title": "QP-15 is referenced but not in the data room",
    "severity": "minor",
@@ -1676,7 +1783,7 @@
    ]
   },
   {
-   "id": "F-030",
+   "id": "F-031",
    "check": "ncr",
    "title": "NCR-26-014 open for 141 days",
    "severity": "minor",
@@ -1711,7 +1818,7 @@
    "tags": []
   },
   {
-   "id": "F-031",
+   "id": "F-032",
    "check": "objectives",
    "title": "Objective 'On-time delivery' missed in 4 of 9 months",
    "severity": "minor",
@@ -1750,7 +1857,7 @@
    "tags": []
   },
   {
-   "id": "F-032",
+   "id": "F-033",
    "check": "objectives",
    "title": "Objective 'Scrap (% of material cost)' missed in 4 of 9 months",
    "severity": "minor",
@@ -1789,7 +1896,7 @@
    "tags": []
   },
   {
-   "id": "F-033",
+   "id": "F-034",
    "check": "objectives",
    "title": "Quality objectives tracking stops after Sep 2025",
    "severity": "minor",
@@ -1824,7 +1931,7 @@
    "tags": []
   },
   {
-   "id": "F-034",
+   "id": "F-035",
    "check": "suppliers",
    "title": "Kestwood Fastener Co.: certificate scope does not cover grease fittings",
    "severity": "minor",
@@ -1879,7 +1986,7 @@
    "tags": []
   },
   {
-   "id": "F-035",
+   "id": "F-036",
    "check": "suppliers",
    "title": "Supplier re-evaluation due 2026-11-25 has passed (Supplier_Eval_Valdora_2025.pdf)",
    "severity": "minor",
@@ -1910,7 +2017,7 @@
    "tags": []
   },
   {
-   "id": "F-036",
+   "id": "F-037",
    "check": "training",
    "title": "Priya Raman (started 2026-09-08) has no orientation record",
    "severity": "minor",
@@ -1945,7 +2052,7 @@
    "tags": []
   },
   {
-   "id": "F-037",
+   "id": "F-038",
    "check": "training",
    "title": "Colin Ferreira works on 'CMM' with no training recorded",
    "severity": "minor",
@@ -1976,7 +2083,7 @@
    "tags": []
   },
   {
-   "id": "F-038",
+   "id": "F-039",
    "check": "training",
    "title": "Tyler Novak: welding qualification lapsed (LAPSED Aug-2026)",
    "severity": "minor",
@@ -2007,7 +2114,7 @@
    "tags": []
   },
   {
-   "id": "F-039",
+   "id": "F-040",
    "check": "training",
    "title": "Hugo Fortin: welding qualification lapsed (LAPSED Oct-2026)",
    "severity": "minor",
@@ -2038,7 +2145,7 @@
    "tags": []
   },
   {
-   "id": "F-040",
+   "id": "F-041",
    "check": "doc_control",
    "title": "Identical copy of Equipment_List_2026.xlsx",
    "severity": "observation",
@@ -2080,7 +2187,7 @@
    ]
   },
   {
-   "id": "F-041",
+   "id": "F-042",
    "check": "doc_control",
    "title": "Superseded revision of AMB-220-D01 in circulation",
    "severity": "observation",
@@ -2122,7 +2229,7 @@
    ]
   },
   {
-   "id": "F-042",
+   "id": "F-043",
    "check": "doc_control",
    "title": "Uncontrolled copy: WPDS-07_Rev2_shopcopy.pdf",
    "severity": "observation",
@@ -2164,7 +2271,7 @@
    ]
   },
   {
-   "id": "F-043",
+   "id": "F-044",
    "check": "suppliers",
    "title": "Maquinados Técnicos Valdora, S.A. de C.V.: ISO 9001 certificate expires 2026-12-15 (17 days)",
    "severity": "observation",
@@ -2203,7 +2310,7 @@
    "tags": []
   },
   {
-   "id": "F-044",
+   "id": "F-045",
    "check": "training",
    "title": "Andrés Morales: qualification expires soon (Supervisor qual. exp 2026-12-31)",
    "severity": "observation",

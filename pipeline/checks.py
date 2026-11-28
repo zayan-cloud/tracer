@@ -713,6 +713,39 @@ def check_deadlines(r: Results):
                       action="Escalate now: send the overdue response and confirm the customer's current status.")
 
 
+# ------------------------------------------------------------------ 4.3 / 8.3 scope exclusions
+
+def check_exclusions(r: Results):
+    """A manual that excludes design is contradicted if correspondence / quotes show design work."""
+    s = r.s
+    manual_claims = [c for c in claims_where(s, predicate="excluded")
+                     if s.by_path[c["source_file"]]["category"] == "Manual" and re.search(r"design|8\.3", c["quote"], re.I)
+                     and re.search(r"exclu|not applicable", c["quote"], re.I) and not re.search(r"TBD|confirm|review", c["quote"])]
+    if not manual_claims:
+        return
+    # newest manual version wins (status/version picked up by ingest)
+    manual_claims.sort(key=lambda c: (s.by_path[c["source_file"]].get("version_key") or [0, 0]), reverse=True)
+    claim = manual_claims[0]
+    against = []
+    for p, sg in s.find_segments(r"\bdesign (this|it|one|for us|the)\b|\bdesign(ed)? by (us|avonbrook)\b|\bdesign by\b|"
+                                 r"no drawing|only (have )?(an |the )?envelope|envelope sketch|\bwen designed\b"):
+        e = s.by_path[p]
+        if e["category"] in ("Manual", "Procedure", "Policy"):
+            continue
+        against.append(ev(p, sg["loc"], sg["text"], f"{e['category'].lower()} showing design work"))
+    if against:
+        doubts = [ev(c["source_file"], c["loc"], c["quote"], "company's own doubt")
+                  for c in claims_where(s, predicate="excluded", quote_rx=r"not sure|still holds|warrants")]
+        r.add("exclusions", "Design (8.3) exclusion in the quality manual is contradicted by design work for a customer",
+              "major", ["8.3", "4.3"],
+              "The manual excludes design because products are built to customer drawings. Correspondence and quotes "
+              "show a customer supplied only an envelope sketch and Avonbrook was asked to design the part. An "
+              "exclusion is only valid if the activity is genuinely not done; this one is likely invalid and would "
+              "block Stage 1. Top management must decide: include 8.3 (and write a design procedure) or stop design work.",
+              claim=claim, verdict="contradicted", against=against[:8], support=doubts[:2],
+              action="Management decision on 8.3 scope before the Stage 1 audit; record it in the manual.")
+
+
 # ------------------------------------------------------------------ count claims (memo numbers)
 
 def check_count_claims(r: Results):
@@ -757,7 +790,7 @@ def import_doc_control(r: Results):
 
 CHECKS = [check_calibration, check_containment, check_corrective_actions, check_ncr_log, check_suppliers,
           check_management_review, check_training, check_internal_audits, check_objectives, check_deadlines,
-          check_count_claims, import_doc_control]
+          check_exclusions, check_count_claims, import_doc_control]
 
 
 def run() -> dict:

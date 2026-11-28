@@ -9780,8 +9780,8 @@
    "confidence": 0.855,
    "verified": false,
    "id": "CLM-00544",
-   "status": "unchecked",
-   "checked_by": null
+   "status": "contradicted",
+   "checked_by": "F-017"
   },
   {
    "subject": "QM-001",
@@ -20429,8 +20429,8 @@
   }
  ],
  "status_counts": {
-  "unchecked": 1108,
-  "contradicted": 4,
+  "unchecked": 1107,
+  "contradicted": 5,
   "supported": 6
  }
 }
