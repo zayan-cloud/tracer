@@ -21,6 +21,10 @@ const KEY = "tracer.approvals.v1";
 const EVENT = "tracer-approvals-changed";
 const empty: Store = { decisions: {}, log: [], reviewer: "" };
 
+export function readApprovals(): Store {
+  return read();
+}
+
 function read(): Store {
   if (typeof window === "undefined") return empty;
   try {

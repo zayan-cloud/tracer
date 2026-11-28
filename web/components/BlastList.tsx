@@ -25,7 +25,7 @@ export default function BlastList({ items }: { items: Blast[] }) {
             </div>
           </div>
           {b.jobs.length > 0 && (
-            <table className="w-full text-xs mt-3">
+            <div className="overflow-x-auto mt-3"><table className="w-full text-xs min-w-[30rem]">
               <thead className="text-neutral-500 text-left"><tr><th className="py-1">Date</th><th>Job</th><th>Part</th><th>NCR</th><th>Source</th></tr></thead>
               <tbody>
                 {b.jobs.map((j, i) => (
@@ -35,7 +35,7 @@ export default function BlastList({ items }: { items: Blast[] }) {
                   </tr>
                 ))}
               </tbody>
-            </table>
+            </table></div>
           )}
           <details className="mt-3">
             <summary className="text-xs text-neutral-600 cursor-pointer">Why this window, routing and direct use ({b.why.length + b.routing.length + b.direct_use.length} quotes)</summary>

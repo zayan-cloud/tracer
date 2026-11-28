@@ -32,8 +32,8 @@ export default function InventoryTable({ rows }: { rows: Row[] }) {
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search file name" className="border border-neutral-300 rounded px-2 py-1 flex-1 min-w-[10rem]" />
         <span className="text-xs text-neutral-500 self-center">{list.length} of {rows.length}</span>
       </div>
-      <div className="max-h-[32rem] overflow-auto">
-        <table className="w-full text-xs">
+      <div className="max-h-[32rem] overflow-auto overscroll-x-contain">
+        <table className="w-full text-xs min-w-[36rem]">
           <thead className="text-left text-neutral-500 sticky top-0 bg-white">
             <tr><th className="p-2">File</th><th>Type</th><th>Read as</th><th>Lang</th><th>Version / label</th></tr>
           </thead>

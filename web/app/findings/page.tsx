@@ -1,4 +1,4 @@
-import { findings, verified } from "@/lib/data";
+import { findings, readiness, verified } from "@/lib/data";
 import FindingsBrowser from "@/components/FindingsBrowser";
 
 export default function FindingsPage() {
@@ -8,10 +8,10 @@ export default function FindingsPage() {
         <h1 className="text-xl font-semibold tracking-tight">Findings</h1>
         <p className="text-sm text-neutral-600">
           Each finding shows what a document claims next to what the primary evidence shows. All are proposed by
-          rules; approve, edit or reject each one. Decisions are saved in this browser with who and when.
+          rules; a person approves, edits or rejects each one, and every decision is logged.
         </p>
       </div>
-      <FindingsBrowser findings={findings} verified={verified} />
+      <FindingsBrowser findings={findings} verified={verified} clauses={readiness.clauses} aiPct={readiness.ai_estimated_pct} />
     </div>
   );
 }

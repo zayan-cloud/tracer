@@ -1,24 +1,67 @@
 import Link from "next/link";
-import { coverage, findings, findingsSummary, readiness, trails, verified, blasts, fileName } from "@/lib/data";
+import { coverage, findings, findingsSummary, readiness, trails, verified, blasts, type Finding, type Hop } from "@/lib/data";
 import { Card, SeverityBadge, Stat } from "@/components/ui";
 import HumanVerified from "@/components/HumanVerified";
 
-function Floor({ n, title, lines }: { n: number; title: string; lines: string[] }) {
+// Presentation only: show one strong example per kind of problem, majors first.
+const SHOWCASE = [
+  /certificate is on file/i,      // register claim with no certificate behind it
+  /design \(8\.3\)/i,             // scope exclusion contradicted by a quote
+  "TRAIL",                        // oven-log gap on the complaint trail
+  /quarantined/i,                 // containment claim contradicted by later inspection
+  /CAR-.*root cause/i,            // corrective action left blank
+  /expired/i,                     // supplier certificate expired but listed valid
+  /deadline/i,                    // customer deadline passed
+  /management review/i,           // required record missing
+] as const;
+
+type Item = { key: string; title: string; href: string; tag: string; severity: string };
+
+function hopLabel(h: Hop): string {
+  if (h.type === "process_log") {
+    const m = h.title.match(/^([A-Za-z]+)[_ -]Log/i);
+    return m ? `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()} log` : "Process log";
+  }
+  return ({ complaint: "Complaint", ncr: "NCR", traveller: "Traveller", calibration: "Calibration",
+            investigation: "Investigation", later_signal: "Later report" } as Record<string, string>)[h.type] ?? h.type;
+}
+
+function topItems(): Item[] {
+  const trail = trails.find((t) => t.hops.some((h) => h.type === "process_log"));
+  const log = trail?.hops.find((h) => h.type === "process_log" && h.status === "red");
+  const used = new Set<string>();
+  const out: Item[] = [];
+  const fromFinding = (f: Finding): Item => ({ key: f.id, title: f.title, href: `/findings#${f.id}`,
+    tag: f.clauses.map((c) => c.id).join(", "), severity: f.severity });
+  for (const rule of SHOWCASE) {
+    if (rule === "TRAIL") {
+      if (trail && log) out.push({ key: trail.id, title: `Job ${trail.job}: ${log.issues[0]}`, href: `/trails/${trail.id}`, tag: "trail", severity: "major" });
+      continue;
+    }
+    const f = findings.find((x) => !used.has(x.id) && !used.has(x.check + x.title.slice(0, 12)) && rule.test(x.title));
+    if (f) { used.add(f.id); out.push(fromFinding(f)); }
+  }
+  return out.slice(0, 8);
+}
+
+function Step({ n, title, text }: { n: number; title: string; text: string }) {
   return (
-    <div className="flex-1 bg-neutral-50 border border-neutral-200 rounded-lg p-4">
-      <div className="text-[11px] uppercase tracking-wide text-neutral-500">Floor {n}</div>
-      <div className="font-medium mt-0.5">{title}</div>
-      <ul className="text-xs text-neutral-600 mt-2 space-y-1 list-disc pl-4">
-        {lines.map((l) => <li key={l}>{l}</li>)}
-      </ul>
+    <div className="flex-1 bg-white border border-neutral-200 rounded-lg p-4 flex gap-3">
+      <span className="w-7 h-7 rounded-full bg-neutral-900 text-white text-sm flex items-center justify-center shrink-0">{n}</span>
+      <div>
+        <div className="font-medium">{title}</div>
+        <p className="text-sm text-neutral-600 mt-0.5">{text}</p>
+      </div>
     </div>
   );
 }
 
 export default function Overview() {
   const sev = findingsSummary.by_severity;
-  const top = findings.filter((f) => f.severity === "major").slice(0, 8);
+  const items = topItems();
   const trail = trails.find((t) => t.hops.length > 2);
+  // The complaint and NCR report the problem; the chain "breaks" at the first record that is missing or contradicts.
+  const breakAt = trail ? trail.hops.findIndex((h) => h.status === "red" && !["complaint", "ncr"].includes(h.type)) : -1;
   const skippedPrivacy = coverage.skipped.privacy ?? 0;
   const statusCount = readiness.clauses.reduce<Record<string, number>>((a, c) => ({ ...a, [c.status]: (a[c.status] ?? 0) + 1 }), {});
   return (
@@ -32,47 +75,52 @@ export default function Overview() {
         </p>
       </section>
 
-      <section className="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <section className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <Stat label="AI-estimated readiness" value={`${readiness.ai_estimated_pct}%`}
               sub={`${statusCount.Met ?? 0} met · ${statusCount.Partly ?? 0} partly · ${statusCount.Missing ?? 0} missing`} />
-        <Card className="p-4"><HumanVerified clauses={readiness.clauses} /></Card>
+        <Card className="p-4"><HumanVerified clauses={readiness.clauses} aiPct={readiness.ai_estimated_pct} /></Card>
         <Stat label="Findings (proposed)" value={findingsSummary.findings}
               sub={<span><b className="text-red-700">{sev.major ?? 0} major</b> · {sev.minor ?? 0} minor · {sev.observation ?? 0} obs.</span>} />
         <Stat label="Claims that check out" value={verified.length} sub="supported by primary records" />
       </section>
 
-      <section className="grid md:grid-cols-3 gap-4">
-        <Card className="md:col-span-2 p-4">
-          <div className="flex items-center justify-between">
+      <section className="grid lg:grid-cols-3 gap-4">
+        <Card className="lg:col-span-2 p-4 min-w-0">
+          <div className="flex items-center justify-between gap-2">
             <h2 className="font-medium">Top findings</h2>
-            <Link href="/findings" className="text-sm text-neutral-600 hover:underline">All {findings.length} →</Link>
+            <Link href="/findings" className="text-sm text-neutral-600 hover:underline shrink-0">All {findings.length} →</Link>
           </div>
-          <ul className="mt-3 divide-y divide-neutral-100">
-            {top.map((f) => (
-              <li key={f.id} className="py-2 flex items-start gap-3">
-                <span className="text-xs text-neutral-400 w-12 shrink-0 pt-0.5 tabular-nums">{f.id}</span>
-                <Link href={`/findings#${f.id}`} className="text-sm flex-1 hover:underline">{f.title}</Link>
-                <span className="text-xs text-neutral-500 shrink-0">{f.clauses.map((c) => c.id).join(", ")}</span>
+          <p className="text-xs text-neutral-500 mt-0.5">One example of each kind of problem Tracer caught.</p>
+          <ul className="mt-2 divide-y divide-neutral-100">
+            {items.map((f) => (
+              <li key={f.key} className="py-2.5 flex flex-wrap sm:flex-nowrap items-start gap-x-3 gap-y-1">
+                <Link href={f.href} className="text-sm flex-1 min-w-0 basis-full sm:basis-auto hover:underline">{f.title}</Link>
+                <span className="text-xs text-neutral-500 shrink-0 sm:pt-0.5">{f.tag}</span>
                 <SeverityBadge s={f.severity} />
               </li>
             ))}
           </ul>
         </Card>
-        <div className="space-y-4">
+        <div className="space-y-4 min-w-0">
           {trail && (
             <Card className="p-4">
-              <h2 className="font-medium">Auditor trail</h2>
-              <p className="text-xs text-neutral-600 mt-1">
-                Complaint → NCR → traveller → oven log → calibration → investigation, for job {trail.job}.
-              </p>
-              <div className="flex gap-1 mt-3">
+              <h2 className="font-medium">Auditor trail: job {trail.job}</h2>
+              <p className="text-xs text-neutral-600 mt-1">Following customer complaint {trail.id.replace("TRAIL-", "")} record by record.</p>
+              <ol className="flex gap-1 mt-3 overflow-x-auto pb-1">
                 {trail.hops.map((h, i) => (
-                  <span key={i} title={h.title}
-                        className={`h-2 flex-1 rounded ${h.status === "red" ? "bg-red-600" : h.status === "amber" ? "bg-amber-500" : "bg-emerald-600"}`} />
+                  <li key={i} className="flex-1 min-w-[3.6rem]" title={h.title}>
+                    <div className={`h-2 rounded ${h.status === "red" ? "bg-red-600" : h.status === "amber" ? "bg-amber-500" : "bg-emerald-600"} ${i === breakAt ? "ring-2 ring-offset-1 ring-red-600" : ""}`} />
+                    <div className={`text-[10px] leading-tight mt-1 ${i === breakAt ? "text-red-700 font-semibold" : "text-neutral-500"}`}>{hopLabel(h)}</div>
+                  </li>
                 ))}
-              </div>
-              <Link href={`/trails/${trail.id}`} className="text-sm text-neutral-700 hover:underline mt-3 inline-block">Walk the trail →</Link>
-              <div className="text-xs text-neutral-500 mt-2">{blasts.length} blast-radius results</div>
+              </ol>
+              {breakAt > 0 && (
+                <p className="text-xs mt-2 text-neutral-700">
+                  <b className="text-red-700">Breaks at {hopLabel(trail.hops[breakAt])}:</b> {trail.hops[breakAt].issues[0]}
+                </p>
+              )}
+              <Link href={`/trails/${trail.id}`} className="text-sm text-neutral-700 hover:underline mt-2 inline-block">Walk the trail →</Link>
+              <div className="text-xs text-neutral-500 mt-1">{blasts.length} blast-radius results</div>
             </Card>
           )}
           <Card className="p-4">
@@ -91,16 +139,10 @@ export default function Overview() {
       <section>
         <h2 className="font-medium mb-2">How it works</h2>
         <div className="flex flex-col md:flex-row gap-3 items-stretch">
-          <Floor n={1} title="Crawler (local)" lines={["Hashes, classifies and reads every file as-is", "Local OCR for scans and photos", "Privacy gate: sensitive and junk files never opened", "Document control: versions, duplicates, numbering"]} />
-          <div className="hidden md:flex items-center text-neutral-400">→</div>
-          <Floor n={2} title="Engine (rules)" lines={["Facts + claims with file, page and quote", "Checks: supported / contradicted / unverifiable", "Auditor trails and blast radius", "Readiness derived from evidence"]} />
-          <div className="hidden md:flex items-center text-neutral-400">→</div>
-          <Floor n={3} title="This website" lines={["Reads derived JSON only, no database", "Claim and evidence side by side", "Approve / edit / reject, with a log", "AI-estimated vs human-verified readiness"]} />
+          <Step n={1} title="Read" text="Every file, as it is: PDFs, scans, photos, spreadsheets, emails, French. Each fact keeps its exact source and location." />
+          <Step n={2} title="Check" text="Each claim a document makes is tested against the primary record and marked supported or contradicted." />
+          <Step n={3} title="Approve" text="A person decides on every finding. Nothing counts until they do, and every decision is logged." />
         </div>
-        <p className="text-xs text-neutral-500 mt-2">
-          Example: <span className="quote">{fileName("06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx")}</span> says
-          equipment was quarantined; the inspection report two months later shows the same torque wrench in use.
-        </p>
       </section>
     </div>
   );

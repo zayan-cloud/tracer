@@ -21,9 +21,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           person approves it. Tracer never certifies; an external auditor does.
         </div>
         <Nav />
-        <main className="flex-1 w-full max-w-6xl mx-auto px-6 py-6">{children}</main>
+        <main className="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-6">{children}</main>
         <footer className="text-xs text-neutral-500 border-t border-neutral-200 py-4 px-6 max-w-6xl mx-auto w-full">
-          Tracer · K-Dub Hacks 2026 · Track B · Data as of {asOf}. ISO 9001 referenced by clause number and title only.
+          Tracer · K-Dub Hacks 2026 · Track 3 · Data as of {asOf}. ISO 9001 referenced by clause number and title only.
           Raw documents stay with the company; this site shows derived data with short quotes.
         </footer>
       </body>
