@@ -1,0 +1,293 @@
+{
+ "as_of": "2026-11-28",
+ "total_files": 193,
+ "parsed": 144,
+ "parsed_native": 144,
+ "parsed_vision": 0,
+ "needs_vision": 41,
+ "empty": 0,
+ "errors": 0,
+ "skipped": {
+  "junk": 3,
+  "privacy": 1,
+  "legacy": 2,
+  "excluded": 2
+ },
+ "skipped_files": [
+  {
+   "path": "99_Misc/Fantasy_Hockey_Pool_2025-26.xlsx",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "99_Misc/Holiday_Party_2025.eml",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "99_Misc/HR_export_contacts_DO_NOT_SHARE.xlsx",
+   "reason": "Sensitive personal data (filename marks it as HR/confidential). Not opened, not indexed, never sent to an LLM."
+  },
+  {
+   "path": "99_Misc/HTX-90_hitch_plate_2019.pdf",
+   "reason": "Dated 2019 in its name: older than the 5-year review window before 2026-11-28. Listed, not indexed."
+  },
+  {
+   "path": "99_Misc/HTX90_pricelist_2019.xlsx",
+   "reason": "Dated 2019 in its name: older than the 5-year review window before 2026-11-28. Listed, not indexed."
+  },
+  {
+   "path": "99_Misc/Lunch_order_Friday.eml",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "KDub_ShivaTiwari_Intro_Presentation.pdf",
+   "reason": "Hackathon briefing material placed in the data room, not a company record."
+  },
+  {
+   "path": "KDubHacks2026_Manufacturing_AI_Participant_FAQ.pdf",
+   "reason": "Hackathon briefing material placed in the data room, not a company record."
+  }
+ ],
+ "needs_vision_files": [
+  "01_Company/Equipment/IMG_20250920_1042.jpg",
+  "01_Company/Equipment/IMG_20260610_1012.jpg",
+  "01_Company/Equipment/IMG_20260610_1022.jpg",
+  "01_Company/Equipment/IMG_20260610_1032.jpg",
+  "01_Company/Equipment/R2_robot_cell_out_of_service.jpg",
+  "01_Company/Prequal_Certs/Harrowgate_Contractor_Prequal_Form_2026.pdf",
+  "01_Company/Prequal_Certs/Morales_supervisor_qual_photo.jpg",
+  "01_Company/Profile/Org_Chart_Nov2026.pdf",
+  "01_Company/Profile/orgchart_old_2025.png",
+  "02_Sales/Brennick/Brennick_envelope_sketch.png",
+  "02_Sales/Harrowgate/CC-26-007_flaking_photo.jpg",
+  "03_Purchasing/Alumarel_FR/Bon_de_livraison_BL-26-0611.jpg",
+  "03_Purchasing/Alumarel_FR/Certificat_ISO9001_Alumarel.pdf",
+  "03_Purchasing/Alumarel_FR/facture_FA-26-0502_scan.pdf",
+  "03_Purchasing/Bayline/Bayline_packing_slip_Jan2026_scan.pdf",
+  "03_Purchasing/Bayline/gusset_carton_label.jpg",
+  "03_Purchasing/Jorvantek/jorvantek_carton_photo.jpg",
+  "03_Purchasing/Ridgeharbour/inv88412_R1_scan.pdf",
+  "03_Purchasing/Ridgeharbour/MTR_2K4417_304_SS.jpg",
+  "03_Purchasing/Ridgeharbour/MTR_B71204_tube.pdf",
+  "03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf",
+  "03_Purchasing/Ridgeharbour/Ridgeharbour_packing_slip_Sep2026.jpg",
+  "03_Purchasing/Valdora/Valdora_packing_list_Aug2026.pdf",
+  "04_Engineering/BOMs/AMB-240_BOM_RevB_printout.pdf",
+  "04_Engineering/Specs/AMB_part_photo_01.jpg",
+  "04_Engineering/Specs/AMB_part_photo_02.jpg",
+  "04_Engineering/Specs/AMB_part_photo_03.jpg",
+  "06_Quality/Manual/Quality_Policy_signed_2025.pdf",
+  "06_Quality/Procedures/Welding/WPDS-07_Rev2_shopcopy.pdf",
+  "06_Quality/Records/Calibration/overdue_sticker_torque_wrench.jpg",
+  "06_Quality/Records/Inspection/FAI_AMB-230_CMM_printout.pdf",
+  "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+  "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+  "06_Quality/Records/Inspection/Receiving_Log_Sep2026_page1.jpg",
+  "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+  "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
+  "06_Quality/Records/Supplier_Eval/Supplier_Eval_Valdora_2025.pdf",
+  "06_Quality/Records/Training/Orientation_Checklist_HFortin_2023.pdf",
+  "99_Misc/pallets_of_steel_receiving.jpg",
+  "99_Misc/scan0001.pdf",
+  "99_Misc/Screenshot_2026-08-25.png"
+ ],
+ "error_files": [],
+ "empty_files": [],
+ "by_category": {
+  "Record": 27,
+  "Invoice": 24,
+  "Engineering": 19,
+  "Certificate": 18,
+  "Email": 16,
+  "Register": 14,
+  "Procedure": 12,
+  "Photo": 10,
+  "PO": 10,
+  "OutOfScope": 9,
+  "Company": 6,
+  "Quote": 6,
+  "Log": 6,
+  "EDI": 4,
+  "Report": 3,
+  "Manual": 3,
+  "Marketing": 2,
+  "Unknown": 2,
+  "Policy": 1,
+  "Calendar": 1
+ },
+ "by_language": {
+  "en": 132,
+  "none": 41,
+  "fr": 9,
+  "unknown": 2,
+  "mixed": 1
+ },
+ "by_extension": {
+  ".pdf": 91,
+  ".xlsx": 27,
+  ".docx": 24,
+  ".jpg": 20,
+  ".eml": 18,
+  ".edi": 4,
+  ".png": 3,
+  ".csv": 3,
+  ".txt": 2,
+  ".ics": 1
+ },
+ "manifest": {
+  "listed": 193,
+  "hash_match": 170,
+  "hash_mismatch": [
+   {
+    "path": "01_Company/Equipment/IMG_20250920_1042.jpg",
+    "bytes": 242377,
+    "manifest_bytes": 236606,
+    "delta": 5771
+   },
+   {
+    "path": "01_Company/Equipment/IMG_20260610_1012.jpg",
+    "bytes": 223269,
+    "manifest_bytes": 217498,
+    "delta": 5771
+   },
+   {
+    "path": "01_Company/Equipment/IMG_20260610_1022.jpg",
+    "bytes": 233000,
+    "manifest_bytes": 227229,
+    "delta": 5771
+   },
+   {
+    "path": "01_Company/Equipment/IMG_20260610_1032.jpg",
+    "bytes": 234877,
+    "manifest_bytes": 229106,
+    "delta": 5771
+   },
+   {
+    "path": "01_Company/Equipment/R2_robot_cell_out_of_service.jpg",
+    "bytes": 296486,
+    "manifest_bytes": 290715,
+    "delta": 5771
+   },
+   {
+    "path": "01_Company/Prequal_Certs/Morales_supervisor_qual_photo.jpg",
+    "bytes": 201653,
+    "manifest_bytes": 195882,
+    "delta": 5771
+   },
+   {
+    "path": "01_Company/Profile/orgchart_old_2025.png",
+    "bytes": 89640,
+    "manifest_bytes": 83870,
+    "delta": 5770
+   },
+   {
+    "path": "02_Sales/Brennick/Brennick_envelope_sketch.png",
+    "bytes": 58317,
+    "manifest_bytes": 52547,
+    "delta": 5770
+   },
+   {
+    "path": "02_Sales/Harrowgate/CC-26-007_flaking_photo.jpg",
+    "bytes": 204686,
+    "manifest_bytes": 198915,
+    "delta": 5771
+   },
+   {
+    "path": "03_Purchasing/Alumarel_FR/Bon_de_livraison_BL-26-0611.jpg",
+    "bytes": 252896,
+    "manifest_bytes": 247125,
+    "delta": 5771
+   },
+   {
+    "path": "03_Purchasing/Bayline/gusset_carton_label.jpg",
+    "bytes": 195908,
+    "manifest_bytes": 190137,
+    "delta": 5771
+   },
+   {
+    "path": "03_Purchasing/Jorvantek/jorvantek_carton_photo.jpg",
+    "bytes": 238573,
+    "manifest_bytes": 232802,
+    "delta": 5771
+   },
+   {
+    "path": "03_Purchasing/Ridgeharbour/MTR_2K4417_304_SS.jpg",
+    "bytes": 239944,
+    "manifest_bytes": 234173,
+    "delta": 5771
+   },
+   {
+    "path": "03_Purchasing/Ridgeharbour/Ridgeharbour_packing_slip_Sep2026.jpg",
+    "bytes": 209220,
+    "manifest_bytes": 203449,
+    "delta": 5771
+   },
+   {
+    "path": "04_Engineering/Specs/AMB_part_photo_01.jpg",
+    "bytes": 138304,
+    "manifest_bytes": 132533,
+    "delta": 5771
+   },
+   {
+    "path": "04_Engineering/Specs/AMB_part_photo_02.jpg",
+    "bytes": 118238,
+    "manifest_bytes": 112467,
+    "delta": 5771
+   },
+   {
+    "path": "04_Engineering/Specs/AMB_part_photo_03.jpg",
+    "bytes": 116416,
+    "manifest_bytes": 110645,
+    "delta": 5771
+   },
+   {
+    "path": "06_Quality/Records/Calibration/overdue_sticker_torque_wrench.jpg",
+    "bytes": 226097,
+    "manifest_bytes": 220326,
+    "delta": 5771
+   },
+   {
+    "path": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+    "bytes": 192781,
+    "manifest_bytes": 187010,
+    "delta": 5771
+   },
+   {
+    "path": "06_Quality/Records/Inspection/Receiving_Log_Sep2026_page1.jpg",
+    "bytes": 183164,
+    "manifest_bytes": 177393,
+    "delta": 5771
+   },
+   {
+    "path": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+    "bytes": 230528,
+    "manifest_bytes": 224757,
+    "delta": 5771
+   },
+   {
+    "path": "99_Misc/pallets_of_steel_receiving.jpg",
+    "bytes": 246312,
+    "manifest_bytes": 240541,
+    "delta": 5771
+   },
+   {
+    "path": "99_Misc/Screenshot_2026-08-25.png",
+    "bytes": 61060,
+    "manifest_bytes": 55290,
+    "delta": 5770
+   }
+  ],
+  "not_in_manifest": [],
+  "missing_on_disk": []
+ },
+ "boilerplate_lines_ignored": [
+  "Fictitious company created for the K-Dub Hacks 2026 FABIE challenge tracks. Not a real business. Sample document, not f…"
+ ],
+ "llm_usage": {
+  "calls": 0,
+  "cache_hits": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0
+ },
+ "seconds": 3.4
+}

@@ -1,0 +1,706 @@
+{
+ "as_of": "2026-11-28",
+ "summary": {
+  "files": 193,
+  "exact_duplicate_sets": 1,
+  "version_chains": 7,
+  "chains_with_flags": 3,
+  "near_duplicate_pairs": 0,
+  "controlled_documents": 16,
+  "controlled_drafts": 7,
+  "referenced_but_missing": 5,
+  "skipped": 8,
+  "findings": 10
+ },
+ "findings": [
+  {
+   "id": "DC-001",
+   "type": "status_label_conflict",
+   "severity_hint": "major",
+   "title": "File name says FINAL, document says DRAFT: Quality_Manual_v0-1_FINAL.docx",
+   "files": [
+    "06_Quality/Manual/Quality_Manual_v0-1_FINAL.docx"
+   ],
+   "detail": "The file is named 'Quality_Manual_v0-1_FINAL.docx' but its own text reads \"# Quality Manual — v0.1 DRAFT (Consultant Template Outline)\". Anyone picking the file by name gets the wrong idea of its approval status.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-002",
+   "type": "exact_duplicate",
+   "severity_hint": "observation",
+   "title": "Identical copy of Equipment_List_2026.xlsx",
+   "files": [
+    "01_Company/Equipment/Equipment_List_2026.xlsx",
+    "99_Misc/Copy_of_Equipment_List_2026.xlsx"
+   ],
+   "detail": "Byte-for-byte identical files in different places. Keep one controlled copy; remove or mark the others so nobody edits the wrong one.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-003",
+   "type": "superseded_in_circulation",
+   "severity_hint": "observation",
+   "title": "Superseded revision of AMB-220-D01 in circulation",
+   "files": [
+    "04_Engineering/Drawings/AMB-220-D01_RevB.pdf",
+    "04_Engineering/Drawings/AMB-220-D01_RevC.pdf"
+   ],
+   "detail": "Superseded revision(s) still in circulation: AMB-220-D01_RevB.pdf. Current: AMB-220-D01_RevC.pdf. Confirm superseded copies are marked obsolete.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-004",
+   "type": "version_conflict",
+   "severity_hint": "major",
+   "title": "'FINAL' manual is older than a later draft",
+   "files": [
+    "06_Quality/Manual/Quality_Manual_v0-1_FINAL.docx",
+    "06_Quality/Manual/QM-001_v0-2.docx",
+    "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx"
+   ],
+   "detail": "'Quality_Manual_v0-1_FINAL.docx' is labelled FINAL but is superseded by later version(s) v0.2, v0.3 (DRAFT, DRAFT). The newest version is still a DRAFT, so there is no approved current version.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-005",
+   "type": "uncontrolled_copy",
+   "severity_hint": "observation",
+   "title": "Uncontrolled copy: WPDS-07_Rev2_shopcopy.pdf",
+   "files": [
+    "06_Quality/Procedures/Welding/WPDS-07_Rev2_shopcopy.pdf",
+    "06_Quality/Procedures/Welding/WPDS-07_Rev2.pdf"
+   ],
+   "detail": "'WPDS-07_Rev2_shopcopy.pdf' looks like an uncontrolled copy of 'WPDS-07_Rev2.pdf'. Copies on the shop floor must match the controlled revision or be withdrawn.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-006",
+   "type": "referenced_document_missing",
+   "severity_hint": "minor",
+   "title": "QP-03 is referenced but not in the data room",
+   "files": [
+    "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+    "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+    "06_Quality/Manual/QM-001_v0-2.docx"
+   ],
+   "detail": "3 document(s) refer to QP-03, but no such document exists. Example: \"(and the 2025 numbers stop at September), no risk procedure, QP-03 and QP-09 not written. # The Ashcombe quote CAD 9,800 plus travel for\"",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-007",
+   "type": "referenced_document_missing",
+   "severity_hint": "minor",
+   "title": "QP-09 is referenced but not in the data room",
+   "files": [
+    "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+    "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+    "06_Quality/Manual/QM-001_v0-2.docx"
+   ],
+   "detail": "3 document(s) refer to QP-09, but no such document exists. Example: \"the 2025 numbers stop at September), no risk procedure, QP-03 and QP-09 not written. # The Ashcombe quote CAD 9,800 plus travel for Stage 1 a\"",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-008",
+   "type": "referenced_document_missing",
+   "severity_hint": "minor",
+   "title": "QP-13 is referenced but not in the data room",
+   "files": [
+    "06_Quality/ISO_Project/ISO_Project_Plan.xlsx",
+    "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+    "06_Quality/Manual/QM-001_v0-2.docx"
+   ],
+   "detail": "3 document(s) refer to QP-13, but no such document exists. Example: \"done as of 2026-04-07. col1: Risks (half-page list - to become QP-13) col1: # | col2: Risk col1: 1 | col2: Teresa is the only person worki\"",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-009",
+   "type": "referenced_document_missing",
+   "severity_hint": "minor",
+   "title": "QP-14 is referenced but not in the data room",
+   "files": [
+    "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+    "06_Quality/Manual/QM-001_v0-2.docx",
+    "06_Quality/Procedures/QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx"
+   ],
+   "detail": "3 document(s) refer to QP-14, but no such document exists. Example: \"as NCRs, because we do not have a separate complaint procedure (QP-14 not written). # 9 Performance evaluation # 9.1 Monitoring, measuremen\"",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "DC-010",
+   "type": "referenced_document_missing",
+   "severity_hint": "minor",
+   "title": "QP-15 is referenced but not in the data room",
+   "files": [
+    "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx"
+   ],
+   "detail": "1 document(s) refer to QP-15, but no such document exists. Example: \"— see 0.4. Avonbrook manufactures to customer-supplied drawings. QP-15 will not be written while this exclusion applies. # 8.4 Control of ex\"",
+   "status": "proposed",
+   "verified": false
+  }
+ ],
+ "exact_duplicates": [
+  {
+   "sha256": "9d82594f15ebbd391ae5096170c9e29041580273589e3c2c54188df796996634",
+   "keep": "01_Company/Equipment/Equipment_List_2026.xlsx",
+   "duplicates": [
+    "99_Misc/Copy_of_Equipment_List_2026.xlsx"
+   ]
+  }
+ ],
+ "version_chains": [
+  {
+   "key": "QM-001",
+   "title": "77 Millrace Industrial Road, Stratford, ON N5A 9Z9 Tel. 519-555-0142 · Fax 519-555-0143 · info@avonbrook.fabieworks.com",
+   "category": "Manual",
+   "members": [
+    {
+     "path": "06_Quality/Manual/Quality_Manual_v0-1_FINAL.docx",
+     "version": "v0.1",
+     "status_label": "DRAFT",
+     "created": "2025-03-20 12:00:00+00:00",
+     "name_year": null,
+     "is_copy": false
+    },
+    {
+     "path": "06_Quality/Manual/QM-001_v0-2.docx",
+     "version": "v0.2",
+     "status_label": "DRAFT",
+     "created": "2025-09-12 12:00:00+00:00",
+     "name_year": null,
+     "is_copy": false
+    },
+    {
+     "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "version": "v0.3",
+     "status_label": "DRAFT",
+     "created": "2026-03-18 12:00:00+00:00",
+     "name_year": null,
+     "is_copy": false
+    }
+   ],
+   "latest": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+   "flags": [
+    "'Quality_Manual_v0-1_FINAL.docx' is labelled FINAL but is superseded by later version(s) v0.2, v0.3 (DRAFT, DRAFT). The newest version is still a DRAFT, so there is no approved current version.",
+    "Superseded revision(s) still in circulation: Quality_Manual_v0-1_FINAL.docx, QM-001_v0-2.docx. Current: QM-001_Quality_Manual_v0-3_DRAFT.docx. Confirm superseded copies are marked obsolete."
+   ]
+  },
+  {
+   "key": "AMB-220-D01",
+   "title": "240 160 FRONT VIEW 110 SIDE VIEW NOTES: 1. ALL DIMENSIONS IN MM. TOLERANCES UNLESS NOTED: ±0.5 MACHINED, ±1.0 FABRICATE…",
+   "category": "Engineering",
+   "members": [
+    {
+     "path": "04_Engineering/Drawings/AMB-220-D01_RevB.pdf",
+     "version": "RevB",
+     "status_label": null,
+     "created": "D:20261121135258+00'00'",
+     "name_year": null,
+     "is_copy": false
+    },
+    {
+     "path": "04_Engineering/Drawings/AMB-220-D01_RevC.pdf",
+     "version": "RevC",
+     "status_label": null,
+     "created": "D:20261121135258+00'00'",
+     "name_year": null,
+     "is_copy": false
+    }
+   ],
+   "latest": "04_Engineering/Drawings/AMB-220-D01_RevC.pdf",
+   "flags": [
+    "Superseded revision(s) still in circulation: AMB-220-D01_RevB.pdf. Current: AMB-220-D01_RevC.pdf. Confirm superseded copies are marked obsolete."
+   ]
+  },
+  {
+   "key": "WPDS-07",
+   "title": "WPDS-07_Rev2_shopcopy.pdf",
+   "category": "Procedure",
+   "members": [
+    {
+     "path": "06_Quality/Procedures/Welding/WPDS-07_Rev2.pdf",
+     "version": "Rev2",
+     "status_label": null,
+     "created": "D:20240502120000-05'00'",
+     "name_year": null,
+     "is_copy": false
+    },
+    {
+     "path": "06_Quality/Procedures/Welding/WPDS-07_Rev2_shopcopy.pdf",
+     "version": null,
+     "status_label": null,
+     "created": "D:20251014120000-05'00'",
+     "name_year": null,
+     "is_copy": true
+    }
+   ],
+   "latest": "06_Quality/Procedures/Welding/WPDS-07_Rev2_shopcopy.pdf",
+   "flags": [
+    "'WPDS-07_Rev2_shopcopy.pdf' looks like an uncontrolled copy of 'WPDS-07_Rev2.pdf'. Copies on the shop floor must match the controlled revision or be withdrawn."
+   ]
+  },
+  {
+   "key": "capabilitystatement",
+   "title": "77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada Tel 519-555-0142 · Fax 519-555-0143 · info@avonbrook.fabiewo…",
+   "category": "Company",
+   "members": [
+    {
+     "path": "01_Company/Profile/Capability_Statement_2025.pdf",
+     "version": null,
+     "status_label": null,
+     "created": "D:20250501120000-05'00'",
+     "name_year": 2025,
+     "is_copy": false
+    },
+    {
+     "path": "01_Company/Profile/capability-statement-2026-DRAFT.docx",
+     "version": null,
+     "status_label": "DRAFT",
+     "created": "2026-10-20 12:00:00+00:00",
+     "name_year": 2026,
+     "is_copy": false
+    }
+   ],
+   "latest": "01_Company/Profile/capability-statement-2026-DRAFT.docx",
+   "flags": []
+  },
+  {
+   "key": "equipmentlist",
+   "title": "Equipment List 2026",
+   "category": "Register",
+   "members": [
+    {
+     "path": "01_Company/Equipment/equipment_list_2024_v2.xlsx",
+     "version": "v2",
+     "status_label": null,
+     "created": "2024-11-12 12:00:00",
+     "name_year": 2024,
+     "is_copy": false
+    },
+    {
+     "path": "99_Misc/Copy_of_Equipment_List_2026.xlsx",
+     "version": null,
+     "status_label": null,
+     "created": "2026-04-02 12:00:00",
+     "name_year": 2026,
+     "is_copy": true
+    },
+    {
+     "path": "01_Company/Equipment/Equipment_List_2026.xlsx",
+     "version": null,
+     "status_label": null,
+     "created": "2026-04-02 12:00:00",
+     "name_year": 2026,
+     "is_copy": false
+    }
+   ],
+   "latest": "01_Company/Equipment/Equipment_List_2026.xlsx",
+   "flags": []
+  },
+  {
+   "key": "orgchart",
+   "title": "Org_Chart_Nov2026.pdf",
+   "category": "Company",
+   "members": [
+    {
+     "path": "01_Company/Profile/orgchart_old_2025.png",
+     "version": null,
+     "status_label": null,
+     "created": null,
+     "name_year": 2025,
+     "is_copy": false
+    },
+    {
+     "path": "01_Company/Profile/Org_Chart_Nov2026.pdf",
+     "version": null,
+     "status_label": null,
+     "created": "D:20261121135259+00'00'",
+     "name_year": 2026,
+     "is_copy": false
+    }
+   ],
+   "latest": "01_Company/Profile/Org_Chart_Nov2026.pdf",
+   "flags": []
+  },
+  {
+   "key": "receivinglog",
+   "title": "Receiving Log 2026",
+   "category": "Log",
+   "members": [
+    {
+     "path": "06_Quality/Records/Inspection/Receiving_Log_Sep2026_page1.jpg",
+     "version": null,
+     "status_label": null,
+     "created": null,
+     "name_year": 2026,
+     "is_copy": false
+    },
+    {
+     "path": "06_Quality/Records/Inspection/receiving_log_2026.xlsx",
+     "version": null,
+     "status_label": null,
+     "created": "2026-11-18 12:00:00",
+     "name_year": 2026,
+     "is_copy": false
+    }
+   ],
+   "latest": "06_Quality/Records/Inspection/receiving_log_2026.xlsx",
+   "flags": []
+  }
+ ],
+ "near_duplicates": [],
+ "numbering": {
+  "QM": {
+   "present": {
+    "QM-001": [
+     "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "06_Quality/Manual/QM-001_v0-2.docx",
+     "06_Quality/Manual/Quality_Manual_v0-1_FINAL.docx"
+    ]
+   },
+   "referenced_but_missing": {},
+   "unexplained_gaps": []
+  },
+  "QP": {
+   "present": {
+    "QP-01": [
+     "06_Quality/Procedures/QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx"
+    ],
+    "QP-02": [
+     "06_Quality/Procedures/QP-02_Internal_Audit_DRAFT_v0-1.docx"
+    ],
+    "QP-04": [
+     "06_Quality/Procedures/QP-04_Nonconformity_and_Corrective_Action_RevA.docx"
+    ],
+    "QP-05": [
+     "06_Quality/Procedures/QP-05_Purchasing_and_Supplier_Evaluation_RevA.docx"
+    ],
+    "QP-06": [
+     "06_Quality/Procedures/QP-06_Receiving_Inspection_RevA.docx"
+    ],
+    "QP-07": [
+     "06_Quality/Procedures/QP-07_Calibration_Control_RevA.docx"
+    ],
+    "QP-08": [
+     "06_Quality/Procedures/QP-08_Training_and_Competence_DRAFT.docx"
+    ],
+    "QP-10": [
+     "06_Quality/Procedures/QP-10_Production_Control_and_Traceability_DRAFT.docx"
+    ],
+    "QP-11": [
+     "06_Quality/Procedures/QP-11_Welding_Control_RevA.docx"
+    ],
+    "QP-12": [
+     "06_Quality/Procedures/QP-12_Final_Inspection_and_Release_RevA.docx"
+    ]
+   },
+   "referenced_but_missing": {
+    "QP-03": [
+     {
+      "file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+      "quote": "(and the 2025 numbers stop at September), no risk procedure, QP-03 and QP-09 not written. # The Ashcombe quote CAD 9,800 plus travel for"
+     },
+     {
+      "file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+      "quote": "| Policy, objectives, results | Decisions, resources | This manual; QP-03 (not written), QP-13 (not written) Sales, quoting, contract review |"
+     },
+     {
+      "file": "06_Quality/Manual/QM-001_v0-2.docx",
+      "quote": "BD. Internal audit procedure (QP-02) and management review procedure (QP-03) are not yet written. First internal audits and management review are"
+     }
+    ],
+    "QP-09": [
+     {
+      "file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+      "quote": "the 2025 numbers stop at September), no risk procedure, QP-03 and QP-09 not written. # The Ashcombe quote CAD 9,800 plus travel for Stage 1 a"
+     },
+     {
+      "file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+      "quote": "drawing, customer PO | Quote (Q-YY-NNN), sales order (SO-YY-NNNN) | QP-09 (not written) Manufacturing engineering | W. Li | Customer drawing an"
+     },
+     {
+      "file": "06_Quality/Manual/QM-001_v0-2.docx",
+      "quote": "and issues job travellers. [TBD: formal contract review procedure QP-09.] # 8.3 Design and development of products and services TBD (Avonbroo"
+     }
+    ],
+    "QP-13": [
+     {
+      "file": "06_Quality/ISO_Project/ISO_Project_Plan.xlsx",
+      "quote": "done as of 2026-04-07. col1: Risks (half-page list - to become QP-13) col1: # | col2: Risk col1: 1 | col2: Teresa is the only person worki"
+     },
+     {
+      "file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+      "quote": "results | Decisions, resources | This manual; QP-03 (not written), QP-13 (not written) Sales, quoting, contract review | M. Oyelaran | RFQ, cu"
+     },
+     {
+      "file": "06_Quality/Manual/QM-001_v0-2.docx",
+      "quote": "the ISO Project Plan spreadsheet. Formal risk assessment procedure (QP-13) is not yet written. # 6.2 Quality objectives and planning to achieve"
+     }
+    ],
+    "QP-14": [
+     {
+      "file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+      "quote": "as NCRs, because we do not have a separate complaint procedure (QP-14 not written). # 9 Performance evaluation # 9.1 Monitoring, measuremen"
+     },
+     {
+      "file": "06_Quality/Manual/QM-001_v0-2.docx",
+      "quote": "Rev A (2025-06-10) QP-13 | Risks and opportunities | Not written QP-14 | Customer complaints | Not written (handled under QP-04) Annex B — R"
+     },
+     {
+      "file": "06_Quality/Procedures/QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx",
+      "quote": "Manual (e.g., QM-001) `QP-NN`: Quality Procedure (e.g., QP-01 through QP-14) `WI-NN`: Work Instruction `F-NN`: Quality Form or Log template `WPS-"
+     }
+    ],
+    "QP-15": [
+     {
+      "file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+      "quote": "— see 0.4. Avonbrook manufactures to customer-supplied drawings. QP-15 will not be written while this exclusion applies. # 8.4 Control of ex"
+     }
+    ]
+   },
+   "unexplained_gaps": []
+  },
+  "WPDS": {
+   "present": {
+    "WPDS-07": [
+     "06_Quality/Procedures/Welding/WPDS-07_Rev2.pdf",
+     "06_Quality/Procedures/Welding/WPDS-07_Rev2_shopcopy.pdf"
+    ]
+   },
+   "referenced_but_missing": {},
+   "unexplained_gaps": []
+  }
+ },
+ "controlled_documents": [
+  {
+   "path": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+   "doc_number": "QM-001",
+   "version": "v0.3",
+   "status_label": "DRAFT",
+   "issues": [
+    "DRAFT (not approved)"
+   ]
+  },
+  {
+   "path": "06_Quality/Manual/QM-001_v0-2.docx",
+   "doc_number": "QM-001",
+   "version": "v0.2",
+   "status_label": "DRAFT",
+   "issues": [
+    "DRAFT (not approved)"
+   ]
+  },
+  {
+   "path": "06_Quality/Manual/Quality_Manual_v0-1_FINAL.docx",
+   "doc_number": "QM-001",
+   "version": "v0.1",
+   "status_label": "DRAFT",
+   "issues": [
+    "DRAFT (not approved)"
+   ]
+  },
+  {
+   "path": "06_Quality/Manual/Quality_Policy_signed_2025.pdf",
+   "doc_number": null,
+   "version": null,
+   "status_label": "FINAL",
+   "issues": [
+    "no document number",
+    "no revision/version"
+   ]
+  },
+  {
+   "path": "06_Quality/Procedures/QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx",
+   "doc_number": "QP-01",
+   "version": "v0",
+   "status_label": "DRAFT",
+   "issues": [
+    "DRAFT (not approved)"
+   ]
+  },
+  {
+   "path": "06_Quality/Procedures/QP-02_Internal_Audit_DRAFT_v0-1.docx",
+   "doc_number": "QP-02",
+   "version": "v0",
+   "status_label": "DRAFT",
+   "issues": [
+    "DRAFT (not approved)"
+   ]
+  },
+  {
+   "path": "06_Quality/Procedures/QP-04_Nonconformity_and_Corrective_Action_RevA.docx",
+   "doc_number": "QP-04",
+   "version": "RevA",
+   "status_label": null,
+   "issues": []
+  },
+  {
+   "path": "06_Quality/Procedures/QP-05_Purchasing_and_Supplier_Evaluation_RevA.docx",
+   "doc_number": "QP-05",
+   "version": "RevA",
+   "status_label": null,
+   "issues": []
+  },
+  {
+   "path": "06_Quality/Procedures/QP-06_Receiving_Inspection_RevA.docx",
+   "doc_number": "QP-06",
+   "version": "RevA",
+   "status_label": null,
+   "issues": []
+  },
+  {
+   "path": "06_Quality/Procedures/QP-07_Calibration_Control_RevA.docx",
+   "doc_number": "QP-07",
+   "version": "RevA",
+   "status_label": null,
+   "issues": []
+  },
+  {
+   "path": "06_Quality/Procedures/QP-08_Training_and_Competence_DRAFT.docx",
+   "doc_number": "QP-08",
+   "version": null,
+   "status_label": "DRAFT",
+   "issues": [
+    "no revision/version",
+    "DRAFT (not approved)"
+   ]
+  },
+  {
+   "path": "06_Quality/Procedures/QP-10_Production_Control_and_Traceability_DRAFT.docx",
+   "doc_number": "QP-10",
+   "version": null,
+   "status_label": "DRAFT",
+   "issues": [
+    "no revision/version",
+    "DRAFT (not approved)"
+   ]
+  },
+  {
+   "path": "06_Quality/Procedures/QP-11_Welding_Control_RevA.docx",
+   "doc_number": "QP-11",
+   "version": "RevA",
+   "status_label": null,
+   "issues": []
+  },
+  {
+   "path": "06_Quality/Procedures/QP-12_Final_Inspection_and_Release_RevA.docx",
+   "doc_number": "QP-12",
+   "version": "RevA",
+   "status_label": "FINAL",
+   "issues": []
+  },
+  {
+   "path": "06_Quality/Procedures/Welding/WPDS-07_Rev2.pdf",
+   "doc_number": "WPDS-07",
+   "version": "Rev2",
+   "status_label": null,
+   "issues": []
+  },
+  {
+   "path": "06_Quality/Procedures/Welding/WPDS-07_Rev2_shopcopy.pdf",
+   "doc_number": "WPDS-07",
+   "version": null,
+   "status_label": null,
+   "issues": [
+    "no revision/version"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "path": "99_Misc/Fantasy_Hockey_Pool_2025-26.xlsx",
+   "status": "skipped_junk",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "99_Misc/Holiday_Party_2025.eml",
+   "status": "skipped_junk",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "99_Misc/HR_export_contacts_DO_NOT_SHARE.xlsx",
+   "status": "skipped_privacy",
+   "reason": "Sensitive personal data (filename marks it as HR/confidential). Not opened, not indexed, never sent to an LLM."
+  },
+  {
+   "path": "99_Misc/HTX-90_hitch_plate_2019.pdf",
+   "status": "skipped_legacy",
+   "reason": "Dated 2019 in its name: older than the 5-year review window before 2026-11-28. Listed, not indexed."
+  },
+  {
+   "path": "99_Misc/HTX90_pricelist_2019.xlsx",
+   "status": "skipped_legacy",
+   "reason": "Dated 2019 in its name: older than the 5-year review window before 2026-11-28. Listed, not indexed."
+  },
+  {
+   "path": "99_Misc/Lunch_order_Friday.eml",
+   "status": "skipped_junk",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "KDub_ShivaTiwari_Intro_Presentation.pdf",
+   "status": "skipped_excluded",
+   "reason": "Hackathon briefing material placed in the data room, not a company record."
+  },
+  {
+   "path": "KDubHacks2026_Manufacturing_AI_Participant_FAQ.pdf",
+   "status": "skipped_excluded",
+   "reason": "Hackathon briefing material placed in the data room, not a company record."
+  }
+ ],
+ "out_of_scope": [
+  {
+   "path": "99_Misc/Fantasy_Hockey_Pool_2025-26.xlsx",
+   "subtype": "Non-business",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "99_Misc/Holiday_Party_2025.eml",
+   "subtype": "Non-business",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "99_Misc/HR_export_contacts_DO_NOT_SHARE.xlsx",
+   "subtype": "Sensitive personal data",
+   "reason": "Sensitive personal data (filename marks it as HR/confidential). Not opened, not indexed, never sent to an LLM."
+  },
+  {
+   "path": "99_Misc/HTX-90_hitch_plate_2019.pdf",
+   "subtype": "Legacy",
+   "reason": "Dated 2019 in its name: older than the 5-year review window before 2026-11-28. Listed, not indexed."
+  },
+  {
+   "path": "99_Misc/HTX90_pricelist_2019.xlsx",
+   "subtype": "Legacy",
+   "reason": "Dated 2019 in its name: older than the 5-year review window before 2026-11-28. Listed, not indexed."
+  },
+  {
+   "path": "99_Misc/Lunch_order_Friday.eml",
+   "subtype": "Non-business",
+   "reason": "Obvious non-business file (social/personal). Not opened or indexed."
+  },
+  {
+   "path": "99_Misc/Parking_lot_memo.docx",
+   "subtype": "Facility admin (not QMS)",
+   "reason": "Facility admin (not QMS)"
+  },
+  {
+   "path": "KDub_ShivaTiwari_Intro_Presentation.pdf",
+   "subtype": "Excluded",
+   "reason": "Hackathon briefing material placed in the data room, not a company record."
+  },
+  {
+   "path": "KDubHacks2026_Manufacturing_AI_Participant_FAQ.pdf",
+   "subtype": "Excluded",
+   "reason": "Hackathon briefing material placed in the data room, not a company record."
+  }
+ ]
+}

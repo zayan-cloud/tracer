@@ -37,3 +37,14 @@ MODEL_EXTRACT = "claude-sonnet-5-5"
 
 def has_api_key() -> bool:
     return bool(os.environ.get("ANTHROPIC_API_KEY"))
+
+# ---- Scope settings (per company; edit for a new data room) ----
+# Files matched here are listed as skipped with the reason, never indexed.
+EXCLUDE_GLOBS = [
+    ("KDub*.pdf", "Hackathon briefing material placed in the data room, not a company record."),
+]
+# Files dated (in their name) this many years or more before AS_OF are legacy.
+LEGACY_YEARS = 5
+# A text line found in at least this share of files is boilerplate (e.g. a standard
+# footer) and is ignored for language detection and emptiness checks.
+BOILERPLATE_SHARE = 0.3
