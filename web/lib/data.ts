@@ -6,6 +6,7 @@ import readinessJson from "@/data/readiness.json";
 import inventoryJson from "@/data/inventory.json";
 import docControlJson from "@/data/doc_control.json";
 import coverageJson from "@/data/coverage.json";
+import equipmentJson from "@/data/equipment.json";
 
 export type Evidence = {
   source_file: string;
@@ -151,6 +152,40 @@ export const coverage = coverageJson as unknown as {
   by_language: Record<string, number>;
 };
 export const asOf = readiness.as_of;
+
+export type EqStatus = "overdue" | "due_soon" | "ok" | "never" | "not_required";
+export type Instrument = {
+  id: string;
+  name: string;
+  used_for: string;
+  last_cal: string | null;
+  due: string | null;
+  in_use_since: string | null;
+  register_status: string;
+  certificate: string | null;
+  notes: string | null;
+  status: EqStatus;
+  days_overdue: number | null;
+  days_to_due: number | null;
+  score: number;
+  score_parts: Record<"overdue" | "accept" | "after_due" | "findings" | "jobs", number>;
+  why: string;
+  findings: { id: string; title: string; severity: string }[];
+  uses: { file: string; loc: string; date: string; quote: string; accept: boolean }[];
+  jobs: { job: string | null; part: string; date: string; ncr: string | null }[];
+  parts: string[];
+  customers: string[];
+  source: Evidence;
+  rank: number | null;
+};
+export const equipment = equipmentJson as unknown as {
+  as_of: string;
+  due_soon_days: number;
+  rule: Record<string, number>;
+  method: string;
+  counts: Record<EqStatus, number>;
+  instruments: Instrument[];
+};
 
 export const fileName = (p: string) => p.split("/").pop() ?? p;
 export const scoreOf = (s: string) => (s === "Met" ? 1 : s === "Partly" ? 0.5 : 0);

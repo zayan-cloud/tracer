@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { coverage, findings, findingsSummary, readiness, trails, verified, blasts, type Finding, type Hop } from "@/lib/data";
+import { coverage, equipment, findings, findingsSummary, readiness, trails, verified, blasts, type Finding, type Hop } from "@/lib/data";
 import { Card, SeverityBadge, Stat } from "@/components/ui";
+import { EQ_COLOR, StatusDonut } from "@/components/Equipment";
 import HumanVerified from "@/components/HumanVerified";
 
 // Presentation only: show one strong example per kind of problem, majors first.
@@ -133,6 +134,34 @@ export default function Overview() {
               <div className="text-xs text-neutral-500 mt-1">{blasts.length} blast-radius results</div>
             </Card>
           )}
+          <Card className="p-4">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="font-medium">Equipment</h2>
+              <Link href="/equipment" className="text-sm text-neutral-600 hover:underline shrink-0">Details →</Link>
+            </div>
+            <div className="flex items-center gap-3 mt-2">
+              <StatusDonut counts={equipment.counts} size={104} legend={false} />
+              <div className="text-xs text-neutral-600 space-y-0.5">
+                <div><b className="text-red-700">{equipment.counts.overdue}</b> overdue</div>
+                <div><b className="text-amber-600">{equipment.counts.due_soon}</b> due within 30 days</div>
+                <div><b className="text-emerald-700">{equipment.counts.ok}</b> OK</div>
+                <div><b className="text-gray-500">{equipment.counts.never}</b> never calibrated</div>
+              </div>
+            </div>
+            <div className="text-[11px] uppercase tracking-wide text-neutral-500 mt-3 mb-1">Fix first</div>
+            <ol className="space-y-1.5">
+              {equipment.instruments.filter((i) => i.rank && i.rank <= 3).map((i) => (
+                <li key={i.id}>
+                  <Link href={`/equipment#${i.id}`} className="flex gap-2 items-start text-sm hover:underline">
+                    <span className="text-xs font-semibold text-white rounded-full w-5 h-5 flex items-center justify-center shrink-0"
+                          style={{ background: EQ_COLOR[i.status] }}>{i.rank}</span>
+                    <span className="min-w-0"><b>{i.id}</b> <span className="text-neutral-500">{i.name}</span>
+                      <span className="block text-xs text-neutral-600">{i.why.split(" · ").slice(0, 2).join(" · ")}</span></span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </Card>
           <Card className="p-4">
             <h2 className="font-medium">Data room coverage</h2>
             <ul className="text-sm mt-2 space-y-1">

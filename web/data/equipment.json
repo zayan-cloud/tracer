@@ -1,0 +1,789 @@
+{
+ "as_of": "2026-11-28",
+ "due_soon_days": 30,
+ "rule": {
+  "per_30_days_overdue": 1,
+  "used_to_accept_product": 10,
+  "used_on_product_after_due": 10,
+  "per_linked_finding": 3,
+  "per_affected_job": 1
+ },
+ "method": "Score = 1 point per 30 days overdue (for a never-calibrated instrument: per 30 days since the register says it went into use) + 10 if it is used to accept product (named in an inspection or first-article record) + 10 if records show it used on product after its due date (or uncalibrated) + 3 per linked finding + 1 per job in its blast radius. Not in the data, so not scored: how critical each measurement is, measurement uncertainty, and spare or backup instruments. A quality professional should adjust the order.",
+ "counts": {
+  "overdue": 7,
+  "due_soon": 1,
+  "ok": 2,
+  "never": 1,
+  "not_required": 1
+ },
+ "instruments": [
+  {
+   "id": "AV-CAL-008",
+   "name": "Oven thermocouple TC-01",
+   "used_for": "Powder-coat cure oven EQ-12",
+   "last_cal": "2024-12-31",
+   "due": "2025-12-31",
+   "in_use_since": null,
+   "register_status": "OVERDUE",
+   "certificate": null,
+   "notes": null,
+   "status": "overdue",
+   "days_overdue": 332,
+   "days_to_due": null,
+   "score": 47,
+   "score_parts": {
+    "overdue": 11,
+    "accept": 0,
+    "after_due": 10,
+    "findings": 9,
+    "jobs": 17
+   },
+   "why": "332 days overdue · used on product after due date · linked to 3 findings · 17 jobs in blast radius",
+   "findings": [
+    {
+     "id": "F-001",
+     "title": "7 measuring instruments are past their calibration due date",
+     "severity": "major"
+    },
+    {
+     "id": "F-005",
+     "title": "AV-CAL-008 (Oven thermocouple TC-01) used on product after its due date 2025-12-31",
+     "severity": "major"
+    },
+    {
+     "id": "F-009",
+     "title": "Containment claim 'quarantined measuring equipment' is contradicted by later records",
+     "severity": "major"
+    }
+   ],
+   "uses": [
+    {
+     "file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-210' row 8",
+     "date": "",
+     "quote": "Op: 40 | Operation: Powder coat black + cure | Work centre: Powder coat | Equipment / gauge: EQ-12 | Notes: Record oven temp on oven log",
+     "accept": false
+    },
+    {
+     "file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.2",
+     "date": "2026-06-18",
+     "quote": "\nPage 2\n Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly\nbench.\n Powder-coat curing oven thermocouple TC-01 (calibra",
+     "accept": false
+    },
+    {
+     "file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+     "loc": "row 11 (ocr)",
+     "date": "2026-07-10",
+     "quote": "(TC-01)",
+     "accept": false
+    }
+   ],
+   "jobs": [
+    {
+     "job": "J-26-0008",
+     "part": "AMB-210",
+     "date": "2026-01-09",
+     "ncr": "NCR-26-001"
+    },
+    {
+     "job": "J-26-0041",
+     "part": "AMB-220",
+     "date": "2026-02-17",
+     "ncr": "NCR-26-003"
+    },
+    {
+     "job": "J-26-0071",
+     "part": "AMB-210",
+     "date": "2026-03-11",
+     "ncr": "NCR-26-005"
+    },
+    {
+     "job": "J-26-0218",
+     "part": "AMB-240",
+     "date": "2026-03-19",
+     "ncr": "NCR-26-006"
+    },
+    {
+     "job": "J-26-0218",
+     "part": "AMB-240",
+     "date": "2026-03-19",
+     "ncr": null
+    },
+    {
+     "job": "J-26-0102",
+     "part": "AMB-220",
+     "date": "2026-04-08",
+     "ncr": "NCR-26-007"
+    },
+    {
+     "job": "J-26-0230",
+     "part": "AMB-210",
+     "date": "2026-05-06",
+     "ncr": "NCR-26-009"
+    },
+    {
+     "job": "J-26-0298",
+     "part": "AMB-240",
+     "date": "2026-06-09",
+     "ncr": "NCR-26-011"
+    },
+    {
+     "job": "J-26-0340",
+     "part": "AMB-210",
+     "date": "2026-06-16",
+     "ncr": "NCR-26-012"
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-210",
+     "date": "2026-07-10",
+     "ncr": "NCR-26-014"
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-210",
+     "date": "2026-07-15",
+     "ncr": null
+    },
+    {
+     "job": "J-26-0466",
+     "part": "AMB-220",
+     "date": "2026-08-05",
+     "ncr": "NCR-26-015"
+    },
+    {
+     "job": "J-26-0490",
+     "part": "AMB-240",
+     "date": "2026-08-20",
+     "ncr": "NCR-26-016"
+    },
+    {
+     "job": "J-26-0533",
+     "part": "AMB-220",
+     "date": "2026-09-10",
+     "ncr": null
+    },
+    {
+     "job": "J-26-0547",
+     "part": "AMB-240",
+     "date": "2026-09-29",
+     "ncr": "NCR-26-017"
+    },
+    {
+     "job": "J-26-0578",
+     "part": "AMB-220",
+     "date": "2026-10-14",
+     "ncr": "NCR-26-018"
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-220",
+     "date": "2026-11-16",
+     "ncr": null
+    }
+   ],
+   "parts": [
+    "AMB-210",
+    "AMB-220",
+    "AMB-240"
+   ],
+   "customers": [
+    "Brennick",
+    "Harrowgate"
+   ],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 12",
+    "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324"
+   },
+   "verified": false,
+   "rank": 1
+  },
+  {
+   "id": "AV-CAL-006",
+   "name": "Torque wrench 20-100 N.m",
+   "used_for": "AMB-220 fastener torque",
+   "last_cal": "2025-02-28",
+   "due": "2026-02-28",
+   "in_use_since": null,
+   "register_status": "OVERDUE",
+   "certificate": "Calvero - on file",
+   "notes": null,
+   "status": "overdue",
+   "days_overdue": 273,
+   "days_to_due": null,
+   "score": 46,
+   "score_parts": {
+    "overdue": 9,
+    "accept": 10,
+    "after_due": 10,
+    "findings": 12,
+    "jobs": 5
+   },
+   "why": "273 days overdue · used to accept product · used on product after due date · linked to 4 findings · 5 jobs in blast radius",
+   "findings": [
+    {
+     "id": "F-001",
+     "title": "7 measuring instruments are past their calibration due date",
+     "severity": "major"
+    },
+    {
+     "id": "F-003",
+     "title": "AV-CAL-006 (Torque wrench 20-100 N.m) used on product after its due date 2026-02-28",
+     "severity": "major"
+    },
+    {
+     "id": "F-007",
+     "title": "Register says a certificate is on file for AV-CAL-006, but none exists",
+     "severity": "major"
+    },
+    {
+     "id": "F-009",
+     "title": "Containment claim 'quarantined measuring equipment' is contradicted by later records",
+     "severity": "major"
+    }
+   ],
+   "uses": [
+    {
+     "file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-220' row 10",
+     "date": "",
+     "quote": "Op: 60 | Operation: Torque check fasteners (M12 x 6) | Work centre: Assembly | Equipment / gauge: AV-CAL-006 | Notes: Torque wrench 20-100 N.m",
+     "accept": false
+    },
+    {
+     "file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.2",
+     "date": "2026-06-18",
+     "quote": "\nPage 2\n Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly\nbench.\n Powder-coat curing oven thermocouple TC-01 (calibra",
+     "accept": false
+    },
+    {
+     "file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 12 (ocr)",
+     "date": "2026-09-10",
+     "quote": "Bolt Torque | AV-CAL-006 | 80 N·m | Pass",
+     "accept": true
+    }
+   ],
+   "jobs": [
+    {
+     "job": "J-26-0102",
+     "part": "AMB-220",
+     "date": "2026-04-08",
+     "ncr": "NCR-26-007"
+    },
+    {
+     "job": "J-26-0466",
+     "part": "AMB-220",
+     "date": "2026-08-05",
+     "ncr": "NCR-26-015"
+    },
+    {
+     "job": "J-26-0533",
+     "part": "AMB-220",
+     "date": "2026-09-10",
+     "ncr": null
+    },
+    {
+     "job": "J-26-0578",
+     "part": "AMB-220",
+     "date": "2026-10-14",
+     "ncr": "NCR-26-018"
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-220",
+     "date": "2026-11-16",
+     "ncr": null
+    }
+   ],
+   "parts": [
+    "AMB-220"
+   ],
+   "customers": [
+    "Brennick"
+   ],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 10",
+    "quote": "ID: AV-CAL-006 | Instrument: Torque wrench 20-100 N.m | Used for: AMB-220 fastener torque | Interval (months): 12 | Last cal: 2025-02-28 | Due: 2026-02-28 | Status: OVERDUE | Days overdue: 265 | Certi"
+   },
+   "verified": false,
+   "rank": 2
+  },
+  {
+   "id": "AV-CAL-011",
+   "name": "CMM EQ-15 (manual, used)",
+   "used_for": "First article / AMB-230",
+   "last_cal": "never",
+   "due": null,
+   "in_use_since": "2025-09-01",
+   "register_status": "NEVER CALIBRATED",
+   "certificate": null,
+   "notes": "in use since Sep 2025",
+   "status": "never",
+   "days_overdue": null,
+   "days_to_due": null,
+   "score": 42,
+   "score_parts": {
+    "overdue": 15,
+    "accept": 10,
+    "after_due": 10,
+    "findings": 6,
+    "jobs": 1
+   },
+   "why": "never calibrated, in use since Sep 2025 · used to accept product · used on product uncalibrated · linked to 2 findings · 1 job in blast radius",
+   "findings": [
+    {
+     "id": "F-006",
+     "title": "AV-CAL-011 (CMM EQ-15 (manual, used)) has never been calibrated but is used to accept product",
+     "severity": "major"
+    },
+    {
+     "id": "F-009",
+     "title": "Containment claim 'quarantined measuring equipment' is contradicted by later records",
+     "severity": "major"
+    }
+   ],
+   "uses": [
+    {
+     "file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-230' row 9",
+     "date": "",
+     "quote": "Op: 50 | Operation: Inspection | Work centre: QC | Equipment / gauge: EQ-15 | Notes: CMM (used)",
+     "accept": false
+    },
+    {
+     "file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.2",
+     "date": "2026-06-18",
+     "quote": "\nPage 2\n Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly\nbench.\n Powder-coat curing oven thermocouple TC-01 (calibra",
+     "accept": false
+    },
+    {
+     "file": "06_Quality/Records/Inspection/FAI_AMB-230_CMM_printout.pdf",
+     "loc": "p.1 row 7 (ocr)",
+     "date": "2026-09-24",
+     "quote": "Part | AMB-230 Rev A | Machine | CMM-01",
+     "accept": true
+    }
+   ],
+   "jobs": [
+    {
+     "job": "J-26-0611",
+     "part": "AMB-230",
+     "date": "2026-09-24",
+     "ncr": null
+    }
+   ],
+   "parts": [
+    "AMB-230"
+   ],
+   "customers": [
+    "Lindqvist & Haag"
+   ],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 15",
+    "quote": "ID: AV-CAL-011 | Instrument: CMM EQ-15 (manual, used) | Used for: First article / AMB-230 | Interval (months): - | Last cal: never | Status: NEVER CALIBRATED | Notes: in use since Sep 2025"
+   },
+   "verified": false,
+   "rank": 3
+  },
+  {
+   "id": "AV-CAL-001",
+   "name": "Digital caliper 0-150 mm",
+   "used_for": "General inspection",
+   "last_cal": "2025-03-15",
+   "due": "2026-03-15",
+   "in_use_since": null,
+   "register_status": "OVERDUE",
+   "certificate": null,
+   "notes": null,
+   "status": "overdue",
+   "days_overdue": 258,
+   "days_to_due": null,
+   "score": 37,
+   "score_parts": {
+    "overdue": 8,
+    "accept": 10,
+    "after_due": 10,
+    "findings": 9,
+    "jobs": 0
+   },
+   "why": "258 days overdue · used to accept product · used on product after due date · linked to 3 findings",
+   "findings": [
+    {
+     "id": "F-001",
+     "title": "7 measuring instruments are past their calibration due date",
+     "severity": "major"
+    },
+    {
+     "id": "F-002",
+     "title": "AV-CAL-001 (Digital caliper 0-150 mm) used on product after its due date 2026-03-15",
+     "severity": "major"
+    },
+    {
+     "id": "F-009",
+     "title": "Containment claim 'quarantined measuring equipment' is contradicted by later records",
+     "severity": "major"
+    }
+   ],
+   "uses": [
+    {
+     "file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.1",
+     "date": "2026-06-18",
+     "quote": "\nPage 1\nHarrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9, Canada\n519-555-0188 · o.pritchard@harrowgate.example\nSupplier Quality Audit Report",
+     "accept": false
+    },
+    {
+     "file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 11 (ocr)",
+     "date": "2026-09-10",
+     "quote": "Dimensional | AV-CAL-001 | Per drawing | Pass",
+     "accept": true
+    }
+   ],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 5",
+    "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250"
+   },
+   "verified": false,
+   "rank": 4
+  },
+  {
+   "id": "AV-CAL-007",
+   "name": "Coating thickness gauge",
+   "used_for": "Powder coat",
+   "last_cal": "2025-04-30",
+   "due": "2026-04-30",
+   "in_use_since": null,
+   "register_status": "OVERDUE",
+   "certificate": null,
+   "notes": null,
+   "status": "overdue",
+   "days_overdue": 212,
+   "days_to_due": null,
+   "score": 36,
+   "score_parts": {
+    "overdue": 7,
+    "accept": 10,
+    "after_due": 10,
+    "findings": 9,
+    "jobs": 0
+   },
+   "why": "212 days overdue · used to accept product · used on product after due date · linked to 3 findings",
+   "findings": [
+    {
+     "id": "F-001",
+     "title": "7 measuring instruments are past their calibration due date",
+     "severity": "major"
+    },
+    {
+     "id": "F-004",
+     "title": "AV-CAL-007 (Coating thickness gauge) used on product after its due date 2026-04-30",
+     "severity": "major"
+    },
+    {
+     "id": "F-009",
+     "title": "Containment claim 'quarantined measuring equipment' is contradicted by later records",
+     "severity": "major"
+    }
+   ],
+   "uses": [
+    {
+     "file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 13 (ocr)",
+     "date": "2026-09-10",
+     "quote": "Coating Thickness | AV-CAL-007 | Per spec | Pass",
+     "accept": true
+    }
+   ],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 11",
+    "quote": "ID: AV-CAL-007 | Instrument: Coating thickness gauge | Used for: Powder coat | Interval (months): 12 | Last cal: 2025-04-30 | Due: 2026-04-30 | Status: OVERDUE | Days overdue: 204"
+   },
+   "verified": false,
+   "rank": 5
+  },
+  {
+   "id": "AV-CAL-012",
+   "name": "Granite surface plate",
+   "used_for": "Inspection",
+   "last_cal": "2024-08-15",
+   "due": "2026-08-15",
+   "in_use_since": null,
+   "register_status": "OVERDUE",
+   "certificate": "Calvero - on file",
+   "notes": null,
+   "status": "overdue",
+   "days_overdue": 105,
+   "days_to_due": null,
+   "score": 9,
+   "score_parts": {
+    "overdue": 3,
+    "accept": 0,
+    "after_due": 0,
+    "findings": 6,
+    "jobs": 0
+   },
+   "why": "105 days overdue · linked to 2 findings",
+   "findings": [
+    {
+     "id": "F-001",
+     "title": "7 measuring instruments are past their calibration due date",
+     "severity": "major"
+    },
+    {
+     "id": "F-008",
+     "title": "Register says a certificate is on file for AV-CAL-012, but none exists",
+     "severity": "major"
+    }
+   ],
+   "uses": [],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 16",
+    "quote": "ID: AV-CAL-012 | Instrument: Granite surface plate | Used for: Inspection | Interval (months): 24 | Last cal: 2024-08-15 | Due: 2026-08-15 | Status: OVERDUE | Days overdue: 97 | Certificate: Calvero -"
+   },
+   "verified": false,
+   "rank": 6
+  },
+  {
+   "id": "AV-CAL-003",
+   "name": "Micrometer 0-25 mm",
+   "used_for": "Machining",
+   "last_cal": "2025-06-30",
+   "due": "2026-06-30",
+   "in_use_since": null,
+   "register_status": "OVERDUE",
+   "certificate": null,
+   "notes": null,
+   "status": "overdue",
+   "days_overdue": 151,
+   "days_to_due": null,
+   "score": 8,
+   "score_parts": {
+    "overdue": 5,
+    "accept": 0,
+    "after_due": 0,
+    "findings": 3,
+    "jobs": 0
+   },
+   "why": "151 days overdue · linked to 1 finding",
+   "findings": [
+    {
+     "id": "F-001",
+     "title": "7 measuring instruments are past their calibration due date",
+     "severity": "major"
+    }
+   ],
+   "uses": [],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 7",
+    "quote": "ID: AV-CAL-003 | Instrument: Micrometer 0-25 mm | Used for: Machining | Interval (months): 12 | Last cal: 2025-06-30 | Due: 2026-06-30 | Status: OVERDUE | Days overdue: 143"
+   },
+   "verified": false,
+   "rank": 7
+  },
+  {
+   "id": "AV-CAL-005",
+   "name": "Height gauge 300 mm",
+   "used_for": "Inspection",
+   "last_cal": "2025-09-01",
+   "due": "2026-09-01",
+   "in_use_since": null,
+   "register_status": "OVERDUE",
+   "certificate": null,
+   "notes": null,
+   "status": "overdue",
+   "days_overdue": 88,
+   "days_to_due": null,
+   "score": 5,
+   "score_parts": {
+    "overdue": 2,
+    "accept": 0,
+    "after_due": 0,
+    "findings": 3,
+    "jobs": 0
+   },
+   "why": "88 days overdue · linked to 1 finding",
+   "findings": [
+    {
+     "id": "F-001",
+     "title": "7 measuring instruments are past their calibration due date",
+     "severity": "major"
+    }
+   ],
+   "uses": [],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 9",
+    "quote": "ID: AV-CAL-005 | Instrument: Height gauge 300 mm | Used for: Inspection | Interval (months): 12 | Last cal: 2025-09-01 | Due: 2026-09-01 | Status: OVERDUE | Days overdue: 80"
+   },
+   "verified": false,
+   "rank": 8
+  },
+  {
+   "id": "AV-CAL-002",
+   "name": "Digital caliper 0-300 mm",
+   "used_for": "General inspection",
+   "last_cal": "2025-12-20",
+   "due": "2026-12-20",
+   "in_use_since": null,
+   "register_status": "OK - due soon",
+   "certificate": "Calvero - on file",
+   "notes": null,
+   "status": "due_soon",
+   "days_overdue": null,
+   "days_to_due": 22,
+   "score": 0,
+   "score_parts": {
+    "overdue": 0,
+    "accept": 0,
+    "after_due": 0,
+    "findings": 0,
+    "jobs": 0
+   },
+   "why": "due in 22 days",
+   "findings": [],
+   "uses": [],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 6",
+    "quote": "ID: AV-CAL-002 | Instrument: Digital caliper 0-300 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-12-20 | Due: 2026-12-20 | Status: OK - due soon | Certificate: Calvero - o"
+   },
+   "verified": false,
+   "rank": 9
+  },
+  {
+   "id": "AV-CAL-004",
+   "name": "Micrometer 25-50 mm",
+   "used_for": "Machining / bushing bore",
+   "last_cal": "2026-01-10",
+   "due": "2027-01-10",
+   "in_use_since": null,
+   "register_status": "OK",
+   "certificate": "Calvero - on file",
+   "notes": null,
+   "status": "ok",
+   "days_overdue": null,
+   "days_to_due": 43,
+   "score": 0,
+   "score_parts": {
+    "overdue": 0,
+    "accept": 0,
+    "after_due": 0,
+    "findings": 0,
+    "jobs": 0
+   },
+   "why": "no issues found",
+   "findings": [],
+   "uses": [],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 8",
+    "quote": "ID: AV-CAL-004 | Instrument: Micrometer 25-50 mm | Used for: Machining / bushing bore | Interval (months): 12 | Last cal: 2026-01-10 | Due: 2027-01-10 | Status: OK | Certificate: Calvero - on file"
+   },
+   "verified": false,
+   "rank": 10
+  },
+  {
+   "id": "AV-CAL-010",
+   "name": "Thread plug gauges M10/M12",
+   "used_for": "Thread check",
+   "last_cal": "2026-03-01",
+   "due": "2027-03-01",
+   "in_use_since": null,
+   "register_status": "OK",
+   "certificate": "Calvero - on file",
+   "notes": null,
+   "status": "ok",
+   "days_overdue": null,
+   "days_to_due": 93,
+   "score": 0,
+   "score_parts": {
+    "overdue": 0,
+    "accept": 0,
+    "after_due": 0,
+    "findings": 0,
+    "jobs": 0
+   },
+   "why": "no issues found",
+   "findings": [],
+   "uses": [],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 14",
+    "quote": "ID: AV-CAL-010 | Instrument: Thread plug gauges M10/M12 | Used for: Thread check | Interval (months): 12 | Last cal: 2026-03-01 | Due: 2027-03-01 | Status: OK | Certificate: Calvero - on file"
+   },
+   "verified": false,
+   "rank": 11
+  },
+  {
+   "id": "AV-CAL-009",
+   "name": "Fillet weld gauge set",
+   "used_for": "Welding",
+   "last_cal": null,
+   "due": null,
+   "in_use_since": null,
+   "register_status": "No cal required",
+   "certificate": null,
+   "notes": "no cal required",
+   "status": "not_required",
+   "days_overdue": null,
+   "days_to_due": null,
+   "score": 0,
+   "score_parts": {
+    "overdue": 0,
+    "accept": 0,
+    "after_due": 0,
+    "findings": 0,
+    "jobs": 0
+   },
+   "why": "no issues found",
+   "findings": [],
+   "uses": [],
+   "jobs": [],
+   "parts": [],
+   "customers": [],
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 13",
+    "quote": "ID: AV-CAL-009 | Instrument: Fillet weld gauge set | Used for: Welding | Interval (months): - | Status: No cal required | Notes: no cal required"
+   },
+   "verified": false,
+   "rank": null
+  }
+ ]
+}
