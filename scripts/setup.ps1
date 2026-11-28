@@ -8,7 +8,7 @@ try {
     & .\.venv\Scripts\python.exe -m pip install -r requirements.txt
     if (-not (Test-Path ".env")) {
         Copy-Item .env.example .env
-        Write-Host "Created .env - put your ANTHROPIC_API_KEY in it." -ForegroundColor Yellow
+        Write-Host "Created .env - put your BACKBOARD_API_KEY in it." -ForegroundColor Yellow
     }
     if (Test-Path "web\package.json") { Push-Location web; npm install; Pop-Location }
     Write-Host "Setup done." -ForegroundColor Green

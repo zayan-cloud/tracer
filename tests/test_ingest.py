@@ -122,3 +122,51 @@ def test_every_entry_unverified_and_quotes_short():
         for s in e.get("signals") or []:
             assert len(s["quote"]) <= 200
         assert len(e.get("title") or "") <= 120
+
+
+def test_backboard_request_shape(monkeypatch, tmp_path):
+    """Offline: the vision call sends the file as multipart 'files', memory/web search off, then deletes the thread."""
+    calls = []
+
+    class R:
+        def __init__(self, data):
+            self._d = data
+
+        def json(self):
+            return self._d
+
+    def fake_request(method, path, **kw):
+        calls.append((method, path, kw))
+        if method == "POST":
+            return R({"content": "Job J-1 | [handwritten: oven 185?]\nLANGUAGE: en", "thread_id": "t1",
+                      "status": "COMPLETED", "input_tokens": 10, "output_tokens": 5, "cost_usd": 0.001})
+        return R({})
+
+    monkeypatch.setattr(llm, "_request", fake_request)
+    monkeypatch.setattr(config, "has_api_key", lambda: True)
+    monkeypatch.setattr(llm, "USAGE_LOG", tmp_path / "usage.jsonl")
+    monkeypatch.setattr(llm, "LLM_CACHE", tmp_path / "llm")
+    img = tmp_path / "x.jpg"
+    img.write_bytes(b"\xff\xd8fake")
+    res = llm.vision_transcribe(img, "abc123", "image/jpeg", "x.jpg", use_cache=False)
+    post = next(c for c in calls if c[0] == "POST")
+    assert post[1] == "/threads/messages"
+    assert post[2]["data"]["memory"] == "off" and post[2]["data"]["web_search"] == "off"
+    assert post[2]["files"][0][0] == "files" and post[2]["files"][0][1][2] == "image/jpeg"
+    assert ("DELETE", "/threads/t1") in [(c[0], c[1]) for c in calls]
+    assert res["language"] == "en" and "oven 185?" in res["text"]
+
+
+def test_vision_rejects_blind_reply(monkeypatch, tmp_path):
+    class R:
+        def json(self):
+            return {"content": "NO_IMAGE_RECEIVED", "thread_id": "t2", "status": "COMPLETED"}
+
+    monkeypatch.setattr(llm, "_request", lambda *a, **k: R())
+    monkeypatch.setattr(config, "has_api_key", lambda: True)
+    monkeypatch.setattr(llm, "USAGE_LOG", tmp_path / "usage.jsonl")
+    monkeypatch.setattr(llm, "LLM_CACHE", tmp_path / "llm")
+    img = tmp_path / "y.png"
+    img.write_bytes(b"png")
+    assert llm.vision_transcribe(img, "def456", "image/png", "y.png", use_cache=False) is None
+    assert not (tmp_path / "llm").exists()  # a blind reply is never cached

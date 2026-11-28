@@ -99,7 +99,7 @@ def run(use_llm: bool = True) -> dict:
     files = sorted(p for p in config.DATA_DIR.rglob("*") if p.is_file())
     llm_on = use_llm and config.has_api_key()
     print(f"Tracer ingest | data: {config.DATA_DIR} | as_of {config.AS_OF} | "
-          f"LLM: {'on' if llm_on else 'off (' + ('--no-llm' if not use_llm else 'no ANTHROPIC_API_KEY') + ')'}")
+          f"LLM: {'on' if llm_on else 'off (' + ('--no-llm' if not use_llm else 'no BACKBOARD_API_KEY') + ')'}")
     print(f"Found {len(files)} files; manifest lists {len(manifest)}.\n")
 
     TEXT_DIR.mkdir(parents=True, exist_ok=True)
@@ -291,7 +291,7 @@ def print_report(cov: dict, dc: dict) -> None:
     print(f"{cov['parsed']}/{cov['total_files']} parsed "
           f"({cov['parsed_native']} native text, {cov['parsed_vision']} via vision)")
     if cov["needs_vision"]:
-        print(f"{cov['needs_vision']} scans/photos waiting for vision (set ANTHROPIC_API_KEY and re-run)")
+        print(f"{cov['needs_vision']} scans/photos waiting for vision (set BACKBOARD_API_KEY and re-run)")
     print(f"{sum(sk.values())} skipped: " + ", ".join(f"{v} {k}" for k, v in sk.items()))
     for s in cov["skipped_files"]:
         print(f"   - {s['path']}: {s['reason']}")

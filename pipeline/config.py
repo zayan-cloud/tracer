@@ -30,13 +30,26 @@ WEB_DATA_DIR = ROOT / "web" / "data"
 # "Today" for every date check (expiries, overdue items). Configurable.
 AS_OF = date.fromisoformat(os.environ.get("TRACER_AS_OF", "2026-11-28"))
 
-# Models (see PROMPT_1.md). Keys come from .env only.
-MODEL_CLASSIFY = "claude-haiku-5-5"
-MODEL_EXTRACT = "claude-sonnet-5-5"
+# AI calls go through Backboard (one API, many providers). Key comes from .env only.
+BACKBOARD_BASE = os.environ.get("BACKBOARD_BASE_URL", "https://app.backboard.io/api")
+# Provider + model for reading scans/photos and for fallback classification.
+# Override in .env if Backboard lists a better vision model (GET /models?supports_vision=true).
+VISION_PROVIDER = os.environ.get("TRACER_VISION_PROVIDER", "openai")
+VISION_MODEL = os.environ.get("TRACER_VISION_MODEL", "gpt-4o")
+CLASSIFY_PROVIDER = os.environ.get("TRACER_CLASSIFY_PROVIDER", VISION_PROVIDER)
+CLASSIFY_MODEL = os.environ.get("TRACER_CLASSIFY_MODEL", VISION_MODEL)
+# Names used in outputs and cache keys.
+MODEL_EXTRACT = f"{VISION_PROVIDER}/{VISION_MODEL}"
+MODEL_CLASSIFY = f"{CLASSIFY_PROVIDER}/{CLASSIFY_MODEL}"
+
+
+def api_key() -> str:
+    return os.environ.get("BACKBOARD_API_KEY", "").strip()
 
 
 def has_api_key() -> bool:
-    return bool(os.environ.get("ANTHROPIC_API_KEY"))
+    k = api_key()
+    return bool(k) and k != "PASTE_KEY_HERE"
 
 # ---- Scope settings (per company; edit for a new data room) ----
 # Files matched here are listed as skipped with the reason, never indexed.

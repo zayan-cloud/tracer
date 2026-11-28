@@ -29,12 +29,14 @@ auditor does, and **a human approves every finding**. The AI never signs off.
 
 ## Trust and data control
 
-- The raw data room never leaves the company's machine and is never committed (`data/` is gitignored).
+- The raw data room stays on the company's machine and is never committed (`data/` is gitignored).
+  The only files that leave it are scans and photos sent one at a time to a vision model through Backboard,
+  each in a fresh thread with memory and web search off; the thread is deleted right after the call.
 - Every value keeps `source_file`, page/sheet/row, a short exact quote (plus English translation if French),
   a confidence score and `verified=false` until a human approves it.
 - Sensitive files (e.g. an HR contact export) and obvious junk are listed as skipped with a reason and are
   never indexed or sent to an LLM.
-- Deterministic Python rules wherever possible; Claude only for fuzzy comparisons, extraction from scans and
+- Deterministic Python rules wherever possible; an LLM (via Backboard) only for fuzzy comparisons, reading scans and
   photos, and translation.
 - ISO 9001 is referenced by clause number and title only, with our own plain-language summaries.
 
@@ -49,7 +51,7 @@ auditor does, and **a human approves every finding**. The AI never signs off.
 ```
 
 Put the data room in `data/Avonbrook/` and the manifest at `data/Avonbrook_file_list.csv`.
-Set `ANTHROPIC_API_KEY` in `.env`. Set `TRACER_AS_OF` to change "today" (default 2026-11-28).
+Set `BACKBOARD_API_KEY` in `.env` (AI calls go through Backboard; see `.env.example`). Set `TRACER_AS_OF` to change "today" (default 2026-11-28).
 
 ## Repo layout
 
