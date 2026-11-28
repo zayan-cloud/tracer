@@ -1,0 +1,156 @@
+// Derived JSON produced by the Python pipeline (copied from out/ by scripts/engine.ps1).
+// Short quotes only: the raw data room never reaches the website.
+import findingsJson from "@/data/findings.json";
+import trailsJson from "@/data/trails.json";
+import readinessJson from "@/data/readiness.json";
+import inventoryJson from "@/data/inventory.json";
+import docControlJson from "@/data/doc_control.json";
+import coverageJson from "@/data/coverage.json";
+
+export type Evidence = {
+  source_file: string;
+  loc: string;
+  quote: string;
+  role?: string;
+  confidence?: number;
+  translation?: string | null;
+};
+
+export type ClaimRef = {
+  id: string;
+  subject: string;
+  subject_type: string;
+  predicate: string;
+  value: unknown;
+  source_file: string;
+  loc: string;
+  quote: string;
+  language?: string;
+  translation?: string | null;
+  confidence?: number;
+};
+
+export type Finding = {
+  id: string;
+  check: string;
+  title: string;
+  severity: "major" | "minor" | "observation";
+  clauses: { id: string; title: string }[];
+  verdict: string;
+  claims: (ClaimRef | null)[];
+  evidence_against: Evidence[];
+  evidence_for: Evidence[];
+  explanation: string;
+  recommended_action?: string | null;
+  confidence: number;
+  status: string;
+};
+
+export type Verified = {
+  id: string;
+  title: string;
+  claims: (ClaimRef | null)[];
+  evidence_for: Evidence[];
+  clauses: { id: string; title: string }[];
+  explanation: string;
+};
+
+export type Hop = {
+  type: string;
+  title: string;
+  status: "green" | "amber" | "red";
+  date: string | null;
+  evidence: Evidence[];
+  issues: string[];
+};
+
+export type Trail = { id: string; job: string | null; part: string | null; status: string; hops: Hop[]; issues: string[] };
+
+export type Blast = {
+  id: string;
+  source: string;
+  window: { from: string; to: string };
+  why: Evidence[];
+  parts: string[];
+  routing: Evidence[];
+  jobs: { job: string | null; part: string; date: string; ncr: string | null; evidence: Evidence }[];
+  customers: { customer: string; evidence: Evidence[] }[];
+  direct_use: Evidence[];
+  note: string;
+};
+
+export type Clause = {
+  id: string;
+  title: string;
+  summary: string;
+  status: "Met" | "Partly" | "Missing";
+  why: string;
+  evidence: { path: string; category: string; subtype: string | null }[];
+  evidence_count: number;
+  findings: string[];
+  supported: string[];
+};
+
+export type InventoryEntry = {
+  id: string;
+  path: string;
+  folder: string;
+  name: string;
+  ext: string;
+  bytes: number;
+  status: string;
+  skip_reason: string | null;
+  category: string;
+  subtype: string;
+  confidence: number;
+  language: string | null;
+  text_source: string;
+  title?: string;
+  version?: string | null;
+  status_label?: string | null;
+  doc_number?: string | null;
+  manifest: string;
+};
+
+export const findings = findingsJson.findings as unknown as Finding[];
+export const verified = findingsJson.verified_claims as unknown as Verified[];
+export const findingsSummary = findingsJson.summary as unknown as {
+  findings: number;
+  by_severity: Record<string, number>;
+  supported_claims: number;
+  claim_status: Record<string, number>;
+};
+export const trails = trailsJson.trails as unknown as Trail[];
+export const blasts = trailsJson.blast_radius as unknown as Blast[];
+export const readiness = readinessJson as unknown as {
+  as_of: string;
+  ai_estimated_pct: number;
+  method: string;
+  clauses: Clause[];
+};
+export const inventory = inventoryJson as unknown as InventoryEntry[];
+export const docControl = docControlJson as unknown as {
+  summary: Record<string, number>;
+  version_chains: { key: string; title: string; category: string; members: { path: string; version: string | null; status_label: string | null; is_copy: boolean }[]; latest: string; flags: string[] }[];
+  exact_duplicates: { sha256: string; keep: string; duplicates: string[] }[];
+  numbering: Record<string, { present: Record<string, string[]>; referenced_but_missing: Record<string, { file: string; quote: string }[]>; unexplained_gaps: string[] }>;
+  skipped: { path: string; status: string; reason: string }[];
+  out_of_scope: { path: string; subtype: string; reason: string }[];
+};
+export const coverage = coverageJson as unknown as {
+  total_files: number;
+  parsed: number;
+  parsed_native: number;
+  parsed_ocr: number;
+  ocr_no_text: number;
+  ocr_no_text_files: string[];
+  skipped: Record<string, number>;
+  errors: number;
+  manifest: { listed: number; hash_match: number; hash_mismatch: { path: string; delta: number }[] };
+  by_category: Record<string, number>;
+  by_language: Record<string, number>;
+};
+export const asOf = readiness.as_of;
+
+export const fileName = (p: string) => p.split("/").pop() ?? p;
+export const scoreOf = (s: string) => (s === "Met" ? 1 : s === "Partly" ? 0.5 : 0);
