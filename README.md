@@ -30,8 +30,11 @@ auditor does, and **a human approves every finding**. The AI never signs off.
 ## Trust and data control
 
 - The raw data room stays on the company's machine and is never committed (`data/` is gitignored).
-  The only files that leave it are scans and photos sent one at a time to a vision model through Backboard,
-  each in a fresh thread with memory and web search off; the thread is deleted right after the call.
+  Scans and photos are read with local OCR (RapidOCR), so by default nothing leaves the machine.
+  Optionally (`TRACER_VISION_ENGINE=backboard`) they go one at a time to a vision model through Backboard,
+  each in a fresh thread with memory and web search off, deleted right after the call.
+- OCR keeps a confidence score per line; low-confidence text is marked `[?]`, and photos with no legible
+  text are listed for a person to review instead of being guessed at.
 - Every value keeps `source_file`, page/sheet/row, a short exact quote (plus English translation if French),
   a confidence score and `verified=false` until a human approves it.
 - Sensitive files (e.g. an HR contact export) and obvious junk are listed as skipped with a reason and are

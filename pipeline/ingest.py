@@ -26,7 +26,7 @@ from collections import Counter
 from pathlib import Path
 
 from . import classify as clf
-from . import config, doc_control, llm
+from . import config, doc_control, llm, ocr
 from .extractors import IMAGE_EXT, extract
 
 TEXT_DIR = config.OUT_DIR / "text"
@@ -97,9 +97,11 @@ def run(use_llm: bool = True) -> dict:
         sys.exit(f"Data folder not found: {config.DATA_DIR}")
     manifest = load_manifest()
     files = sorted(p for p in config.DATA_DIR.rglob("*") if p.is_file())
-    llm_on = use_llm and config.has_api_key()
+    # Backboard is only called when it is the chosen vision engine (classification fallback too).
+    llm_on = use_llm and config.has_api_key() and config.VISION_ENGINE == "backboard"
     print(f"Tracer ingest | data: {config.DATA_DIR} | as_of {config.AS_OF} | "
-          f"LLM: {'on' if llm_on else 'off (' + ('--no-llm' if not use_llm else 'no BACKBOARD_API_KEY') + ')'}")
+          f"scans/photos: {config.VISION_ENGINE}{'' if ocr.available() or config.VISION_ENGINE != 'ocr' else ' (NOT INSTALLED)'}"
+          f" | LLM: {'on' if llm_on else 'off'}")
     print(f"Found {len(files)} files; manifest lists {len(manifest)}.\n")
 
     TEXT_DIR.mkdir(parents=True, exist_ok=True)
@@ -159,13 +161,26 @@ def run(use_llm: bool = True) -> dict:
             or real_chars(segs) < doc_control_min_chars(ex)))
         partial_scan = ex.kind == "pdf" and ex.needs_vision and not whole_scan
         if (whole_scan or partial_scan) and path.suffix.lower() in MEDIA:
-            res = llm.vision_transcribe(path, sha, MEDIA[path.suffix.lower()], rel) if llm_on else None
+            res = ores = None
+            if config.VISION_ENGINE == "backboard" and llm_on:
+                res = llm.vision_transcribe(path, sha, MEDIA[path.suffix.lower()], rel)
+            if res is None and config.VISION_ENGINE in ("ocr", "backboard") and ocr.available():
+                ores = ocr.ocr_file(path, sha)   # local; also the fallback if Backboard fails
             if res:
                 vsegs = _vision_segments(res["text"])
                 segs = vsegs if whole_scan else segs + vsegs
                 vision_lang = res["language"]
                 e["text_source"] = f"vision:{res['model']}" if whole_scan else f"native+vision:{res['model']}"
                 e["status"] = "parsed_vision"
+            elif ores and ores["lines"]:
+                osegs = [{"loc": l["loc"], "text": l["text"]} for l in ores["lines"]]
+                segs = osegs if whole_scan else segs + osegs
+                e["text_source"] = f"ocr:{ores['engine']}" if whole_scan else f"native+ocr:{ores['engine']}"
+                e["status"] = "parsed_ocr"
+                e["ocr"] = {k: ores[k] for k in ("mean_conf", "low_conf_lines", "skew_deg")}
+            elif whole_scan and ores is not None:
+                e["status"] = "ocr_no_text"
+                e["text_source"] = f"ocr:{ores['engine']}"
             elif whole_scan:
                 e["status"] = "needs_vision"
             else:
@@ -204,6 +219,10 @@ def run(use_llm: bool = True) -> dict:
         head_text[e["path"]] = head
         if e["status"] == "parsed" and len(re.sub(r"\s", "", full)) < 15 and not ex.needs_vision:
             e["status"], e["skip_reason"] = "empty", "No content beyond boilerplate."
+        if e["status"] in ("parsed_ocr", "ocr_no_text") and len(re.sub(r"[\s|?\[\]]", "", full)) < 15:
+            e["status"] = "ocr_no_text"
+            e["skip_reason"] = ("Photo/scan with no legible text. What it shows must be described "
+                                "and confirmed by a person.")
         c = clf.classify(e["path"], full, e["sha256"], use_llm=llm_on)
         e.update(category=c["category"], subtype=c["subtype"], confidence=c["confidence"],
                  classified_by=c["classified_by"])
@@ -249,14 +268,19 @@ def run(use_llm: bool = True) -> dict:
 def build_coverage(entries, manifest, files, boilerplate, seconds) -> dict:
     st = Counter(e["status"] for e in entries)
     total = len(entries)
-    parsed = st["parsed"] + st["parsed_vision"]
+    parsed = st["parsed"] + st["parsed_vision"] + st["parsed_ocr"]
     on_disk = {e["path"] for e in entries}
+    ocr_entries = [e for e in entries if e["status"] == "parsed_ocr"]
     return {
         "as_of": config.AS_OF.isoformat(),
         "total_files": total,
         "parsed": parsed,
         "parsed_native": st["parsed"],
         "parsed_vision": st["parsed_vision"],
+        "parsed_ocr": st["parsed_ocr"],
+        "ocr_low_confidence_lines": sum(e["ocr"]["low_conf_lines"] for e in ocr_entries),
+        "ocr_no_text": st["ocr_no_text"],
+        "ocr_no_text_files": [e["path"] for e in entries if e["status"] == "ocr_no_text"],
         "needs_vision": st["needs_vision"],
         "empty": st["empty"],
         "errors": st["error"],
@@ -289,9 +313,15 @@ def print_report(cov: dict, dc: dict) -> None:
     print(f"\n{line}\nCOVERAGE REPORT (as of {cov['as_of']})\n{line}")
     sk = cov["skipped"]
     print(f"{cov['parsed']}/{cov['total_files']} parsed "
-          f"({cov['parsed_native']} native text, {cov['parsed_vision']} via vision)")
+          f"({cov['parsed_native']} native text, {cov['parsed_ocr']} local OCR, {cov['parsed_vision']} via vision)")
+    if cov["parsed_ocr"]:
+        print(f"   OCR lines below confidence threshold (marked [?]): {cov['ocr_low_confidence_lines']}")
+    if cov["ocr_no_text"]:
+        print(f"{cov['ocr_no_text']} photos/scans with no legible text (a person must review):")
+        for p in cov["ocr_no_text_files"]:
+            print(f"   - {p}")
     if cov["needs_vision"]:
-        print(f"{cov['needs_vision']} scans/photos waiting for vision (set BACKBOARD_API_KEY and re-run)")
+        print(f"{cov['needs_vision']} scans/photos not read (no OCR engine / vision available)")
     print(f"{sum(sk.values())} skipped: " + ", ".join(f"{v} {k}" for k, v in sk.items()))
     for s in cov["skipped_files"]:
         print(f"   - {s['path']}: {s['reason']}")

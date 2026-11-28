@@ -30,6 +30,10 @@ WEB_DATA_DIR = ROOT / "web" / "data"
 # "Today" for every date check (expiries, overdue items). Configurable.
 AS_OF = date.fromisoformat(os.environ.get("TRACER_AS_OF", "2026-11-28"))
 
+# How scans and photos are read: "ocr" = local RapidOCR (default; nothing leaves the
+# machine), "backboard" = vision model via Backboard (falls back to OCR on failure).
+VISION_ENGINE = os.environ.get("TRACER_VISION_ENGINE", "ocr").strip().lower()
+
 # AI calls go through Backboard (one API, many providers). Key comes from .env only.
 BACKBOARD_BASE = os.environ.get("BACKBOARD_BASE_URL", "https://app.backboard.io/api")
 # Provider + model for reading scans/photos and for fallback classification.

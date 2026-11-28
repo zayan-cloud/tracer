@@ -99,7 +99,8 @@ def _load(name):
 
 def test_every_file_accounted_for():
     cov = _load("coverage.json")
-    n = cov["parsed"] + cov["needs_vision"] + cov["empty"] + cov["errors"] + sum(cov["skipped"].values())
+    n = (cov["parsed"] + cov.get("ocr_no_text", 0) + cov["needs_vision"] + cov["empty"] + cov["errors"]
+         + sum(cov["skipped"].values()))
     assert n == cov["total_files"]
     assert cov["errors"] == 0
 
@@ -170,3 +171,26 @@ def test_vision_rejects_blind_reply(monkeypatch, tmp_path):
     img.write_bytes(b"png")
     assert llm.vision_transcribe(img, "def456", "image/png", "y.png", use_cache=False) is None
     assert not (tmp_path / "llm").exists()  # a blind reply is never cached
+
+
+def test_ocr_rows_survive_tilt():
+    """A tilted photo: cells on the right sit higher. They must still land on their own row."""
+    from pipeline import ocr
+
+    def box(x, y, w=80, h=20, slope=-0.04):
+        dy = slope * w
+        return [[x, y], [x + w, y + dy], [x + w, y + dy + h], [x, y + h]]
+
+    slope = -0.04
+    rows = [("Robot weld R1", "06/17", "JB", None), ("Powder coat", "06/19", "KB", "oven 185?")]
+    boxes, txts, scores = [], [], []
+    for r, cells in enumerate(rows):
+        y = 800 + r * 32
+        for c, text in enumerate(cells):
+            if text:
+                x = 300 + c * 250
+                boxes.append(box(x, y + slope * x))
+                txts.append(text)
+                scores.append(0.99)
+    out, _ = ocr._rows(boxes, txts, scores)
+    assert [o["text"] for o in out] == ["Robot weld R1 | 06/17 | JB", "Powder coat | 06/19 | KB | oven 185?"]
