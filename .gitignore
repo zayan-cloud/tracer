@@ -31,3 +31,6 @@ node_modules/
 Thumbs.db
 .vscode/
 .idea/
+
+# partial extract runs (--only) are for inspection only
+out/*_partial.json
