@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from "react";
 export type Decision = "approved" | "rejected" | "edited" | "confirmed";
 
 export type LogEntry = {
-  target: string; // finding id ("F-003") or clause ("clause:7.1.5")
+  target: string; // finding ("F-003"), clause ("clause:7.1.5") or draft ("draft:CAR-26-011")
   decision: Decision;
   by: string;
   at: string; // ISO timestamp
@@ -50,7 +50,7 @@ export function exportApprovals(): string {
 function validEntry(e: unknown): e is LogEntry {
   if (!e || typeof e !== "object") return false;
   const x = e as Record<string, unknown>;
-  return typeof x.target === "string" && /^(F-\d+|clause:[\d.]+)$/.test(x.target)
+  return typeof x.target === "string" && /^(F-\d+|clause:[\d.]+|draft:[A-Z0-9-]+)$/.test(x.target)
     && ["approved", "rejected", "edited", "confirmed"].includes(String(x.decision))
     && typeof x.by === "string" && typeof x.at === "string" && !Number.isNaN(Date.parse(x.at));
 }

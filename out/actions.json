@@ -1,0 +1,1550 @@
+{
+ "as_of": "2026-11-28",
+ "method": "Priority = 10 per major finding + 3 per minor + 1 per observation + 10 if a customer record is part of the evidence (a customer is waiting) + 5 per ISO clause in the workstream that is currently Missing. Owner roles are suggestions; dates come from the company's own plan where it gives one.",
+ "plan": {
+  "source": {
+   "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+   "loc": "para 31",
+   "quote": "With that, my plan is: calibration cleared in December; CAR-26-011 and CC-26-007 closed by mid-January; full internal audit in January–February; a proper management review with minutes in late Februa…",
+   "role": "company plan",
+   "confidence": 0.95,
+   "verified": false
+  },
+  "target": {
+   "source_file": "06_Quality/ISO_Project/Ashcombe_Certification_Quote_2026-11.pdf",
+   "loc": "p.1",
+   "quote": "Stage 1 audit: 1 auditor-day (proposed March 2027)",
+   "role": "registrar timing",
+   "confidence": 0.95,
+   "verified": false
+  },
+  "steps": [
+   {
+    "text": "calibration cleared in December",
+    "n": 1
+   },
+   {
+    "text": "CAR-26-011 and CC-26-007 closed by mid-January",
+    "n": 2
+   },
+   {
+    "text": "full internal audit in January–February",
+    "n": 3
+   },
+   {
+    "text": "a proper management review with minutes in late February",
+    "n": 4
+   },
+   {
+    "text": "Stage 1 in March",
+    "n": 5
+   }
+  ],
+  "fallback": "Without it, I'd recommend we push Stage 1 to the summer."
+ },
+ "workstreams": [
+  {
+   "id": "calibration",
+   "title": "Calibration: calibrate or withdraw overdue instruments, start a recall system",
+   "open_items": [],
+   "suggested_owner": "Quality Coordinator",
+   "severity": {
+    "major": 9
+   },
+   "clauses": [
+    "7.1.5",
+    "7.5",
+    "8.6",
+    "10.2"
+   ],
+   "missing_clauses": [
+    "7.1.5",
+    "7.5",
+    "8.6",
+    "10.2"
+   ],
+   "customer_findings": [],
+   "score": 110,
+   "score_parts": {
+    "findings": 90,
+    "customer": 0,
+    "missing_clauses": 20
+   },
+   "plan_step": 1,
+   "when": "calibration cleared in December",
+   "items": [
+    {
+     "id": "F-001",
+     "title": "7 measuring instruments are past their calibration due date",
+     "severity": "major",
+     "action": "Calibrate or withdraw each instrument; assess product measured since the due date (see blast radius).",
+     "clauses": [
+      "7.1.5"
+     ]
+    },
+    {
+     "id": "F-002",
+     "title": "AV-CAL-001 (Digital caliper 0-150 mm) used on product after its due date 2026-03-15",
+     "severity": "major",
+     "action": "Assess and, if needed, recall product checked with this instrument since the due date.",
+     "clauses": [
+      "7.1.5",
+      "8.6"
+     ]
+    },
+    {
+     "id": "F-003",
+     "title": "AV-CAL-006 (Torque wrench 20-100 N.m) used on product after its due date 2026-02-28",
+     "severity": "major",
+     "action": "Assess and, if needed, recall product checked with this instrument since the due date.",
+     "clauses": [
+      "7.1.5",
+      "8.6"
+     ]
+    },
+    {
+     "id": "F-004",
+     "title": "AV-CAL-007 (Coating thickness gauge) used on product after its due date 2026-04-30",
+     "severity": "major",
+     "action": "Assess and, if needed, recall product checked with this instrument since the due date.",
+     "clauses": [
+      "7.1.5",
+      "8.6"
+     ]
+    },
+    {
+     "id": "F-005",
+     "title": "AV-CAL-008 (Oven thermocouple TC-01) used on product after its due date 2025-12-31",
+     "severity": "major",
+     "action": "Assess and, if needed, recall product checked with this instrument since the due date.",
+     "clauses": [
+      "7.1.5",
+      "8.6"
+     ]
+    },
+    {
+     "id": "F-006",
+     "title": "AV-CAL-011 (CMM EQ-15 (manual, used)) has never been calibrated but is used to accept product",
+     "severity": "major",
+     "action": "Calibrate before further use; re-verify the first articles measured on it.",
+     "clauses": [
+      "7.1.5",
+      "8.6"
+     ]
+    },
+    {
+     "id": "F-007",
+     "title": "Register says a certificate is on file for AV-CAL-006, but none exists",
+     "severity": "major",
+     "action": "Obtain the certificate from the calibration lab or correct the register.",
+     "clauses": [
+      "7.1.5",
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-008",
+     "title": "Register says a certificate is on file for AV-CAL-012, but none exists",
+     "severity": "major",
+     "action": "Obtain the certificate from the calibration lab or correct the register.",
+     "clauses": [
+      "7.1.5",
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-009",
+     "title": "Containment claim 'quarantined measuring equipment' is contradicted by later records",
+     "severity": "major",
+     "action": "Physically quarantine and tag the instruments; record the containment with dates and names.",
+     "clauses": [
+      "10.2",
+      "7.1.5"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "rank": 1
+  },
+  {
+   "id": "capa",
+   "title": "Corrective actions and customer complaints",
+   "open_items": [
+    "CAR-26-011",
+    "CC-26-007",
+    "NCR-26-006",
+    "NCR-26-014"
+   ],
+   "suggested_owner": "Quality Coordinator with Operations",
+   "severity": {
+    "major": 6,
+    "minor": 2
+   },
+   "clauses": [
+    "5.1",
+    "8.7",
+    "9.1.2",
+    "10.2"
+   ],
+   "missing_clauses": [
+    "5.1",
+    "8.7",
+    "9.1.2",
+    "10.2"
+   ],
+   "customer_findings": [
+    "F-011",
+    "F-013",
+    "F-014"
+   ],
+   "score": 96,
+   "score_parts": {
+    "findings": 66,
+    "customer": 10,
+    "missing_clauses": 20
+   },
+   "plan_step": 2,
+   "when": "CAR-26-011 and CC-26-007 closed by mid-January",
+   "items": [
+    {
+     "id": "F-010",
+     "title": "CAR-26-011: root cause / corrective action not recorded",
+     "severity": "major",
+     "action": "Complete the investigation (e.g. 5-why / 8D), record cause, action and effectiveness check.",
+     "clauses": [
+      "10.2"
+     ]
+    },
+    {
+     "id": "F-011",
+     "title": "CAR-26-011 is 105 days past its due date 2026-08-15",
+     "severity": "major",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "10.2",
+      "9.1.2"
+     ]
+    },
+    {
+     "id": "F-012",
+     "title": "CC-26-007: root cause / corrective action not recorded",
+     "severity": "major",
+     "action": "Complete the investigation (e.g. 5-why / 8D), record cause, action and effectiveness check.",
+     "clauses": [
+      "10.2"
+     ]
+    },
+    {
+     "id": "F-013",
+     "title": "8D / corrective action requested for CC-26-007 by 2026-08-08 was never produced",
+     "severity": "major",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "10.2",
+      "9.1.2",
+      "8.7"
+     ]
+    },
+    {
+     "id": "F-014",
+     "title": "Customer deadline 2026-10-16 has passed: risk of 'conditional' status",
+     "severity": "major",
+     "action": "Escalate now: send the overdue response and confirm the customer's current status.",
+     "clauses": [
+      "9.1.2",
+      "10.2",
+      "5.1"
+     ]
+    },
+    {
+     "id": "F-020",
+     "title": "NCR-26-006 open for 254 days with a 'use as is' disposition",
+     "severity": "major",
+     "action": "Decide and record disposition, cause and closure; get concession if needed.",
+     "clauses": [
+      "8.7",
+      "10.2"
+     ]
+    },
+    {
+     "id": "F-025",
+     "title": "NCR-26-006: root cause / corrective action not recorded",
+     "severity": "minor",
+     "action": "Complete the investigation (e.g. 5-why / 8D), record cause, action and effectiveness check.",
+     "clauses": [
+      "10.2"
+     ]
+    },
+    {
+     "id": "F-031",
+     "title": "NCR-26-014 open for 141 days",
+     "severity": "minor",
+     "action": "Decide and record disposition, cause and closure; get concession if needed.",
+     "clauses": [
+      "8.7",
+      "10.2"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "rank": 2
+  },
+  {
+   "id": "doc_control",
+   "title": "Document control: manual status, missing procedures, uncontrolled copies",
+   "open_items": [],
+   "suggested_owner": "Quality Coordinator",
+   "severity": {
+    "major": 2,
+    "minor": 5,
+    "observation": 3
+   },
+   "clauses": [
+    "7.5"
+   ],
+   "missing_clauses": [
+    "7.5"
+   ],
+   "customer_findings": [],
+   "score": 43,
+   "score_parts": {
+    "findings": 38,
+    "customer": 0,
+    "missing_clauses": 5
+   },
+   "plan_step": null,
+   "when": "Before Stage 1",
+   "items": [
+    {
+     "id": "F-015",
+     "title": "File name says FINAL, document says DRAFT: Quality_Manual_v0-1_FINAL.docx",
+     "severity": "major",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-016",
+     "title": "'FINAL' manual is older than a later draft",
+     "severity": "major",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-026",
+     "title": "QP-03 is referenced but not in the data room",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-027",
+     "title": "QP-09 is referenced but not in the data room",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-028",
+     "title": "QP-13 is referenced but not in the data room",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-029",
+     "title": "QP-14 is referenced but not in the data room",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-030",
+     "title": "QP-15 is referenced but not in the data room",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-041",
+     "title": "Identical copy of Equipment_List_2026.xlsx",
+     "severity": "observation",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-042",
+     "title": "Superseded revision of AMB-220-D01 in circulation",
+     "severity": "observation",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    },
+    {
+     "id": "F-043",
+     "title": "Uncontrolled copy: WPDS-07_Rev2_shopcopy.pdf",
+     "severity": "observation",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.5"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "rank": 3
+  },
+  {
+   "id": "suppliers",
+   "title": "Suppliers: approved list, certificates and re-evaluations",
+   "open_items": [],
+   "suggested_owner": "Purchasing",
+   "severity": {
+    "major": 3,
+    "minor": 2,
+    "observation": 1
+   },
+   "clauses": [
+    "8.4"
+   ],
+   "missing_clauses": [
+    "8.4"
+   ],
+   "customer_findings": [],
+   "score": 42,
+   "score_parts": {
+    "findings": 37,
+    "customer": 0,
+    "missing_clauses": 5
+   },
+   "plan_step": null,
+   "when": "Before Stage 1",
+   "items": [
+    {
+     "id": "F-021",
+     "title": "Alumarel inc.: ASL says 'ISO 9001 - valid' but the certificate expired 2026-06-30",
+     "severity": "major",
+     "action": "Request the renewed certificate or re-evaluate the supplier; update the ASL.",
+     "clauses": [
+      "8.4"
+     ]
+    },
+    {
+     "id": "F-022",
+     "title": "Jorvantek Components Co., Ltd. is bought from but is not on the approved supplier list",
+     "severity": "major",
+     "action": "Evaluate and approve (or stop buying); review product already received from this supplier.",
+     "clauses": [
+      "8.4"
+     ]
+    },
+    {
+     "id": "F-023",
+     "title": "Bayline Industrial Supply (Example) Ltd. is bought from but is not on the approved supplier list",
+     "severity": "major",
+     "action": "Evaluate and approve (or stop buying); review product already received from this supplier.",
+     "clauses": [
+      "8.4"
+     ]
+    },
+    {
+     "id": "F-035",
+     "title": "Kestwood Fastener Co.: certificate scope does not cover grease fittings",
+     "severity": "minor",
+     "action": "Evaluate these items separately (e.g. receiving inspection, CoC) or get a scope statement.",
+     "clauses": [
+      "8.4"
+     ]
+    },
+    {
+     "id": "F-036",
+     "title": "Supplier re-evaluation due 2026-11-25 has passed (Supplier_Eval_Valdora_2025.pdf)",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "8.4"
+     ]
+    },
+    {
+     "id": "F-044",
+     "title": "Maquinados Técnicos Valdora, S.A. de C.V.: ISO 9001 certificate expires 2026-12-15 (17 days)",
+     "severity": "observation",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "8.4"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "rank": 4
+  },
+  {
+   "id": "management_review",
+   "title": "Management review and quality objectives",
+   "open_items": [],
+   "suggested_owner": "Top management",
+   "severity": {
+    "major": 1,
+    "minor": 3
+   },
+   "clauses": [
+    "5.1",
+    "6.2",
+    "9.1",
+    "9.3",
+    "10.2"
+   ],
+   "missing_clauses": [
+    "5.1",
+    "9.3",
+    "10.2"
+   ],
+   "customer_findings": [],
+   "score": 34,
+   "score_parts": {
+    "findings": 19,
+    "customer": 0,
+    "missing_clauses": 15
+   },
+   "plan_step": 4,
+   "when": "a proper management review with minutes in late February",
+   "items": [
+    {
+     "id": "F-019",
+     "title": "No record of a management review (no minutes, decisions or actions)",
+     "severity": "major",
+     "action": "Hold the review with all required inputs; record attendees, decisions and actions.",
+     "clauses": [
+      "9.3",
+      "5.1"
+     ]
+    },
+    {
+     "id": "F-032",
+     "title": "Objective 'On-time delivery' missed in 4 of 9 months",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "6.2",
+      "9.1",
+      "10.2"
+     ]
+    },
+    {
+     "id": "F-033",
+     "title": "Objective 'Scrap (% of material cost)' missed in 4 of 9 months",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "6.2",
+      "9.1",
+      "10.2"
+     ]
+    },
+    {
+     "id": "F-034",
+     "title": "Quality objectives tracking stops after Sep 2025",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "6.2",
+      "9.1"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "rank": 5
+  },
+  {
+   "id": "scope",
+   "title": "Scope: decide whether the design (8.3) exclusion still holds",
+   "open_items": [],
+   "suggested_owner": "Top management",
+   "severity": {
+    "major": 1
+   },
+   "clauses": [
+    "4.3",
+    "8.3"
+   ],
+   "missing_clauses": [
+    "4.3",
+    "8.3"
+   ],
+   "customer_findings": [
+    "F-017"
+   ],
+   "score": 30,
+   "score_parts": {
+    "findings": 10,
+    "customer": 10,
+    "missing_clauses": 10
+   },
+   "plan_step": null,
+   "when": "Before Stage 1",
+   "items": [
+    {
+     "id": "F-017",
+     "title": "Design (8.3) exclusion in the quality manual is contradicted by design work for a customer",
+     "severity": "major",
+     "action": "Management decision on 8.3 scope before the Stage 1 audit; record it in the manual.",
+     "clauses": [
+      "8.3",
+      "4.3"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "rank": 6
+  },
+  {
+   "id": "training",
+   "title": "Training and welder qualifications",
+   "open_items": [],
+   "suggested_owner": "Production supervisor",
+   "severity": {
+    "major": 1,
+    "minor": 4,
+    "observation": 1
+   },
+   "clauses": [
+    "7.2",
+    "7.3"
+   ],
+   "missing_clauses": [],
+   "customer_findings": [],
+   "score": 23,
+   "score_parts": {
+    "findings": 23,
+    "customer": 0,
+    "missing_clauses": 0
+   },
+   "plan_step": null,
+   "when": "Before Stage 1",
+   "items": [
+    {
+     "id": "F-024",
+     "title": "Ewa Zielinski: welding qualification lapsed (LAPSED May-2026) but still assigned welding work",
+     "severity": "major",
+     "action": "Re-qualify before further welding; review welds made since the lapse.",
+     "clauses": [
+      "7.2"
+     ]
+    },
+    {
+     "id": "F-037",
+     "title": "Priya Raman (started 2026-09-08) has no orientation record",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.2",
+      "7.3"
+     ]
+    },
+    {
+     "id": "F-038",
+     "title": "Colin Ferreira works on 'CMM' with no training recorded",
+     "severity": "minor",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.2"
+     ]
+    },
+    {
+     "id": "F-039",
+     "title": "Tyler Novak: welding qualification lapsed (LAPSED Aug-2026)",
+     "severity": "minor",
+     "action": "Re-qualify before further welding; review welds made since the lapse.",
+     "clauses": [
+      "7.2"
+     ]
+    },
+    {
+     "id": "F-040",
+     "title": "Hugo Fortin: welding qualification lapsed (LAPSED Oct-2026)",
+     "severity": "minor",
+     "action": "Re-qualify before further welding; review welds made since the lapse.",
+     "clauses": [
+      "7.2"
+     ]
+    },
+    {
+     "id": "F-045",
+     "title": "Andrés Morales: qualification expires soon (Supervisor qual. exp 2026-12-31)",
+     "severity": "observation",
+     "action": "Decide the fix and record it.",
+     "clauses": [
+      "7.2"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "rank": 7
+  },
+  {
+   "id": "internal_audit",
+   "title": "Internal audits: run the planned audit programme",
+   "open_items": [],
+   "suggested_owner": "Quality Coordinator plus a trained internal auditor",
+   "severity": {
+    "major": 1
+   },
+   "clauses": [
+    "9.2"
+   ],
+   "missing_clauses": [
+    "9.2"
+   ],
+   "customer_findings": [],
+   "score": 15,
+   "score_parts": {
+    "findings": 10,
+    "customer": 0,
+    "missing_clauses": 5
+   },
+   "plan_step": 3,
+   "when": "full internal audit in January–February",
+   "items": [
+    {
+     "id": "F-018",
+     "title": "9 planned internal audits have no status or report",
+     "severity": "major",
+     "action": "Train auditors, run the audits, keep checklists and reports.",
+     "clauses": [
+      "9.2"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "rank": 8
+  }
+ ],
+ "drafts": [
+  {
+   "id": "DRAFT-CAR-26-011",
+   "kind": "car_response",
+   "ref": "CAR-26-011",
+   "title": "CAR-26-011: corrective action response (draft)",
+   "purpose": "Reply to the customer's corrective action request, item by item.",
+   "header": [
+    [
+     "CAR Number",
+     "CAR-26-011",
+     {
+      "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+      "loc": "table 1 row 1",
+      "quote": "CAR Number | CAR-26-011",
+      "role": "CAR form",
+      "confidence": 0.95,
+      "verified": false
+     }
+    ],
+    [
+     "Audit Source",
+     "Harrowgate Audit (2026-06-18)",
+     {
+      "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+      "loc": "table 1 row 2",
+      "quote": "Audit Source | Harrowgate Audit (2026-06-18)",
+      "role": "CAR form",
+      "confidence": 0.95,
+      "verified": false
+     }
+    ],
+    [
+     "Issue Date",
+     "2026-06-20",
+     {
+      "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+      "loc": "table 1 row 3",
+      "quote": "Issue Date | 2026-06-20",
+      "role": "CAR form",
+      "confidence": 0.95,
+      "verified": false
+     }
+    ],
+    [
+     "Due Date",
+     "2026-08-15",
+     {
+      "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+      "loc": "table 1 row 4",
+      "quote": "Due Date | 2026-08-15",
+      "role": "CAR form",
+      "confidence": 0.95,
+      "verified": false
+     }
+    ],
+    [
+     "Owner",
+     "Teresa Lindgren",
+     {
+      "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+      "loc": "table 1 row 5",
+      "quote": "Owner | Teresa Lindgren",
+      "role": "CAR form",
+      "confidence": 0.95,
+      "verified": false
+     }
+    ],
+    [
+     "Customer status",
+     "CAR-26-011 from the 18 June supplier audit was due 15 August and is still open. Harrowgate will move Avonbrook to \"conditional\" status if this is not received by 16 October.",
+     {
+      "source_file": "02_Sales/Harrowgate/RE_RE_CAR-26-011_followup.eml",
+      "loc": "body line 3",
+      "quote": "CAR-26-011 from the 18 June supplier audit was due 15 August and is still open. Harrowgate will move Avonbrook to \"conditional\" status if this is not received by 16 October.",
+      "role": "customer correspondence",
+      "confidence": 0.95,
+      "verified": false
+     }
+    ]
+   ],
+   "sections": [
+    {
+     "heading": "Status",
+     "blocks": [
+      {
+       "kind": "warning",
+       "text": "CAR-26-011 is 105 days past its due date 2026-08-15. The corrective action response was due to the customer and no closure record exists.",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+         "loc": "table 1 row 4",
+         "quote": "Due Date | 2026-08-15",
+         "role": "due date",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "02_Sales/Harrowgate/RE_RE_CAR-26-011_followup.eml",
+         "loc": "header Subject",
+         "quote": "Subject: RE: RE: CAR-26-011 Follow-up",
+         "role": "customer follow-up",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "02_Sales/Harrowgate/RE_RE_CAR-26-011_followup.eml",
+         "loc": "body line 3",
+         "quote": "CAR-26-011 from the 18 June supplier audit was due 15 August and is still open. Harrowgate will move Avonbrook to \"conditional\" status if this is not received …",
+         "role": "customer follow-up",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ],
+       "findings": [
+        "F-011"
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Confirm the reply goes to the customer's supplier quality contact named in the correspondence, signed by the CAR owner.",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "Containment",
+     "blocks": [
+      {
+       "kind": "fact",
+       "text": "Containment recorded on the CAR form:",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+         "loc": "para 9",
+         "quote": "Containment Action: F1: Quarantined affected measuring equipment pending calibration verification.",
+         "role": "CAR form",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "warning",
+       "text": "Do not send this containment statement as written: later records contradict it. CAR-26-011_Harrowgate_audit.docx (dated 2026-06-20) states the affected equipment was quarantined. The calibration register still lists the instruments as overdue (not withdrawn), and records after that date show them still in use on product.",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+         "loc": "para 9",
+         "quote": "Containment Action: F1: Quarantined affected measuring equipment pending calibration verification.",
+         "role": "",
+         "confidence": 0.855,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+         "loc": "p.1 row 11 (ocr)",
+         "quote": "Dimensional | AV-CAL-001 | Per drawing | Pass",
+         "role": "AV-CAL-001 used on product 2026-09-10, after the claim",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+         "loc": "p.1 row 12 (ocr)",
+         "quote": "Bolt Torque | AV-CAL-006 | 80 N·m | Pass",
+         "role": "AV-CAL-006 used on product 2026-09-10, after the claim",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+         "loc": "p.1 row 13 (ocr)",
+         "quote": "Coating Thickness | AV-CAL-007 | Per spec | Pass",
+         "role": "AV-CAL-007 used on product 2026-09-10, after the claim",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ],
+       "findings": [
+        "F-009"
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Record what was really contained: which instruments were tagged and withdrawn, by whom, on what date.",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "F1: Overdue calibration",
+     "blocks": [
+      {
+       "kind": "fact",
+       "text": "Auditor's finding (Major):",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+         "loc": "p.1",
+         "quote": "F1 (Major) — Measuring and Monitoring Equipment Overdue for Calibration: Multiple active inspection and process-monitoring instruments on the shop floor were found past their calibration due dates wi…",
+         "role": "auditor's finding",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "fact",
+       "text": "What the records show today (Tracer findings):",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+         "loc": "sheet 'Register' row 5",
+         "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
+         "role": "register row",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+         "loc": "para 9",
+         "quote": "Containment Action: F1: Quarantined affected measuring equipment pending calibration verification.",
+         "role": "",
+         "confidence": 0.855,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+         "loc": "sheet 'Register' row 5",
+         "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
+         "role": "register row",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ],
+       "findings": [
+        "F-001",
+        "F-009",
+        "F-002",
+        "F-003"
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Root cause: state why this happened (for example a 5-why). Tracer does not decide the cause.",
+       "evidence": []
+      },
+      {
+       "kind": "proposal",
+       "text": "Calibrate or withdraw each instrument; assess product measured since the due date (see blast radius).",
+       "evidence": [],
+       "findings": [
+        "F-001",
+        "F-009",
+        "F-002",
+        "F-003"
+       ]
+      },
+      {
+       "kind": "proposal",
+       "text": "Physically quarantine and tag the instruments; record the containment with dates and names.",
+       "evidence": [],
+       "findings": [
+        "F-001",
+        "F-009",
+        "F-002",
+        "F-003"
+       ]
+      },
+      {
+       "kind": "proposal",
+       "text": "Assess and, if needed, recall product checked with this instrument since the due date.",
+       "evidence": [],
+       "findings": [
+        "F-001",
+        "F-009",
+        "F-002",
+        "F-003"
+       ]
+      },
+      {
+       "kind": "proposal",
+       "text": "Fix instruments in this order (Tracer priority rule): AV-CAL-008 Oven thermocouple TC-01, AV-CAL-006 Torque wrench 20-100 N.m, AV-CAL-011 CMM EQ-15 (manual, used), AV-CAL-001 Digital caliper 0-150 mm, AV-CAL-007 Coating thickness gauge.",
+       "evidence": [],
+       "findings": [
+        "F-001",
+        "F-009",
+        "F-002",
+        "F-003"
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Effectiveness check: how and when you will confirm the action worked (for example re-audit the same records in 60 days).",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "F2: No internal audits / management review",
+     "blocks": [
+      {
+       "kind": "fact",
+       "text": "Auditor's finding (Major):",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+         "loc": "p.2",
+         "quote": "F2 (Major) — Absence of Internal Audits and Management Review: No objective evidence was available to demonstrate that internal quality audits or formal management reviews have been conducted. ",
+         "role": "auditor's finding",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "fact",
+       "text": "What the records show today (Tracer findings):",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+         "loc": "sheet '2026 Programme' row 5",
+         "quote": "Audit no.: IA-26-01 | Process / area: Purchasing & supplier control | ISO 9001:2015 clause: 8.4 Control of externally provided processes, products and services | Planned: Apr 2026 | Auditor: T. Lindg…",
+         "role": "planned, no status/report",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ],
+       "findings": [
+        "F-018",
+        "F-019"
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Root cause: state why this happened (for example a 5-why). Tracer does not decide the cause.",
+       "evidence": []
+      },
+      {
+       "kind": "proposal",
+       "text": "Train auditors, run the audits, keep checklists and reports.",
+       "evidence": [],
+       "findings": [
+        "F-018",
+        "F-019"
+       ]
+      },
+      {
+       "kind": "proposal",
+       "text": "Hold the review with all required inputs; record attendees, decisions and actions.",
+       "evidence": [],
+       "findings": [
+        "F-018",
+        "F-019"
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Effectiveness check: how and when you will confirm the action worked (for example re-audit the same records in 60 days).",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "F3: Incomplete powder-coat cure records",
+     "blocks": [
+      {
+       "kind": "fact",
+       "text": "Auditor's finding (Minor):",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+         "loc": "p.2",
+         "quote": "F3 (Minor) — Incomplete Powder-Coat Cure Records: Review of the powder-coat oven temperature and dwell log for May–June 2026 revealed missing batch entries and incomplete cure-time/temperature sign-o…",
+         "role": "auditor's finding",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "fact",
+       "text": "What the records show today: No log entry for 2026-06-19 (the day of 'Powder coat'); the log only starts 2026-06-22; 2026-06-29: actual 186 vs setpoint 200 (-14); 2026-06-30: actual 184 vs setpoint 200 (-16).",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+         "loc": "row 6 (ocr)",
+         "quote": "Period | June 22 to July 10, 2026 | Time at Temp | 10 min",
+         "role": "log period",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+         "loc": "row 15 (ocr)",
+         "quote": "06/29 | Load D | 200 | 186 | 10 min | KB",
+         "role": "out of tolerance",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Root cause: state why this happened (for example a 5-why). Tracer does not decide the cause.",
+       "evidence": []
+      },
+      {
+       "kind": "proposal",
+       "text": "Add a sign-off on every log entry (date, load, setpoint, actual, initials) and a weekly review of the log.",
+       "evidence": [],
+       "findings": []
+      },
+      {
+       "kind": "todo",
+       "text": "Effectiveness check: how and when you will confirm the action worked (for example re-audit the same records in 60 days).",
+       "evidence": []
+      }
+     ]
+    }
+   ],
+   "related_findings": [
+    "F-001",
+    "F-002",
+    "F-003",
+    "F-009",
+    "F-010",
+    "F-011",
+    "F-018",
+    "F-019"
+   ],
+   "status": "DRAFT",
+   "verified": false
+  },
+  {
+   "id": "DRAFT-8D-CC-26-007",
+   "kind": "8d",
+   "ref": "CC-26-007",
+   "title": "8D report for complaint CC-26-007 (draft)",
+   "purpose": "Eight-discipline problem-solving report requested by the customer.",
+   "header": [
+    [
+     "Complaint",
+     "CC-26-007",
+     null
+    ],
+    [
+     "Job",
+     "J-26-0412",
+     null
+    ],
+    [
+     "Part",
+     "AMB-210",
+     null
+    ],
+    [
+     "NCR",
+     "NCR-26-014",
+     {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 42",
+      "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    ],
+    [
+     "Customer deadline",
+     "2026-08-08",
+     {
+      "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+      "loc": "body line 17",
+      "quote": "> We request immediate containment, an 8D/corrective action within 30 days, and reference this as complaint CC-26-007.",
+      "role": "",
+      "confidence": 0.855,
+      "verified": false
+     }
+    ]
+   ],
+   "sections": [
+    {
+     "heading": "D1 Team",
+     "blocks": [
+      {
+       "kind": "todo",
+       "text": "Name the team: a lead, someone from production (powder coat), quality, and the person who signs off.",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "D2 Problem description",
+     "blocks": [
+      {
+       "kind": "fact",
+       "text": "What the customer reported:",
+       "evidence": [
+        {
+         "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+         "loc": "header Subject",
+         "quote": "Subject: RE: Complaint CC-26-007: Powder-coat flaking on AMB-210 (HAG-77104) lot J-26-0412",
+         "role": "customer complaint",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+         "loc": "body line 10",
+         "quote": "[Attachment: CC-26-007_flaking_photo.jpg]",
+         "role": "customer complaint",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+         "loc": "body line 15",
+         "quote": "> We have found powder-coat flaking on AMB-210 (HAG-77104) from lot J-26-0412 (500 pcs invoiced on INV-26-0598) at Harrowgate's line. 37 pcs have been rejected so far. The tape test failed.",
+         "role": "customer complaint",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "fact",
+       "text": "Internal NCR:",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+         "loc": "sheet 'NCR Log' row 42",
+         "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+         "role": "NCR log",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Confirm quantity affected, how the defect was detected, and the customer's part and lot numbers.",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "D3 Containment",
+     "blocks": [
+      {
+       "kind": "warning",
+       "text": "No record of containment results was found in the data room (what was sorted, quarantined or reworked).",
+       "evidence": [],
+       "findings": []
+      },
+      {
+       "kind": "proposal",
+       "text": "Extend containment beyond this lot: Process condition on EQ-12 (out-of-tolerance / repeated reports, from 2026-06-19) affects 6 job(s) with dated records for Brennick, Harrowgate: J-26-0412, J-26-0466, J-26-0490, J-26-0533, J-26-0547, J-26-0578.",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+         "loc": "sheet 'NCR Log' row 42",
+         "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+         "role": "NCR log",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+         "loc": "p.1",
+         "quote": "Avonbrook Precision Works (Example) Inc. 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142 · info@avonbrook.fabieworks.com Business Number 100000001 RT0001 (S",
+         "role": "NCR / CAR / complaint",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ],
+       "findings": []
+      }
+     ]
+    },
+    {
+     "heading": "D4 Root cause",
+     "blocks": [
+      {
+       "kind": "warning",
+       "text": "Possible causes from the records. Not confirmed: the team must verify each one.",
+       "evidence": [],
+       "findings": []
+      },
+      {
+       "kind": "fact",
+       "text": "Note on 'Powder coat' (2026-06-19): 'oven 185?'; Ship date conflict: traveller says 2026-06-29, NCR log says 2026-06-30.",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+         "loc": "row 11 (ocr)",
+         "quote": "Laser | 06/15 | JB",
+         "role": "traveller row",
+         "confidence": 0.995,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+         "loc": "row 12 (ocr)",
+         "quote": "Brake | 06/16 | MT",
+         "role": "traveller row",
+         "confidence": 0.995,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "fact",
+       "text": "No log entry for 2026-06-19 (the day of 'Powder coat'); the log only starts 2026-06-22; 2026-06-29: actual 186 vs setpoint 200 (-14); 2026-06-30: actual 184 vs setpoint 200 (-16).",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+         "loc": "row 6 (ocr)",
+         "quote": "Period | June 22 to July 10, 2026 | Time at Temp | 10 min",
+         "role": "log period",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+         "loc": "row 15 (ocr)",
+         "quote": "06/29 | Load D | 200 | 186 | 10 min | KB",
+         "role": "out of tolerance",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "fact",
+       "text": "AV-CAL-008 (Oven thermocouple TC-01) was overdue on 2026-06-19 (due 2025-12-31), so the recorded temperatures cannot be trusted.",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+         "loc": "sheet 'Register' row 12",
+         "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
+         "role": "calibration register",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "fact",
+       "text": "The process problem was seen again after this job, and no NCR was raised: product processed since then is at risk.",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Inspection/Shift_Notes_week38.docx",
+         "loc": "para 13",
+         "quote": "Powder oven seems to be running cold again, parts tacky? Kayla to keep an eye on the next batches.",
+         "role": "later report",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/Inspection/Shift_Notes_week38.docx",
+         "loc": "table 2 row 4",
+         "quote": "Powder oven | Seems to be running cold again; parts tacky? | Kayla to monitor",
+         "role": "later report",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ]
+      },
+      {
+       "kind": "warning",
+       "text": "Gaps in the current investigation: Investigation looks at early July, but production was 2026-06-15–2026-06-19: wrong time window; No conclusion / root cause recorded.",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+         "loc": "para 5",
+         "quote": "Checked powder batch: OK",
+         "role": "investigation",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+         "loc": "para 7",
+         "quote": "Oven log has gaps in early July",
+         "role": "investigation",
+         "confidence": 0.95,
+         "verified": false
+        },
+        {
+         "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+         "loc": "para 8",
+         "quote": "TC-01 thermocouple cal? — check register",
+         "role": "investigation",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ],
+       "findings": []
+      },
+      {
+       "kind": "todo",
+       "text": "Root cause (occurrence) and why it was not detected (escape): to be decided by the team.",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "D5 Chosen corrective actions",
+     "blocks": [
+      {
+       "kind": "proposal",
+       "text": "Calibrate or withdraw each instrument; assess product measured since the due date (see blast radius).",
+       "evidence": [],
+       "findings": [
+        "F-001"
+       ]
+      },
+      {
+       "kind": "proposal",
+       "text": "Assess and, if needed, recall product checked with this instrument since the due date.",
+       "evidence": [],
+       "findings": [
+        "F-005"
+       ]
+      },
+      {
+       "kind": "proposal",
+       "text": "Complete the investigation (e.g. 5-why / 8D), record cause, action and effectiveness check.",
+       "evidence": [],
+       "findings": [
+        "F-012"
+       ]
+      },
+      {
+       "kind": "todo",
+       "text": "Pick the actions that address the confirmed root cause, with an owner and a date for each.",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "D6 Implement and verify",
+     "blocks": [
+      {
+       "kind": "todo",
+       "text": "Record when each action was done and the evidence it worked (for example oven profile runs within tolerance, cure test results).",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "D7 Prevent recurrence",
+     "blocks": [
+      {
+       "kind": "proposal",
+       "text": "Raise an NCR whenever the same condition is seen again; the records show it was noticed later without one.",
+       "evidence": [
+        {
+         "source_file": "06_Quality/Records/Inspection/Shift_Notes_week38.docx",
+         "loc": "para 13",
+         "quote": "Powder oven seems to be running cold again, parts tacky? Kayla to keep an eye on the next batches.",
+         "role": "later report",
+         "confidence": 0.95,
+         "verified": false
+        }
+       ],
+       "findings": []
+      },
+      {
+       "kind": "proposal",
+       "text": "Put process-monitoring instruments on the calibration recall list so an overdue instrument cannot stay in use.",
+       "evidence": [],
+       "findings": []
+      },
+      {
+       "kind": "todo",
+       "text": "Update the procedure / control plan and train the people affected.",
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "heading": "D8 Close and recognise the team",
+     "blocks": [
+      {
+       "kind": "todo",
+       "text": "Only a person can close this 8D, after D6 shows the actions worked and the customer accepts it.",
+       "evidence": []
+      }
+     ]
+    }
+   ],
+   "related_findings": [
+    "F-001",
+    "F-005",
+    "F-012",
+    "F-013"
+   ],
+   "status": "DRAFT",
+   "verified": false
+  }
+ ],
+ "generated_by": "rules (pipeline/actions.py), no AI"
+}

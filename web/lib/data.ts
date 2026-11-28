@@ -7,6 +7,7 @@ import inventoryJson from "@/data/inventory.json";
 import docControlJson from "@/data/doc_control.json";
 import coverageJson from "@/data/coverage.json";
 import equipmentJson from "@/data/equipment.json";
+import actionsJson from "@/data/actions.json";
 
 export type Evidence = {
   source_file: string;
@@ -189,3 +190,24 @@ export const equipment = equipmentJson as unknown as {
 
 export const fileName = (p: string) => p.split("/").pop() ?? p;
 export const scoreOf = (s: string) => (s === "Met" ? 1 : s === "Partly" ? 0.5 : 0);
+
+// ---- Gap-to-action (pipeline/actions.py) ----
+export type PlanStep = { n: number; text: string };
+export type WorkItem = { id: string; title: string; severity: string; action: string; clauses: string[] };
+export type Workstream = {
+  id: string; rank: number; title: string; open_items: string[]; suggested_owner: string;
+  severity: Record<string, number>; clauses: string[]; missing_clauses: string[]; customer_findings: string[];
+  score: number; score_parts: { findings: number; customer: number; missing_clauses: number };
+  plan_step: number | null; when: string; items: WorkItem[];
+};
+export type DraftBlock = { kind: "fact" | "proposal" | "todo" | "warning"; text: string; evidence: Evidence[]; findings?: string[] };
+export type Draft = {
+  id: string; kind: "car_response" | "8d"; ref: string; title: string; purpose: string;
+  header: [string, string, Evidence | null][]; sections: { heading: string; blocks: DraftBlock[] }[];
+  related_findings: string[]; status: "DRAFT";
+};
+export const actions = actionsJson as unknown as {
+  as_of: string; method: string; generated_by: string;
+  plan: { source: Evidence; target: Evidence | null; steps: PlanStep[]; fallback: string | null } | null;
+  workstreams: Workstream[]; drafts: Draft[];
+};
