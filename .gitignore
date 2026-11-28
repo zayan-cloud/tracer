@@ -1,0 +1,33 @@
+# --- NEVER commit the dataset (must not be redistributed) ---
+data/
+/data
+*.zip
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Pipeline outputs: cache and raw extracted text stay local ---
+out/cache/
+out/text/
+out/*.log
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Node / Next.js ---
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+node_modules/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
