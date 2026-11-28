@@ -1,0 +1,2754 @@
+{
+ "as_of": "2026-11-28",
+ "generated_by": "pipeline/checks.py (deterministic rules)",
+ "summary": {
+  "findings": 46,
+  "by_severity": {
+   "major": 23,
+   "minor": 18,
+   "observation": 5
+  },
+  "by_check": {
+   "calibration": 8,
+   "containment": 1,
+   "corrective_action": 5,
+   "deadlines": 1,
+   "doc_control": 10,
+   "internal_audit": 1,
+   "management_review": 1,
+   "ncr": 2,
+   "suppliers": 8,
+   "training": 6,
+   "objectives": 3
+  },
+  "supported_claims": 8,
+  "claim_status": {
+   "unchecked": 1108,
+   "contradicted": 4,
+   "supported": 6
+  }
+ },
+ "findings": [
+  {
+   "id": "F-001",
+   "check": "calibration",
+   "title": "7 measuring instruments are past their calibration due date",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 5",
+     "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 7",
+     "quote": "ID: AV-CAL-003 | Instrument: Micrometer 0-25 mm | Used for: Machining | Interval (months): 12 | Last cal: 2025-06-30 | Due: 2026-06-30 | Status: OVERDUE | Days overdue: 143",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 9",
+     "quote": "ID: AV-CAL-005 | Instrument: Height gauge 300 mm | Used for: Inspection | Interval (months): 12 | Last cal: 2025-09-01 | Due: 2026-09-01 | Status: OVERDUE | Days overdue: 80",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 10",
+     "quote": "ID: AV-CAL-006 | Instrument: Torque wrench 20-100 N.m | Used for: AMB-220 fastener torque | Interval (months): 12 | Last cal: 2025-02-28 | Due: 2026-02-28 | Status: OVERDUE | Days overdue: 265 | Cert…",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 11",
+     "quote": "ID: AV-CAL-007 | Instrument: Coating thickness gauge | Used for: Powder coat | Interval (months): 12 | Last cal: 2025-04-30 | Due: 2026-04-30 | Status: OVERDUE | Days overdue: 204",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 12",
+     "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 16",
+     "quote": "ID: AV-CAL-012 | Instrument: Granite surface plate | Used for: Inspection | Interval (months): 24 | Last cal: 2024-08-15 | Due: 2026-08-15 | Status: OVERDUE | Days overdue: 97 | Certificate: Calvero …",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "As of 2026-11-28: AV-CAL-001 (258 d), AV-CAL-003 (151 d), AV-CAL-005 (88 d), AV-CAL-006 (273 d), AV-CAL-007 (212 d), AV-CAL-008 (332 d), AV-CAL-012 (105 d). Longest overdue: AV-CAL-008 Oven thermocouple TC-01 (332 days). Results measured with these instruments since their due dates cannot be shown to be valid.",
+   "recommended_action": "Calibrate or withdraw each instrument; assess product measured since the due date (see blast radius).",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-002",
+   "check": "calibration",
+   "title": "AV-CAL-001 (Digital caliper 0-150 mm) used on product after its due date 2026-03-15",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    },
+    {
+     "id": "8.6",
+     "title": "Release of products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 5",
+     "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 18",
+     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
+     "role": "used 2026-11-16",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.1",
+     "quote": "Page 1 Harrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9, Canada 519-555-0188 · o.pritchard@harrowgate.example Supplier Quality Audit Report — Avonbrook Precision Works (Example) I",
+     "role": "used 2026-06-18",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 11 (ocr)",
+     "quote": "Dimensional | AV-CAL-001 | Per drawing | Pass",
+     "role": "used 2026-09-10",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "3 record(s) dated after the due date reference it.",
+   "recommended_action": "Assess and, if needed, recall product checked with this instrument since the due date.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-003",
+   "check": "calibration",
+   "title": "AV-CAL-006 (Torque wrench 20-100 N.m) used on product after its due date 2026-02-28",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    },
+    {
+     "id": "8.6",
+     "title": "Release of products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 10",
+     "quote": "ID: AV-CAL-006 | Instrument: Torque wrench 20-100 N.m | Used for: AMB-220 fastener torque | Interval (months): 12 | Last cal: 2025-02-28 | Due: 2026-02-28 | Status: OVERDUE | Days overdue: 265 | Cert…",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.2",
+     "quote": "Page 2  Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly bench.  Powder-coat curing oven thermocouple TC-01 (calibration due date: 2025-12-31) actively moni",
+     "role": "used 2026-06-18",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 12 (ocr)",
+     "quote": "Bolt Torque | AV-CAL-006 | 80 N·m | Pass",
+     "role": "used 2026-09-10",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "2 record(s) dated after the due date reference it.",
+   "recommended_action": "Assess and, if needed, recall product checked with this instrument since the due date.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-004",
+   "check": "calibration",
+   "title": "AV-CAL-007 (Coating thickness gauge) used on product after its due date 2026-04-30",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    },
+    {
+     "id": "8.6",
+     "title": "Release of products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 11",
+     "quote": "ID: AV-CAL-007 | Instrument: Coating thickness gauge | Used for: Powder coat | Interval (months): 12 | Last cal: 2025-04-30 | Due: 2026-04-30 | Status: OVERDUE | Days overdue: 204",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 13 (ocr)",
+     "quote": "Coating Thickness | AV-CAL-007 | Per spec | Pass",
+     "role": "used 2026-09-10",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "1 record(s) dated after the due date reference it.",
+   "recommended_action": "Assess and, if needed, recall product checked with this instrument since the due date.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-005",
+   "check": "calibration",
+   "title": "AV-CAL-008 (Oven thermocouple TC-01) used on product after its due date 2025-12-31",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    },
+    {
+     "id": "8.6",
+     "title": "Release of products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 12",
+     "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 18",
+     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
+     "role": "used 2026-11-16",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.2",
+     "quote": "Page 2  Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly bench.  Powder-coat curing oven thermocouple TC-01 (calibration due date: 2025-12-31) actively moni",
+     "role": "used 2026-06-18",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+     "loc": "para 8",
+     "quote": "TC-01 thermocouple cal? — check register",
+     "role": "used 2026-07-15",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "3 record(s) dated after the due date reference it.",
+   "recommended_action": "Assess and, if needed, recall product checked with this instrument since the due date.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-006",
+   "check": "calibration",
+   "title": "AV-CAL-011 (CMM EQ-15 (manual, used)) has never been calibrated but is used to accept product",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    },
+    {
+     "id": "8.6",
+     "title": "Release of products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 15",
+     "quote": "ID: AV-CAL-011 | Instrument: CMM EQ-15 (manual, used) | Used for: First article / AMB-230 | Interval (months): - | Last cal: never | Status: NEVER CALIBRATED | Notes: in use since Sep 2025",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-230' row 9",
+     "quote": "Op: 50 | Operation: Inspection | Work centre: QC | Equipment / gauge: EQ-15 | Notes: CMM (used)",
+     "role": "used in",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 18",
+     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
+     "role": "used in",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.2",
+     "quote": "Page 2  Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly bench.  Powder-coat curing oven thermocouple TC-01 (calibration due date: 2025-12-31) actively moni",
+     "role": "used in",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/FAI_AMB-230_CMM_printout.pdf",
+     "loc": "p.1 row 7 (ocr)",
+     "quote": "Part | AMB-230 Rev A | Machine | CMM-01",
+     "role": "used in",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Register: last calibration 'never', notes 'in use since Sep 2025'. It appears in 4 record(s) of product inspection or routing, so those results are not traceable to a calibrated standard.",
+   "recommended_action": "Calibrate before further use; re-verify the first articles measured on it.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-007",
+   "check": "calibration",
+   "title": "Register says a certificate is on file for AV-CAL-006, but none exists",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    },
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "contradicted",
+   "claims": [
+    {
+     "id": "CLM-00844",
+     "subject": "AV-CAL-006",
+     "subject_type": "instrument",
+     "predicate": "Certificate",
+     "value": "Calvero - on file",
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 10",
+     "quote": "ID: AV-CAL-006 | Certificate: Calvero - on file",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.95
+    }
+   ],
+   "evidence_against": [
+    {
+     "source_file": "(data room)",
+     "loc": "all certificate files",
+     "quote": "No certificate mentions AV-CAL-006. Certificates present: Calvero_Cert_AV-CAL-002.pdf, Calvero_Cert_AV-CAL-004.pdf, Calvero_Cert_AV-CAL-010.pdf",
+     "role": "search",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Searched 18 certificate files: none mention AV-CAL-006. The register entry 'Calvero - on file' cannot be backed by a record.",
+   "recommended_action": "Obtain the certificate from the calibration lab or correct the register.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-008",
+   "check": "calibration",
+   "title": "Register says a certificate is on file for AV-CAL-012, but none exists",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    },
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "contradicted",
+   "claims": [
+    {
+     "id": "CLM-00859",
+     "subject": "AV-CAL-012",
+     "subject_type": "instrument",
+     "predicate": "Certificate",
+     "value": "Calvero - on file",
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 16",
+     "quote": "ID: AV-CAL-012 | Certificate: Calvero - on file",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.95
+    }
+   ],
+   "evidence_against": [
+    {
+     "source_file": "(data room)",
+     "loc": "all certificate files",
+     "quote": "No certificate mentions AV-CAL-012. Certificates present: Calvero_Cert_AV-CAL-002.pdf, Calvero_Cert_AV-CAL-004.pdf, Calvero_Cert_AV-CAL-010.pdf",
+     "role": "search",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Searched 18 certificate files: none mention AV-CAL-012. The register entry 'Calvero - on file' cannot be backed by a record.",
+   "recommended_action": "Obtain the certificate from the calibration lab or correct the register.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-009",
+   "check": "containment",
+   "title": "Containment claim 'quarantined measuring equipment' is contradicted by later records",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    },
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    }
+   ],
+   "verdict": "contradicted",
+   "claims": [
+    {
+     "id": "CLM-00891",
+     "subject": "CAR-26-011_Harrowgate_audit.docx",
+     "subject_type": "document",
+     "predicate": "quarantined",
+     "value": "Quarantined",
+     "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+     "loc": "para 9",
+     "quote": "Containment Action: F1: Quarantined affected measuring equipment pending calibration verification.",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.855
+    }
+   ],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 5",
+     "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
+     "role": "register still shows it overdue, not withdrawn",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 18",
+     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
+     "role": "used on product 2026-11-16, after the claim",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 11 (ocr)",
+     "quote": "Dimensional | AV-CAL-001 | Per drawing | Pass",
+     "role": "used on product 2026-09-10, after the claim",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 7",
+     "quote": "ID: AV-CAL-003 | Instrument: Micrometer 0-25 mm | Used for: Machining | Interval (months): 12 | Last cal: 2025-06-30 | Due: 2026-06-30 | Status: OVERDUE | Days overdue: 143",
+     "role": "register still shows it overdue, not withdrawn",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 9",
+     "quote": "ID: AV-CAL-005 | Instrument: Height gauge 300 mm | Used for: Inspection | Interval (months): 12 | Last cal: 2025-09-01 | Due: 2026-09-01 | Status: OVERDUE | Days overdue: 80",
+     "role": "register still shows it overdue, not withdrawn",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 10",
+     "quote": "ID: AV-CAL-006 | Instrument: Torque wrench 20-100 N.m | Used for: AMB-220 fastener torque | Interval (months): 12 | Last cal: 2025-02-28 | Due: 2026-02-28 | Status: OVERDUE | Days overdue: 265 | Cert…",
+     "role": "register still shows it overdue, not withdrawn",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 12 (ocr)",
+     "quote": "Bolt Torque | AV-CAL-006 | 80 N·m | Pass",
+     "role": "used on product 2026-09-10, after the claim",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 11",
+     "quote": "ID: AV-CAL-007 | Instrument: Coating thickness gauge | Used for: Powder coat | Interval (months): 12 | Last cal: 2025-04-30 | Due: 2026-04-30 | Status: OVERDUE | Days overdue: 204",
+     "role": "register still shows it overdue, not withdrawn",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 13 (ocr)",
+     "quote": "Coating Thickness | AV-CAL-007 | Per spec | Pass",
+     "role": "used on product 2026-09-10, after the claim",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 12",
+     "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
+     "role": "register still shows it overdue, not withdrawn",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 18",
+     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
+     "role": "used on product 2026-11-16, after the claim",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+     "loc": "para 8",
+     "quote": "TC-01 thermocouple cal? — check register",
+     "role": "used on product 2026-07-15, after the claim",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 16",
+     "quote": "ID: AV-CAL-012 | Instrument: Granite surface plate | Used for: Inspection | Interval (months): 24 | Last cal: 2024-08-15 | Due: 2026-08-15 | Status: OVERDUE | Days overdue: 97 | Certificate: Calvero …",
+     "role": "register still shows it overdue, not withdrawn",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 15",
+     "quote": "ID: AV-CAL-011 | Instrument: CMM EQ-15 (manual, used) | Used for: First article / AMB-230 | Interval (months): - | Last cal: never | Status: NEVER CALIBRATED | Notes: in use since Sep 2025",
+     "role": "register still shows it overdue, not withdrawn",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "CAR-26-011_Harrowgate_audit.docx (dated 2026-06-20) states the affected equipment was quarantined. The calibration register still lists the instruments as overdue (not withdrawn), and records after that date show them still in use on product.",
+   "recommended_action": "Physically quarantine and tag the instruments; record the containment with dates and names.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-010",
+   "check": "corrective_action",
+   "title": "CAR-26-011: root cause / corrective action not recorded",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+     "loc": "para 10",
+     "quote": "Root Cause:",
+     "role": "blank field",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+     "loc": "para 11",
+     "quote": "Corrective Action:",
+     "role": "blank field",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+     "loc": "para 9",
+     "quote": "Containment Action: F1: Quarantined affected measuring equipment pending calibration verification.",
+     "role": "unfinished",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Required sections are blank or marked unfinished, so there is no evidence the cause was found or the problem fixed. Due date was 2026-08-15 (105 days ago).",
+   "recommended_action": "Complete the investigation (e.g. 5-why / 8D), record cause, action and effectiveness check.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-011",
+   "check": "corrective_action",
+   "title": "CAR-26-011 is 105 days past its due date 2026-08-15",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    },
+    {
+     "id": "9.1.2",
+     "title": "Customer satisfaction"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+     "loc": "table 1 row 4",
+     "quote": "Due Date | 2026-08-15",
+     "role": "due date",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "02_Sales/Harrowgate/RE_RE_CAR-26-011_followup.eml",
+     "loc": "header Subject",
+     "quote": "Subject: RE: RE: CAR-26-011 Follow-up",
+     "role": "customer follow-up",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "02_Sales/Harrowgate/RE_RE_CAR-26-011_followup.eml",
+     "loc": "body line 3",
+     "quote": "CAR-26-011 from the 18 June supplier audit was due 15 August and is still open. Harrowgate will move Avonbrook to \"conditional\" status if this is not received …",
+     "role": "customer follow-up",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "02_Sales/Harrowgate/RE_RE_CAR-26-011_followup.eml",
+     "loc": "body line 23",
+     "quote": "> > This is a reminder that CAR-26-011 from the 18 June supplier audit is due on 15 August.",
+     "role": "customer follow-up",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "The corrective action response was due to the customer and no closure record exists.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-012",
+   "check": "corrective_action",
+   "title": "CC-26-007: root cause / corrective action not recorded",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+     "loc": "para 10",
+     "quote": "Conclusion:",
+     "role": "blank field",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+     "loc": "para 11",
+     "quote": "to be continued",
+     "role": "unfinished",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Required sections are blank or marked unfinished, so there is no evidence the cause was found or the problem fixed.",
+   "recommended_action": "Complete the investigation (e.g. 5-why / 8D), record cause, action and effectiveness check.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-013",
+   "check": "corrective_action",
+   "title": "8D / corrective action requested for CC-26-007 by 2026-08-08 was never produced",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    },
+    {
+     "id": "9.1.2",
+     "title": "Customer satisfaction"
+    },
+    {
+     "id": "8.7",
+     "title": "Control of nonconforming outputs"
+    }
+   ],
+   "verdict": "contradicted",
+   "claims": [
+    {
+     "id": "CLM-00102",
+     "subject": "CC-26-007",
+     "subject_type": "complaint",
+     "predicate": "deadline",
+     "value": "within 3",
+     "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+     "loc": "body line 17",
+     "quote": "> We request immediate containment, an 8D/corrective action within 30 days, and reference this as complaint CC-26-007.",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.855
+    }
+   ],
+   "evidence_against": [
+    {
+     "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+     "loc": "body line 17",
+     "quote": "> We request immediate containment, an 8D/corrective action within 30 days, and reference this as complaint CC-26-007.",
+     "role": "request",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+     "loc": "body line 3",
+     "quote": "Acknowledged. We are initiating immediate containment at our end and will begin the 8D corrective action process right away. I will keep you updated on our progress.",
+     "role": "commitment",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "(data room)",
+     "loc": "search",
+     "quote": "No document named or containing an 8D report was found.",
+     "role": "search",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "The customer asked for it within 30 days of 2026-07-09; no 8D or corrective-action report exists in the data room as of 2026-11-28.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-014",
+   "check": "deadlines",
+   "title": "Customer deadline 2026-10-16 has passed: risk of 'conditional' status",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "9.1.2",
+     "title": "Customer satisfaction"
+    },
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    },
+    {
+     "id": "5.1",
+     "title": "Leadership and commitment"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "02_Sales/Harrowgate/RE_RE_CAR-26-011_followup.eml",
+     "loc": "body line 3",
+     "quote": "CAR-26-011 from the 18 June supplier audit was due 15 August and is still open. Harrowgate will move Avonbrook to \"conditional\" status if this is not received by 16 October.",
+     "role": "customer email",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.1",
+     "quote": "Page 1 Harrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9, Canada 519-555-0188 · o.pritchard@harrowgate.example Supplier Quality Audit Report — Avonbrook Precision Works (Example) I…",
+     "role": "customer audit report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 19",
+     "quote": "Harrowgate CAR-26-011 is overdue.",
+     "role": "internal status report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_v0-2.docx",
+     "loc": "para 66",
+     "quote": "Production materials and outsourced services (passivation, calibration) are purchased from approved suppliers on the ASL.",
+     "role": "internal status report",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "The customer set 2026-10-16 as the last date; it is 43 days past. Escalate to top management.",
+   "recommended_action": "Escalate now: send the overdue response and confirm the customer's current status.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-015",
+   "check": "doc_control",
+   "title": "File name says FINAL, document says DRAFT: Quality_Manual_v0-1_FINAL.docx",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Manual/Quality_Manual_v0-1_FINAL.docx",
+     "loc": "file",
+     "quote": "Quality_Manual_v0-1_FINAL.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "The file is named 'Quality_Manual_v0-1_FINAL.docx' but its own text reads \"# Quality Manual — v0.1 DRAFT (Consultant Template Outline)\". Anyone picking the file by name gets the wrong idea of its approval status.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "status_label_conflict",
+    "DC-001"
+   ]
+  },
+  {
+   "id": "F-016",
+   "check": "doc_control",
+   "title": "'FINAL' manual is older than a later draft",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Manual/Quality_Manual_v0-1_FINAL.docx",
+     "loc": "file",
+     "quote": "Quality_Manual_v0-1_FINAL.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_v0-2.docx",
+     "loc": "file",
+     "quote": "QM-001_v0-2.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "loc": "file",
+     "quote": "QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "'Quality_Manual_v0-1_FINAL.docx' is labelled FINAL but is superseded by later version(s) v0.2, v0.3 (DRAFT, DRAFT). The newest version is still a DRAFT, so there is no approved current version.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "version_conflict",
+    "DC-004"
+   ]
+  },
+  {
+   "id": "F-017",
+   "check": "internal_audit",
+   "title": "9 planned internal audits have no status or report",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "9.2",
+     "title": "Internal audit"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 5",
+     "quote": "Audit no.: IA-26-01 | Process / area: Purchasing & supplier control | ISO 9001:2015 clause: 8.4 Control of externally provided processes, products and services | Planned: Apr 2026 | Auditor: T. Lindg…",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 6",
+     "quote": "Audit no.: IA-26-02 | Process / area: Receiving inspection | ISO 9001:2015 clause: 8.6 Release of products and services | Planned: Apr 2026 | Auditor: T. Lindgren | Auditee: B. MacIsaac",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 7",
+     "quote": "Audit no.: IA-26-03 | Process / area: Calibration | ISO 9001:2015 clause: 7.1.5 Monitoring and measuring resources | Planned: Apr 2026 | Auditor: P. Beaudry | Auditee: T. Lindgren",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 8",
+     "quote": "Audit no.: IA-26-04 | Process / area: Production & welding | ISO 9001:2015 clause: 8.5 Production and service provision | Planned: Apr 2026 | Auditor: T. Lindgren | Auditee: D. Kowalchuk / A. Morales",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 9",
+     "quote": "Audit no.: IA-26-05 | Process / area: Nonconformity & corrective action | ISO 9001:2015 clause: 10.2 Nonconformity and corrective action | Planned: Sep 2026 | Auditor: P. Beaudry | Auditee: T. Lindgr…",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 10",
+     "quote": "Audit no.: IA-26-06 | Process / area: Training & competence | ISO 9001:2015 clause: 7.2 Competence | Planned: Sep 2026 | Auditor: T. Lindgren | Auditee: L. Tran",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 11",
+     "quote": "Audit no.: IA-26-07 | Process / area: Sales / contract review | ISO 9001:2015 clause: 8.2 Requirements for products and services | Planned: Sep 2026 | Auditor: T. Lindgren | Auditee: M. Oyelaran",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 12",
+     "quote": "Audit no.: IA-26-08 | Process / area: Document control | ISO 9001:2015 clause: 7.5 Documented information | Planned: Sep 2026 | Auditor: P. Beaudry | Auditee: T. Lindgren",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Internal_Audit_Schedule_2026.xlsx",
+     "loc": "sheet '2026 Programme' row 13",
+     "quote": "Audit no.: IA-26-09 | Process / area: Leadership & planning | ISO 9001:2015 clause: 5 Leadership / 6 Planning | Planned: Sep 2026 | Auditor: T. Lindgren | Auditee: M. Halvorsen / R. Dhaliwal",
+     "role": "planned, no status/report",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "All of these were planned before 2026-11-28; none show a result or report reference.",
+   "recommended_action": "Train auditors, run the audits, keep checklists and reports.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-018",
+   "check": "management_review",
+   "title": "No record of a management review (no minutes, decisions or actions)",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "9.3",
+     "title": "Management review"
+    },
+    {
+     "id": "5.1",
+     "title": "Leadership and commitment"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Mgmt_Review/MR_Agenda_June2026.docx",
+     "loc": "agenda items",
+     "quote": "Agenda does not cover: changes in internal and external issues, nonconformities and corrective actions, monitoring and measurement results",
+     "role": "agenda",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "(data room)",
+     "loc": "search",
+     "quote": "No minutes or decision record for a management review.",
+     "role": "search",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 17",
+     "quote": "Management review not recorded.",
+     "role": "company's own statement",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "explanation": "Found 1 management-review document(s), but none record what was reviewed or decided. Without minutes the review cannot be shown to have happened.",
+   "recommended_action": "Hold the review with all required inputs; record attendees, decisions and actions.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-019",
+   "check": "ncr",
+   "title": "NCR-26-006 open for 254 days with a 'use as is' disposition",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "8.7",
+     "title": "Control of nonconforming outputs"
+    },
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+     "loc": "sheet 'NCR Log' row 34",
+     "quote": "NCR no.: NCR-26-006 | Opened: 2026-03-19 | Part / item: AMB-240 | Job / PO: J-26-0218 | Source: In-process | Description: Gusset G14 (Bayline lot, Jan delivery) does not sit flat on frame - gap 1.5-2…",
+     "role": "NCR log",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 22",
+     "quote": "Suppliers. Jorvantek and Bayline are not on the approved supplier list and have never been evaluated, but we have bought from both all year. NCR-26-006 on the …",
+     "role": "related record",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/receiving_log_2026.xlsx",
+     "loc": "sheet 'Receiving 2026' row 5",
+     "quote": "Rcv no.: RCV-26-001 | Date: 2026-01-14 | Supplier: Bayline | PO: PO-26-0007 | Supplier doc: BAY-30871 | Item: PC-GUS-G14 | Description: Gusset, stamped steel, …",
+     "role": "related record",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
+     "loc": "p.1 row 6 (ocr)",
+     "quote": "NCR Number | NCR-26-006 | Supplier | Bayline",
+     "role": "related record",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Opened 2026-03-19; still open on 2026-11-28. 'Use as is' needs a documented justification and, where required, customer concession. Register says 245 days (computed on an earlier date).",
+   "recommended_action": "Decide and record disposition, cause and closure; get concession if needed.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-020",
+   "check": "suppliers",
+   "title": "Alumarel inc.: ASL says 'ISO 9001 - valid' but the certificate expired 2026-06-30",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "verdict": "contradicted",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "03_Purchasing/Alumarel_FR/Certificat_ISO9001_Alumarel.pdf",
+     "loc": "p.1 row 8 (ocr)",
+     "quote": "Norme | ISO 9001:2015 — Systèmes de | Date d'expiration | 2026-06-30",
+     "role": "supplier certificate",
+     "confidence": 0.993,
+     "verified": false,
+     "translation": "Standard | ISO 9001:2015 — Systèmes de | Expiry date | 2026-06-30"
+    },
+    {
+     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "loc": "sheet 'ASL' row 6",
+     "quote": "Code: ALU | Supplier: Alumarel inc. | Location: Saint-Hyacinthe, QC | Commodity: Aluminium extrusions and plate (6061) | Approved since: 2025-04-10 | Basis of approval: ISO 9001 certificate | ISO 900…",
+     "role": "approved supplier list",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/Alumarel_FR/Lettre_renouvellement_ISO_reporte.pdf",
+     "loc": "p.1",
+     "quote": "Entreprise fictive créée pour les défis FABIE de K-Dub Hacks 2026. Document d'exemple, non payable. Page 1 Alumarel inc.3880, rue des Tôliers, Saint-Hyacinthe (Québec) J2R 9Z9 450-555-0127 · m.lacass…",
+     "role": "renewal correspondence",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Certificate expiry 2026-06-30 is 151 days before 2026-11-28. The ASL leaves the expiry date blank, so the lapse went unnoticed.",
+   "recommended_action": "Request the renewed certificate or re-evaluate the supplier; update the ASL.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-021",
+   "check": "suppliers",
+   "title": "Jorvantek Components Co., Ltd. is bought from but is not on the approved supplier list",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 35",
+     "quote": "PO no.: PO-25-0207 | PO date: 2025-12-10 | Supplier code: JVT | Supplier: Jorvantek Components Co., Ltd. | Line: 1 | Item: PC-CLV-KIT | Description: SS clevis pin + R-clip kit | Qty: 1200 | UoM: kit …",
+     "role": "purchase order",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 36",
+     "quote": "PO no.: PO-25-0207 | PO date: 2025-12-10 | Supplier code: JVT | Supplier: Jorvantek Components Co., Ltd. | Line: 2 | Item: PC-ISO-PAD | Description: Isolator pad M10 | Qty: 2400 | UoM: ea | Unit pric…",
+     "role": "purchase order",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 37",
+     "quote": "PO no.: PO-25-0207 | PO date: 2025-12-10 | Supplier code: JVT | Supplier: Jorvantek Components Co., Ltd. | Line: 3 | Item: HW-M6-SS | Description: M6x16 A2 socket screw | Qty: 5000 | UoM: ea | Unit p…",
+     "role": "purchase order",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 68",
+     "quote": "PO no.: PO-26-0124 | PO date: 2026-06-10 | Supplier code: JVT | Supplier: Jorvantek Components Co., Ltd. | Line: 1 | Item: PC-CLV-KIT | Description: kit | Qty: 1200 | UoM: kit | Unit price: 4.93 | Cu…",
+     "role": "purchase order",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "loc": "sheet 'ASL' row 1",
+     "quote": "Approved Supplier List (QP-05)",
+     "role": "own rule",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "6 PO line(s) totalling USD 25,801; AP invoices none. No evaluation or approval record.",
+   "recommended_action": "Evaluate and approve (or stop buying); review product already received from this supplier.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-022",
+   "check": "suppliers",
+   "title": "Bayline Industrial Supply (Example) Ltd. is bought from but is not on the approved supplier list",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 38",
+     "quote": "PO no.: PO-26-0007 | PO date: 2026-01-08 | Supplier code: BAY | Supplier: Bayline Industrial Supply (Example) Ltd. | Line: 1 | Item: PC-GUS-G14 | Description: Stamped steel gusset G14 | Qty: 300 | Uo…",
+     "role": "purchase order",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 50",
+     "quote": "PO no.: PO-26-0052 | PO date: 2026-03-06 | Supplier code: BAY | Supplier: Bayline Industrial Supply (Example) Ltd. | Line: 1 | Item: HW-M12-BOLT | Description: M12 bolt kit (Kestwood late) | Qty: 100…",
+     "role": "purchase order",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 66",
+     "quote": "PO no.: PO-26-0122 | PO date: 2026-05-29 | Supplier code: BAY | Supplier: Bayline Industrial Supply (Example) Ltd. | Line: 1 | Item: PC-GUS-G14 | Description: Gusset G14 | Qty: 300 | UoM: ea | Unit p…",
+     "role": "purchase order",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 67",
+     "quote": "PO no.: PO-26-0122 | PO date: 2026-05-29 | Supplier code: BAY | Supplier: Bayline Industrial Supply (Example) Ltd. | Line: 2 | Item: HW-M12-BOLT | Description: M12 kit | Qty: 500 | UoM: set | Unit pr…",
+     "role": "purchase order",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "loc": "sheet 'ASL' row 1",
+     "quote": "Approved Supplier List (QP-05)",
+     "role": "own rule",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "5 PO line(s) totalling CAD 18,925; AP invoices none. No evaluation or approval record.",
+   "recommended_action": "Evaluate and approve (or stop buying); review product already received from this supplier.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-023",
+   "check": "training",
+   "title": "Ewa Zielinski: welding qualification lapsed (LAPSED May-2026) but still assigned welding work",
+   "severity": "major",
+   "clauses": [
+    {
+     "id": "7.2",
+     "title": "Competence"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 22",
+     "quote": "Name: Ewa Zielinski | Dept: Shop | Role: Welder (TIG, aluminium) | Start date: 2017-02-27 | Orientation: 2017-02-28 | WHMIS: ✓ | Welder ticket (WCA): LAPSED May-2026 | Notes: TIG aluminium (AMB-230)",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-230' row 7",
+     "quote": "Op: 30 | Operation: TIG weld (aluminium) | Work centre: TIG stations | Equipment / gauge: EQ-11 | Notes: ER4043; welder: E. Zielinski",
+     "role": "current assignment",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "A lapsed welder qualification means welds made since then are not by a qualified welder.",
+   "recommended_action": "Re-qualify before further welding; review welds made since the lapse.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-024",
+   "check": "corrective_action",
+   "title": "NCR-26-006: root cause / corrective action not recorded",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
+     "loc": "p.1 row 13 (ocr)",
+     "quote": "Root Cause:",
+     "role": "blank field",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
+     "loc": "p.1 row 14 (ocr)",
+     "quote": "Corrective Action:",
+     "role": "blank field",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Required sections are blank or marked unfinished, so there is no evidence the cause was found or the problem fixed.",
+   "recommended_action": "Complete the investigation (e.g. 5-why / 8D), record cause, action and effectiveness check.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-025",
+   "check": "doc_control",
+   "title": "QP-03 is referenced but not in the data room",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "file",
+     "quote": "ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "loc": "file",
+     "quote": "QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_v0-2.docx",
+     "loc": "file",
+     "quote": "QM-001_v0-2.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "3 document(s) refer to QP-03, but no such document exists. Example: \"(and the 2025 numbers stop at September), no risk procedure, QP-03 and QP-09 not written. # The Ashcombe quote CAD 9,800 plus travel for\"",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "referenced_document_missing",
+    "DC-006"
+   ]
+  },
+  {
+   "id": "F-026",
+   "check": "doc_control",
+   "title": "QP-09 is referenced but not in the data room",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "file",
+     "quote": "ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "loc": "file",
+     "quote": "QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_v0-2.docx",
+     "loc": "file",
+     "quote": "QM-001_v0-2.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "3 document(s) refer to QP-09, but no such document exists. Example: \"the 2025 numbers stop at September), no risk procedure, QP-03 and QP-09 not written. # The Ashcombe quote CAD 9,800 plus travel for Stage 1 a\"",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "referenced_document_missing",
+    "DC-007"
+   ]
+  },
+  {
+   "id": "F-027",
+   "check": "doc_control",
+   "title": "QP-13 is referenced but not in the data room",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Project_Plan.xlsx",
+     "loc": "file",
+     "quote": "ISO_Project_Plan.xlsx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "loc": "file",
+     "quote": "QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_v0-2.docx",
+     "loc": "file",
+     "quote": "QM-001_v0-2.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "3 document(s) refer to QP-13, but no such document exists. Example: \"done as of 2026-04-07. col1: Risks (half-page list - to become QP-13) col1: # | col2: Risk col1: 1 | col2: Teresa is the only person worki\"",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "referenced_document_missing",
+    "DC-008"
+   ]
+  },
+  {
+   "id": "F-028",
+   "check": "doc_control",
+   "title": "QP-14 is referenced but not in the data room",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "loc": "file",
+     "quote": "QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Manual/QM-001_v0-2.docx",
+     "loc": "file",
+     "quote": "QM-001_v0-2.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Procedures/QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx",
+     "loc": "file",
+     "quote": "QP-01_Control_of_Documented_Information_DRAFT_v0-2.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "3 document(s) refer to QP-14, but no such document exists. Example: \"as NCRs, because we do not have a separate complaint procedure (QP-14 not written). # 9 Performance evaluation # 9.1 Monitoring, measuremen\"",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "referenced_document_missing",
+    "DC-009"
+   ]
+  },
+  {
+   "id": "F-029",
+   "check": "doc_control",
+   "title": "QP-15 is referenced but not in the data room",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Manual/QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "loc": "file",
+     "quote": "QM-001_Quality_Manual_v0-3_DRAFT.docx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "1 document(s) refer to QP-15, but no such document exists. Example: \"— see 0.4. Avonbrook manufactures to customer-supplied drawings. QP-15 will not be written while this exclusion applies. # 8.4 Control of ex\"",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "referenced_document_missing",
+    "DC-010"
+   ]
+  },
+  {
+   "id": "F-030",
+   "check": "ncr",
+   "title": "NCR-26-014 open for 141 days",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "8.7",
+     "title": "Control of nonconforming outputs"
+    },
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+     "loc": "sheet 'NCR Log' row 42",
+     "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+     "role": "NCR log",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Opened 2026-07-10; still open on 2026-11-28. Register says 132 days (computed on an earlier date).",
+   "recommended_action": "Decide and record disposition, cause and closure; get concession if needed.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-031",
+   "check": "objectives",
+   "title": "Objective 'On-time delivery' missed in 4 of 9 months",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "6.2",
+     "title": "Quality objectives and planning"
+    },
+    {
+     "id": "9.1",
+     "title": "Monitoring, measurement, analysis and evaluation"
+    },
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Manual/Quality_Objectives_2025.xlsx",
+     "loc": "sheet '2025' row 5",
+     "quote": "Objective: On-time delivery | Target: >= 95% | Jan: 0.93 | Feb: 0.95 | Mar: 0.96 | Apr: 0.94 | May: 0.97 | Jun: 0.92 | Jul: 0.95 | Aug: 0.94 | Sep: 0.96",
+     "role": "objectives register",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Target >= 95%; missed in Jan, Apr, Jun, Aug. No action record found.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-032",
+   "check": "objectives",
+   "title": "Objective 'Scrap (% of material cost)' missed in 4 of 9 months",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "6.2",
+     "title": "Quality objectives and planning"
+    },
+    {
+     "id": "9.1",
+     "title": "Monitoring, measurement, analysis and evaluation"
+    },
+    {
+     "id": "10.2",
+     "title": "Nonconformity and corrective action"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Manual/Quality_Objectives_2025.xlsx",
+     "loc": "sheet '2025' row 7",
+     "quote": "Objective: Scrap (% of material cost) | Target: < 2% | Jan: 0.021 | Feb: 0.018 | Mar: 0.016 | Apr: 0.022 | May: 0.017 | Jun: 0.019 | Jul: 0.024 | Aug: 0.02 | Sep: 0.018",
+     "role": "objectives register",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Target < 2%; missed in Jan, Apr, Jul, Aug. No action record found.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-033",
+   "check": "objectives",
+   "title": "Quality objectives tracking stops after Sep 2025",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "6.2",
+     "title": "Quality objectives and planning"
+    },
+    {
+     "id": "9.1",
+     "title": "Monitoring, measurement, analysis and evaluation"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Manual/Quality_Objectives_2025.xlsx",
+     "loc": "header",
+     "quote": "Months with data end at Sep",
+     "role": "objectives register",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "No monitoring data after Sep 2025, and no objectives file for 2026 exists.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-034",
+   "check": "suppliers",
+   "title": "Alumarel inc.: certificate scope does not cover plate (6061)",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "03_Purchasing/Alumarel_FR/Certificat_ISO9001_Alumarel.pdf",
+     "loc": "p.1 row 10 (ocr)",
+     "quote": "Organisme certifié | Alumarel inc., 3880, rue des | Portée de la | Extrusion, découpe et distribution",
+     "role": "certificate scope",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "loc": "sheet 'ASL' row 6",
+     "quote": "Code: ALU | Supplier: Alumarel inc. | Location: Saint-Hyacinthe, QC | Commodity: Aluminium extrusions and plate (6061) | Approved since: 2025-04-10 | Basis of approval: ISO 9001 certificate | ISO 900…",
+     "role": "approved supplier list",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Certificate scope: 'Extrusion, découpe et distribution'. The ASL approves them for 'Aluminium extrusions and plate (6061)'.",
+   "recommended_action": "Evaluate these items separately (e.g. receiving inspection, CoC) or get a scope statement.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-035",
+   "check": "suppliers",
+   "title": "Kestwood Fastener Co.: certificate scope does not cover grease fittings",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "03_Purchasing/Kestwood/Kestwood_ISO9001.pdf",
+     "loc": "p.1",
+     "quote": "Page 1 Example Registrar LLCDetroit, MI, USA Certificate of Registration — ISO 9001:2015 Certificate Number KF-EX-20931 Issue Date 2024-08-15 Standard ISO 9001:2015 Valid From 2024-08-15 Certified Or…",
+     "role": "certificate scope",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "loc": "sheet 'ASL' row 7",
+     "quote": "Code: KFC | Supplier: Kestwood Fastener Co. | Location: Sterling Heights, MI | Commodity: Fasteners, grease fittings | Approved since: 2020-05-04 | Basis of approval: ISO 9001 certificate | ISO 9001 …",
+     "role": "approved supplier list",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 18",
+     "quote": "PO no.: PO-25-0119 | PO date: 2025-06-03 | Supplier code: KFC | Supplier: Kestwood Fastener Co. | Line: 2 | Item: HW-GRS-FIT | Description: Grease fitting 1/8 NPT | Qty: 600 | UoM: ea | Unit price: 0…",
+     "role": "purchase",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/PO_Log_2025-2026.xlsx",
+     "loc": "sheet 'PO Log' row 47",
+     "quote": "PO no.: PO-26-0098 | PO date: 2026-02-10 | Supplier code: KFC | Supplier: Kestwood Fastener Co. | Line: 3 | Item: HW-GRS-FIT | Description: Grease fitting 1/8 NPT | Qty: 500 | UoM: ea | Unit price: 0…",
+     "role": "purchase",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Certificate scope: 'Kestwood Fastener Co. 6120 Corrigan Court, Sterling Heights, MI 48399, USA'. The ASL approves them for 'Fasteners, grease fittings'.",
+   "recommended_action": "Evaluate these items separately (e.g. receiving inspection, CoC) or get a scope statement.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-036",
+   "check": "suppliers",
+   "title": "Maquinados Técnicos Valdora, S.A. de C.V.: certificate scope does not cover Machined bushings (4140)",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "03_Purchasing/Valdora/Valdora_ISO9001_MX-EX-7720.pdf",
+     "loc": "p.1",
+     "quote": "Página 1 Certificadora Ejemplo, S.C.Monterrey, N.L., México Certificado de Registro / Certificate of Registration — ISO 9001:2015 Certificado No. / Certificate No. MX-EX-7720 Fecha de Emisión / Issue…",
+     "role": "certificate scope",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "loc": "sheet 'ASL' row 8",
+     "quote": "Code: VAL | Supplier: Maquinados Técnicos Valdora, S.A. de C.V. | Location: Saltillo, Coah., MX | Commodity: Machined bushings (4140) | Approved since: 2025-11-25 | Basis of approval: Supplier questi…",
+     "role": "approved supplier list",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Certificate scope: 'Maquinados Técnicos Valdora, S.A. de C.V. Blvd. Fundadores 2215, Parque Industrial Ejemplo,'. The ASL approves them for 'Machined bushings (4140)'.",
+   "recommended_action": "Evaluate these items separately (e.g. receiving inspection, CoC) or get a scope statement.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-037",
+   "check": "suppliers",
+   "title": "Supplier re-evaluation due 2026-11-25 has passed (Supplier_Eval_Valdora_2025.pdf)",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Supplier_Eval/Supplier_Eval_Valdora_2025.pdf",
+     "loc": "p.1 row 8 (ocr)",
+     "quote": "Address | Blvd. Fundadores 2215, Parque | Re-evaluation Due | 2026-11-25",
+     "role": "evaluation record",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Due 3 days ago.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-038",
+   "check": "training",
+   "title": "Priya Raman (started 2026-09-08) has no orientation record",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.2",
+     "title": "Competence"
+    },
+    {
+     "id": "7.3",
+     "title": "Awareness"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 24",
+     "quote": "Name: Priya Raman | Dept: Shop | Role: Machinist | Start date: 2026-09-08 | CNC: ✓ | Notes: hired 2026-09-08",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "New starter with no recorded orientation.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-039",
+   "check": "training",
+   "title": "Colin Ferreira works on 'CMM' with no training recorded",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.2",
+     "title": "Competence"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 25",
+     "quote": "Name: Colin Ferreira | Dept: Shop | Role: Machinist / CMM | Start date: 2015-06-15 | Orientation: 2015-06-16 | WHMIS: ✓ | ISO 9001 awareness: 2025-06-11 | CNC: ✓ | Notes: runs CMM (self-taught)",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Note says 'runs CMM (self-taught)' but the 'CMM' column is blank.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-040",
+   "check": "training",
+   "title": "Tyler Novak: welding qualification lapsed (LAPSED Aug-2026)",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.2",
+     "title": "Competence"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 20",
+     "quote": "Name: Tyler Novak | Dept: Shop | Role: Welder | Start date: 2021-04-19 | Orientation: 2021-04-20 | WHMIS: ✓ | Welder ticket (WCA): LAPSED Aug-2026",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "A lapsed welder qualification means welds made since then are not by a qualified welder.",
+   "recommended_action": "Re-qualify before further welding; review welds made since the lapse.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-041",
+   "check": "training",
+   "title": "Hugo Fortin: welding qualification lapsed (LAPSED Oct-2026)",
+   "severity": "minor",
+   "clauses": [
+    {
+     "id": "7.2",
+     "title": "Competence"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 23",
+     "quote": "Name: Hugo Fortin | Dept: Shop | Role: Welder | Start date: 2023-04-10 | Orientation: 2023-04-11 | WHMIS: ✓ | Welder ticket (WCA): LAPSED Oct-2026",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "A lapsed welder qualification means welds made since then are not by a qualified welder.",
+   "recommended_action": "Re-qualify before further welding; review welds made since the lapse.",
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-042",
+   "check": "doc_control",
+   "title": "Identical copy of Equipment_List_2026.xlsx",
+   "severity": "observation",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "01_Company/Equipment/Equipment_List_2026.xlsx",
+     "loc": "file",
+     "quote": "Equipment_List_2026.xlsx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "99_Misc/Copy_of_Equipment_List_2026.xlsx",
+     "loc": "file",
+     "quote": "Copy_of_Equipment_List_2026.xlsx",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Byte-for-byte identical files in different places. Keep one controlled copy; remove or mark the others so nobody edits the wrong one.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "exact_duplicate",
+    "DC-002"
+   ]
+  },
+  {
+   "id": "F-043",
+   "check": "doc_control",
+   "title": "Superseded revision of AMB-220-D01 in circulation",
+   "severity": "observation",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "04_Engineering/Drawings/AMB-220-D01_RevB.pdf",
+     "loc": "file",
+     "quote": "AMB-220-D01_RevB.pdf",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Drawings/AMB-220-D01_RevC.pdf",
+     "loc": "file",
+     "quote": "AMB-220-D01_RevC.pdf",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Superseded revision(s) still in circulation: AMB-220-D01_RevB.pdf. Current: AMB-220-D01_RevC.pdf. Confirm superseded copies are marked obsolete.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "superseded_in_circulation",
+    "DC-003"
+   ]
+  },
+  {
+   "id": "F-044",
+   "check": "doc_control",
+   "title": "Uncontrolled copy: WPDS-07_Rev2_shopcopy.pdf",
+   "severity": "observation",
+   "clauses": [
+    {
+     "id": "7.5",
+     "title": "Documented information"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Procedures/Welding/WPDS-07_Rev2_shopcopy.pdf",
+     "loc": "file",
+     "quote": "WPDS-07_Rev2_shopcopy.pdf",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Procedures/Welding/WPDS-07_Rev2.pdf",
+     "loc": "file",
+     "quote": "WPDS-07_Rev2.pdf",
+     "role": "document",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "'WPDS-07_Rev2_shopcopy.pdf' looks like an uncontrolled copy of 'WPDS-07_Rev2.pdf'. Copies on the shop floor must match the controlled revision or be withdrawn.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": [
+    "uncontrolled_copy",
+    "DC-005"
+   ]
+  },
+  {
+   "id": "F-045",
+   "check": "suppliers",
+   "title": "Maquinados Técnicos Valdora, S.A. de C.V.: ISO 9001 certificate expires 2026-12-15 (17 days)",
+   "severity": "observation",
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "03_Purchasing/Valdora/Valdora_ISO9001_MX-EX-7720.pdf",
+     "loc": "p.1",
+     "quote": "Página 1 Certificadora Ejemplo, S.C.Monterrey, N.L., México Certificado de Registro / Certificate of Registration — ISO 9001:2015 Certificado No. / Certificate No. MX-EX-7720 Fecha de Emisión / Issue…",
+     "role": "supplier certificate",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+     "loc": "sheet 'ASL' row 8",
+     "quote": "Code: VAL | Supplier: Maquinados Técnicos Valdora, S.A. de C.V. | Location: Saltillo, Coah., MX | Commodity: Machined bushings (4140) | Approved since: 2025-11-25 | Basis of approval: Supplier questi…",
+     "role": "approved supplier list",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Valid today but expiring soon; request the renewal now.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  },
+  {
+   "id": "F-046",
+   "check": "training",
+   "title": "Andrés Morales: qualification expires soon (Supervisor qual. exp 2026-12-31)",
+   "severity": "observation",
+   "clauses": [
+    {
+     "id": "7.2",
+     "title": "Competence"
+    }
+   ],
+   "verdict": "gap",
+   "claims": [],
+   "evidence_against": [
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 14",
+     "quote": "Name: Andrés Morales | Dept: Shop | Role: Welding supervisor / lead hand | Start date: 2012-10-01 | Orientation: 2012-10-02 | WHMIS: ✓ | ISO 9001 awareness: 2025-05-14 | Welder ticket (WCA): Supervis…",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "evidence_for": [],
+   "explanation": "Renew before it lapses.",
+   "recommended_action": null,
+   "confidence": 0.9,
+   "status": "proposed",
+   "verified": false,
+   "tags": []
+  }
+ ],
+ "verified_claims": [
+  {
+   "id": "V-001",
+   "check": "calibration",
+   "title": "Calibration certificate for AV-CAL-002 exists",
+   "verdict": "supported",
+   "claims": [
+    {
+     "id": "CLM-00831",
+     "subject": "AV-CAL-002",
+     "subject_type": "instrument",
+     "predicate": "Certificate",
+     "value": "Calvero - on file",
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 6",
+     "quote": "ID: AV-CAL-002 | Certificate: Calvero - on file",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.95
+    }
+   ],
+   "evidence_for": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-002.pdf",
+     "loc": "p.1",
+     "quote": "Calvero_Cert_AV-CAL-002.pdf: Page 1 Calvero Metrology Inc.18 Example Court, Kitchener, ON N2R 9Z9 519-555-0157 · service@calvero.example Calibration Certificate Certificate Numbe",
+     "role": "certificate",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    }
+   ],
+   "explanation": "The register's 'on file' entry matches a certificate in the data room.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "V-002",
+   "check": "calibration",
+   "title": "Calibration certificate for AV-CAL-004 exists",
+   "verdict": "supported",
+   "claims": [
+    {
+     "id": "CLM-00837",
+     "subject": "AV-CAL-004",
+     "subject_type": "instrument",
+     "predicate": "Certificate",
+     "value": "Calvero - on file",
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 8",
+     "quote": "ID: AV-CAL-004 | Certificate: Calvero - on file",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.95
+    }
+   ],
+   "evidence_for": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-004.pdf",
+     "loc": "p.1",
+     "quote": "Calvero_Cert_AV-CAL-004.pdf: Page 1 Calvero Metrology Inc.18 Example Court, Kitchener, ON N2R 9Z9 519-555-0157 · service@calvero.example Calibration Certificate Certificate Numbe",
+     "role": "certificate",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    }
+   ],
+   "explanation": "The register's 'on file' entry matches a certificate in the data room.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "V-003",
+   "check": "calibration",
+   "title": "Calibration certificate for AV-CAL-010 exists",
+   "verdict": "supported",
+   "claims": [
+    {
+     "id": "CLM-00854",
+     "subject": "AV-CAL-010",
+     "subject_type": "instrument",
+     "predicate": "Certificate",
+     "value": "Calvero - on file",
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 14",
+     "quote": "ID: AV-CAL-010 | Certificate: Calvero - on file",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.95
+    }
+   ],
+   "evidence_for": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calvero_Cert_AV-CAL-010.pdf",
+     "loc": "p.1",
+     "quote": "Calvero_Cert_AV-CAL-010.pdf: Page 1 Calvero Metrology Inc.18 Example Court, Kitchener, ON N2R 9Z9 519-555-0157 · service@calvero.example Calibration Certificate Certificate Numbe",
+     "role": "certificate",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    }
+   ],
+   "explanation": "The register's 'on file' entry matches a certificate in the data room.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "V-004",
+   "check": "suppliers",
+   "title": "Kestwood Fastener Co.: ISO 9001 certificate valid until 2027-08-14",
+   "verdict": "supported",
+   "claims": [],
+   "evidence_for": [
+    {
+     "source_file": "03_Purchasing/Kestwood/Kestwood_ISO9001.pdf",
+     "loc": "p.1",
+     "quote": "Page 1 Example Registrar LLCDetroit, MI, USA Certificate of Registration — ISO 9001:2015 Certificate Number KF-EX-20931 Issue Date 2024-08-15 Standard ISO 9001:2015 Valid From 2024-08-15 Certified Or…",
+     "role": "supplier certificate",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "explanation": "Certificate valid on 2026-11-28.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "V-005",
+   "check": "suppliers",
+   "title": "Maquinados Técnicos Valdora, S.A. de C.V.: ISO 9001 certificate valid until 2026-12-15",
+   "verdict": "supported",
+   "claims": [],
+   "evidence_for": [
+    {
+     "source_file": "03_Purchasing/Valdora/Valdora_ISO9001_MX-EX-7720.pdf",
+     "loc": "p.1",
+     "quote": "Página 1 Certificadora Ejemplo, S.C.Monterrey, N.L., México Certificado de Registro / Certificate of Registration — ISO 9001:2015 Certificado No. / Certificate No. MX-EX-7720 Fecha de Emisión / Issue…",
+     "role": "supplier certificate",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "clauses": [
+    {
+     "id": "8.4",
+     "title": "Control of externally provided processes, products and services"
+    }
+   ],
+   "explanation": "Certificate valid on 2026-11-28.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "V-006",
+   "check": "count_claims",
+   "title": "Claim checks out: instruments overdue = 7",
+   "verdict": "supported",
+   "claims": [
+    {
+     "id": "CLM-00493",
+     "subject": "instruments overdue",
+     "subject_type": "metric",
+     "predicate": "count",
+     "value": {
+      "count_text": "7",
+      "state": "overdue",
+      "text": "7 instruments are overdue"
+     },
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 18",
+     "quote": "7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface plate (-012) a…",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.855
+    }
+   ],
+   "evidence_for": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 5",
+     "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 7",
+     "quote": "ID: AV-CAL-003 | Instrument: Micrometer 0-25 mm | Used for: Machining | Interval (months): 12 | Last cal: 2025-06-30 | Due: 2026-06-30 | Status: OVERDUE | Days overdue: 143",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 9",
+     "quote": "ID: AV-CAL-005 | Instrument: Height gauge 300 mm | Used for: Inspection | Interval (months): 12 | Last cal: 2025-09-01 | Due: 2026-09-01 | Status: OVERDUE | Days overdue: 80",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 10",
+     "quote": "ID: AV-CAL-006 | Instrument: Torque wrench 20-100 N.m | Used for: AMB-220 fastener torque | Interval (months): 12 | Last cal: 2025-02-28 | Due: 2026-02-28 | Status: OVERDUE | Days overdue: 265 | Cert…",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 11",
+     "quote": "ID: AV-CAL-007 | Instrument: Coating thickness gauge | Used for: Powder coat | Interval (months): 12 | Last cal: 2025-04-30 | Due: 2026-04-30 | Status: OVERDUE | Days overdue: 204",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 12",
+     "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 16",
+     "quote": "ID: AV-CAL-012 | Instrument: Granite surface plate | Used for: Inspection | Interval (months): 24 | Last cal: 2024-08-15 | Due: 2026-08-15 | Status: OVERDUE | Days overdue: 97 | Certificate: Calvero …",
+     "role": "register row",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "clauses": [
+    {
+     "id": "7.1.5",
+     "title": "Monitoring and measuring resources"
+    }
+   ],
+   "explanation": "Recounted from the primary register; the number matches.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "V-007",
+   "check": "count_claims",
+   "title": "Claim checks out: ISO awareness = 18 of 45",
+   "verdict": "supported",
+   "claims": [
+    {
+     "id": "CLM-00500",
+     "subject": "people",
+     "subject_type": "metric",
+     "predicate": "progress_count",
+     "value": {
+      "done": 18,
+      "total": 45,
+      "text": "18 of 45"
+     },
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 21",
+     "quote": "ISO awareness is at 18 of 45 people (40%).",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.855
+    }
+   ],
+   "evidence_for": [
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' column 'ISO 9001 awareness'",
+     "quote": "18 of 45 people have an ISO awareness date",
+     "role": "computed",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "clauses": [
+    {
+     "id": "7.2",
+     "title": "Competence"
+    },
+    {
+     "id": "7.3",
+     "title": "Awareness"
+    }
+   ],
+   "explanation": "Recounted from the primary register; the number matches.",
+   "status": "proposed",
+   "verified": false
+  },
+  {
+   "id": "V-008",
+   "check": "count_claims",
+   "title": "Claim checks out: welder tickets lapsed = 3",
+   "verdict": "supported",
+   "claims": [
+    {
+     "id": "CLM-00501",
+     "subject": "welder lapsed",
+     "subject_type": "metric",
+     "predicate": "count",
+     "value": {
+      "count_text": "Three",
+      "state": "lapsed",
+      "text": "Three welder tickets have lapsed"
+     },
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 21",
+     "quote": "Three welder tickets have lapsed (Tyler, Ewa, Hugo);",
+     "language": "en",
+     "translation": null,
+     "confidence": 0.855
+    }
+   ],
+   "evidence_for": [
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 20",
+     "quote": "Name: Tyler Novak | Dept: Shop | Role: Welder | Start date: 2021-04-19 | Orientation: 2021-04-20 | WHMIS: ✓ | Welder ticket (WCA): LAPSED Aug-2026",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 22",
+     "quote": "Name: Ewa Zielinski | Dept: Shop | Role: Welder (TIG, aluminium) | Start date: 2017-02-27 | Orientation: 2017-02-28 | WHMIS: ✓ | Welder ticket (WCA): LAPSED May-2026 | Notes: TIG aluminium (AMB-230)",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+     "loc": "sheet 'Matrix 2026' row 23",
+     "quote": "Name: Hugo Fortin | Dept: Shop | Role: Welder | Start date: 2023-04-10 | Orientation: 2023-04-11 | WHMIS: ✓ | Welder ticket (WCA): LAPSED Oct-2026",
+     "role": "training matrix",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "clauses": [
+    {
+     "id": "7.2",
+     "title": "Competence"
+    },
+    {
+     "id": "7.3",
+     "title": "Awareness"
+    }
+   ],
+   "explanation": "Recounted from the primary register; the number matches.",
+   "status": "proposed",
+   "verified": false
+  }
+ ],
+ "metrics": {
+  "instruments_overdue": {
+   "count": 7,
+   "ids": [
+    "AV-CAL-001",
+    "AV-CAL-003",
+    "AV-CAL-005",
+    "AV-CAL-006",
+    "AV-CAL-007",
+    "AV-CAL-008",
+    "AV-CAL-012"
+   ]
+  },
+  "awareness": {
+   "done": 18,
+   "total": 45,
+   "file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx"
+  },
+  "tickets_lapsed": {
+   "count": 3,
+   "names": [
+    "Tyler Novak",
+    "Ewa Zielinski",
+    "Hugo Fortin"
+   ]
+  },
+  "audits": {
+   "planned_past": 9,
+   "held": 0
+  },
+  "calibration": {
+   "overdue": [
+    "AV-CAL-001",
+    "AV-CAL-003",
+    "AV-CAL-005",
+    "AV-CAL-006",
+    "AV-CAL-007",
+    "AV-CAL-008",
+    "AV-CAL-012"
+   ],
+   "never": [
+    "AV-CAL-011"
+   ]
+  }
+ }
+}
