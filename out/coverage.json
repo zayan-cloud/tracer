@@ -1,10 +1,28 @@
 {
  "as_of": "2026-11-28",
  "total_files": 193,
- "parsed": 144,
+ "parsed": 172,
  "parsed_native": 144,
  "parsed_vision": 0,
- "needs_vision": 41,
+ "parsed_ocr": 28,
+ "ocr_low_confidence_lines": 6,
+ "ocr_no_text": 13,
+ "ocr_no_text_files": [
+  "01_Company/Equipment/IMG_20250920_1042.jpg",
+  "01_Company/Equipment/IMG_20260610_1012.jpg",
+  "01_Company/Equipment/IMG_20260610_1022.jpg",
+  "01_Company/Equipment/IMG_20260610_1032.jpg",
+  "01_Company/Equipment/R2_robot_cell_out_of_service.jpg",
+  "02_Sales/Harrowgate/CC-26-007_flaking_photo.jpg",
+  "03_Purchasing/Jorvantek/jorvantek_carton_photo.jpg",
+  "04_Engineering/Specs/AMB_part_photo_01.jpg",
+  "04_Engineering/Specs/AMB_part_photo_02.jpg",
+  "04_Engineering/Specs/AMB_part_photo_03.jpg",
+  "06_Quality/Records/Calibration/overdue_sticker_torque_wrench.jpg",
+  "99_Misc/pallets_of_steel_receiving.jpg",
+  "99_Misc/scan0001.pdf"
+ ],
+ "needs_vision": 0,
  "empty": 0,
  "errors": 0,
  "skipped": {
@@ -47,49 +65,7 @@
    "reason": "Hackathon briefing material placed in the data room, not a company record."
   }
  ],
- "needs_vision_files": [
-  "01_Company/Equipment/IMG_20250920_1042.jpg",
-  "01_Company/Equipment/IMG_20260610_1012.jpg",
-  "01_Company/Equipment/IMG_20260610_1022.jpg",
-  "01_Company/Equipment/IMG_20260610_1032.jpg",
-  "01_Company/Equipment/R2_robot_cell_out_of_service.jpg",
-  "01_Company/Prequal_Certs/Harrowgate_Contractor_Prequal_Form_2026.pdf",
-  "01_Company/Prequal_Certs/Morales_supervisor_qual_photo.jpg",
-  "01_Company/Profile/Org_Chart_Nov2026.pdf",
-  "01_Company/Profile/orgchart_old_2025.png",
-  "02_Sales/Brennick/Brennick_envelope_sketch.png",
-  "02_Sales/Harrowgate/CC-26-007_flaking_photo.jpg",
-  "03_Purchasing/Alumarel_FR/Bon_de_livraison_BL-26-0611.jpg",
-  "03_Purchasing/Alumarel_FR/Certificat_ISO9001_Alumarel.pdf",
-  "03_Purchasing/Alumarel_FR/facture_FA-26-0502_scan.pdf",
-  "03_Purchasing/Bayline/Bayline_packing_slip_Jan2026_scan.pdf",
-  "03_Purchasing/Bayline/gusset_carton_label.jpg",
-  "03_Purchasing/Jorvantek/jorvantek_carton_photo.jpg",
-  "03_Purchasing/Ridgeharbour/inv88412_R1_scan.pdf",
-  "03_Purchasing/Ridgeharbour/MTR_2K4417_304_SS.jpg",
-  "03_Purchasing/Ridgeharbour/MTR_B71204_tube.pdf",
-  "03_Purchasing/Ridgeharbour/MTR_Heat_418822_plate.pdf",
-  "03_Purchasing/Ridgeharbour/Ridgeharbour_packing_slip_Sep2026.jpg",
-  "03_Purchasing/Valdora/Valdora_packing_list_Aug2026.pdf",
-  "04_Engineering/BOMs/AMB-240_BOM_RevB_printout.pdf",
-  "04_Engineering/Specs/AMB_part_photo_01.jpg",
-  "04_Engineering/Specs/AMB_part_photo_02.jpg",
-  "04_Engineering/Specs/AMB_part_photo_03.jpg",
-  "06_Quality/Manual/Quality_Policy_signed_2025.pdf",
-  "06_Quality/Procedures/Welding/WPDS-07_Rev2_shopcopy.pdf",
-  "06_Quality/Records/Calibration/overdue_sticker_torque_wrench.jpg",
-  "06_Quality/Records/Inspection/FAI_AMB-230_CMM_printout.pdf",
-  "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
-  "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
-  "06_Quality/Records/Inspection/Receiving_Log_Sep2026_page1.jpg",
-  "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
-  "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
-  "06_Quality/Records/Supplier_Eval/Supplier_Eval_Valdora_2025.pdf",
-  "06_Quality/Records/Training/Orientation_Checklist_HFortin_2023.pdf",
-  "99_Misc/pallets_of_steel_receiving.jpg",
-  "99_Misc/scan0001.pdf",
-  "99_Misc/Screenshot_2026-08-25.png"
- ],
+ "needs_vision_files": [],
  "error_files": [],
  "empty_files": [],
  "by_category": {
@@ -115,11 +91,11 @@
   "Calendar": 1
  },
  "by_language": {
-  "en": 132,
-  "none": 41,
-  "fr": 9,
-  "unknown": 2,
-  "mixed": 1
+  "en": 154,
+  "fr": 12,
+  "none": 11,
+  "unknown": 6,
+  "mixed": 2
  },
  "by_extension": {
   ".pdf": 91,
@@ -287,7 +263,9 @@
   "cache_hits": 0,
   "input_tokens": 0,
   "output_tokens": 0,
-  "cost_usd": 0.0
+  "cost_usd": 0.0,
+  "threads_deleted": 0,
+  "thread_delete_failures": 0
  },
- "seconds": 3.4
+ "seconds": 3.3
 }

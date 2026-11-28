@@ -199,11 +199,33 @@ def run(use_llm: bool = True) -> dict:
     frequent = {l for l, c in line_df.items() if c >= 3}
 
     def strip_bp(t: str) -> str:
+        removed = False
         for b in bp_sorted:
             if b in t:
                 t = t.replace(b, " ")
-        t = re.sub(r"\b(col\d+|[A-Za-z ]{1,20}):\s*(?=\||$)", "", t)  # labels left empty by stripping
+                removed = True
+        if removed:
+            # Only where boilerplate was cut out: drop the label it leaves behind
+            # ("Action: <footer>" -> ""). Elsewhere an empty label is evidence
+            # (e.g. "Root Cause:" left blank on an NCR) and must stay.
+            t = re.sub(r"\b(col\d+|[A-Za-z ]{1,20}):\s*(?=\||$)", "", t)
         return t.strip(" |	")
+
+    def ocr_is_boilerplate(t: str) -> bool:
+        """OCR misreads letters ('creatod tor'), so compare OCR lines to boilerplate fuzzily."""
+        from difflib import SequenceMatcher
+
+        low = t.lower()
+        for b in bp_sorted:
+            bl = b.lower()
+            # the OCR line may be a cut-off piece of the boilerplate: compare with the best window
+            n = len(low)
+            if n < 25 or n > len(bl) + 10:
+                continue
+            best = max(SequenceMatcher(None, low, bl[i:i + n]).ratio() for i in range(0, max(1, len(bl) - n + 1), 4))
+            if best >= 0.8:
+                return True
+        return False
 
     # ---- pass 2: classify, language, metadata, save text
     clean_text, head_text = {}, {}
@@ -212,14 +234,19 @@ def run(use_llm: bool = True) -> dict:
             continue
         ex, segs = extracted[e["path"]]
         segs = [{"loc": s["loc"], "text": strip_bp(s["text"])} for s in segs]
-        segs = [s for s in segs if s["text"]]
+        segs = [s for s in segs if s["text"]
+                and not (s["loc"].endswith("(ocr)") and ocr_is_boilerplate(s["text"]))]
         full = "\n".join(s["text"] for s in segs)
         clean_text[e["path"]] = full
         head = "\n".join(s["text"] for s in segs[:4] if not s["loc"].startswith("footer"))
         head_text[e["path"]] = head
         if e["status"] == "parsed" and len(re.sub(r"\s", "", full)) < 15 and not ex.needs_vision:
             e["status"], e["skip_reason"] = "empty", "No content beyond boilerplate."
-        if e["status"] in ("parsed_ocr", "ocr_no_text") and len(re.sub(r"[\s|?\[\]]", "", full)) < 15:
+        # A photo "has text" if at least one line is confidently read and has a real word in it
+        # (e.g. a torn carton label reading only "MADE IN" is evidence, not noise).
+        has_text = any("[?]" not in s["text"] and len(re.findall(r"[A-Za-zÀ-ÿ]", s["text"])) >= 3
+                       for s in segs if s["loc"].endswith("(ocr)"))
+        if e["status"] in ("parsed_ocr", "ocr_no_text") and not has_text:
             e["status"] = "ocr_no_text"
             e["skip_reason"] = ("Photo/scan with no legible text. What it shows must be described "
                                 "and confirmed by a person.")

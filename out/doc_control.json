@@ -222,7 +222,7 @@
   },
   {
    "key": "WPDS-07",
-   "title": "WPDS-07_Rev2_shopcopy.pdf",
+   "title": "Avonbrook Precision Works (Example)Inc. | DerD.atEonastecaDRqoP14/10/25 [?]",
    "category": "Procedure",
    "members": [
     {
@@ -307,13 +307,13 @@
   },
   {
    "key": "orgchart",
-   "title": "Org_Chart_Nov2026.pdf",
+   "title": "Avonbrook Precision Works (Example) Inc. — Organization Chart",
    "category": "Company",
    "members": [
     {
      "path": "01_Company/Profile/orgchart_old_2025.png",
      "version": null,
-     "status_label": null,
+     "status_label": "DRAFT",
      "created": null,
      "name_year": 2025,
      "is_copy": false
