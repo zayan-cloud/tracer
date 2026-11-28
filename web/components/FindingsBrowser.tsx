@@ -5,6 +5,7 @@ import type { Clause, Finding, Verified } from "@/lib/data";
 import { readApprovals, useApprovals, type Decision, type LogEntry } from "@/lib/approvals";
 import { Card, EvidenceList, SeverityBadge } from "@/components/ui";
 import { humanPct } from "@/components/HumanVerified";
+import ApprovalsBackup from "@/components/ApprovalsBackup";
 
 const SEVS = ["major", "minor", "observation"] as const;
 type Before = Record<string, unknown>;
@@ -157,7 +158,7 @@ export default function FindingsBrowser({ findings, verified, clauses, aiPct }: 
   const [clause, setClause] = useState<string>("all");
   const [q, setQ] = useState("");
   const [show, setShow] = useState<"open" | "all">("all");
-  const { decisions, log, clearAll, decide, undo, setReviewer, ready } = useApprovals();
+  const { decisions, log, decide, undo, setReviewer, ready } = useApprovals();
   const [pending, setPending] = useState<null | (() => void)>(null);
   const [toast, setToast] = useState<Toast | null>(null);
   const [flash, setFlash] = useState(false);
@@ -270,12 +271,9 @@ export default function FindingsBrowser({ findings, verified, clauses, aiPct }: 
         </div>
 
         <Card className="p-3 lg:sticky lg:top-4">
-          <div className="flex items-center justify-between">
-            <h2 className="font-medium text-sm">Approvals log</h2>
-            {log.length > 0 && <button onClick={clearAll} className="text-xs text-neutral-500 hover:underline">Clear</button>}
-          </div>
-          <p className="text-xs text-neutral-500 mt-1">Who decided what, when, and what changed. Stored in this browser.</p>
-          <ul className="mt-2 space-y-2 max-h-[70vh] overflow-auto">
+          <h2 className="font-medium text-sm">Approvals log</h2>
+          <p className="text-xs text-neutral-500 mt-1">Who decided what, when, and what changed.</p>
+          <ul className="mt-2 space-y-2 max-h-[50vh] overflow-auto">
             {log.length === 0 && <li className="text-xs text-neutral-400">No decisions yet.</li>}
             {log.map((l, i) => (
               <li key={i} className="text-xs border-b border-neutral-100 pb-2">
@@ -290,6 +288,7 @@ export default function FindingsBrowser({ findings, verified, clauses, aiPct }: 
               </li>
             ))}
           </ul>
+          <ApprovalsBackup />
         </Card>
       </div>
 

@@ -39,6 +39,48 @@ function write(s: Store) {
   window.dispatchEvent(new Event(EVENT));
 }
 
+// ---- Backup: export to / import from a JSON file (no accounts, no server) ----
+const FORMAT = "tracer-approvals";
+
+export function exportApprovals(): string {
+  const s = read();
+  return JSON.stringify({ format: FORMAT, version: 1, exported_at: new Date().toISOString(), ...s }, null, 2);
+}
+
+function validEntry(e: unknown): e is LogEntry {
+  if (!e || typeof e !== "object") return false;
+  const x = e as Record<string, unknown>;
+  return typeof x.target === "string" && /^(F-\d+|clause:[\d.]+)$/.test(x.target)
+    && ["approved", "rejected", "edited", "confirmed"].includes(String(x.decision))
+    && typeof x.by === "string" && typeof x.at === "string" && !Number.isNaN(Date.parse(x.at));
+}
+
+export type ImportResult = { ok: true; added: number; updated: number; total: number } | { ok: false; error: string };
+
+/** Merge a backup into this browser: for each finding/clause the most recent decision wins; logs are combined. */
+export function importApprovals(text: string): ImportResult {
+  let data: Record<string, unknown>;
+  try { data = JSON.parse(text); } catch { return { ok: false, error: "That file isn't valid JSON. Pick a file exported from Tracer." }; }
+  if (data?.format !== FORMAT || typeof data.decisions !== "object" || !Array.isArray(data.log))
+    return { ok: false, error: "That file isn't a Tracer approvals export. Pick a file exported from the Approvals log." };
+  const incoming = Object.values(data.decisions as Record<string, unknown>).filter(validEntry);
+  const incomingLog = (data.log as unknown[]).filter(validEntry);
+  const s = read();
+  const decisions = { ...s.decisions };
+  let added = 0, updated = 0;
+  for (const e of incoming) {
+    const cur = decisions[e.target];
+    if (!cur) { decisions[e.target] = e; added++; }
+    else if (Date.parse(e.at) > Date.parse(cur.at)) { decisions[e.target] = e; updated++; }
+  }
+  const seen = new Set(s.log.map((l) => `${l.target}|${l.at}|${l.decision}`));
+  const log = [...s.log, ...incomingLog.filter((l) => !seen.has(`${l.target}|${l.at}|${l.decision}`))]
+    .sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+  const reviewer = s.reviewer || (typeof data.reviewer === "string" ? data.reviewer : "");
+  write({ decisions, log, reviewer });
+  return { ok: true, added, updated, total: Object.keys(decisions).length };
+}
+
 export function useApprovals() {
   const [store, setStore] = useState<Store>(empty);
   const [ready, setReady] = useState(false);
