@@ -1,0 +1,510 @@
+{
+ "as_of": "2026-11-28",
+ "rule": "An item is red from the day after its date (due date, expiry date, or NCR opened + 60 days).",
+ "kinds": {
+  "calibration": "Calibration due",
+  "certificate": "Supplier certificate expiry",
+  "reevaluation": "Supplier re-evaluation due",
+  "ticket": "Welder / staff qualification expiry",
+  "ncr": "Open NCR older than 60 days",
+  "car": "Corrective action due"
+ },
+ "ncr_red_after_days": 60,
+ "items": [
+  {
+   "id": "calibration:AV-CAL-011 CMM EQ-15 (manual, used)",
+   "kind": "calibration",
+   "subject": "AV-CAL-011 CMM EQ-15 (manual, used)",
+   "red_on": "2025-09-01",
+   "start": null,
+   "detail": "Never calibrated; in use since 2025-09-01",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 15",
+    "quote": "ID: AV-CAL-011 | Instrument: CMM EQ-15 (manual, used) | Used for: First article / AMB-230 | Interval (months): - | Last cal: never | Status: NEVER CALIBRATED | Notes: in use since Sep 2025",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-008 Oven thermocouple TC-01",
+   "kind": "calibration",
+   "subject": "AV-CAL-008 Oven thermocouple TC-01",
+   "red_on": "2025-12-31",
+   "start": "2024-12-31",
+   "detail": "Last calibrated 2024-12-31, due 2025-12-31",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 12",
+    "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-006 Torque wrench 20-100 N.m",
+   "kind": "calibration",
+   "subject": "AV-CAL-006 Torque wrench 20-100 N.m",
+   "red_on": "2026-02-28",
+   "start": "2025-02-28",
+   "detail": "Last calibrated 2025-02-28, due 2026-02-28",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 10",
+    "quote": "ID: AV-CAL-006 | Instrument: Torque wrench 20-100 N.m | Used for: AMB-220 fastener torque | Interval (months): 12 | Last cal: 2025-02-28 | Due: 2026-02-28 | Status: OVERDUE | Days overdue: 265 | Certi",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-001 Digital caliper 0-150 mm",
+   "kind": "calibration",
+   "subject": "AV-CAL-001 Digital caliper 0-150 mm",
+   "red_on": "2026-03-15",
+   "start": "2025-03-15",
+   "detail": "Last calibrated 2025-03-15, due 2026-03-15",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 5",
+    "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-007 Coating thickness gauge",
+   "kind": "calibration",
+   "subject": "AV-CAL-007 Coating thickness gauge",
+   "red_on": "2026-04-30",
+   "start": "2025-04-30",
+   "detail": "Last calibrated 2025-04-30, due 2026-04-30",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 11",
+    "quote": "ID: AV-CAL-007 | Instrument: Coating thickness gauge | Used for: Powder coat | Interval (months): 12 | Last cal: 2025-04-30 | Due: 2026-04-30 | Status: OVERDUE | Days overdue: 204",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "ncr:NCR-26-006",
+   "kind": "ncr",
+   "subject": "NCR-26-006",
+   "red_on": "2026-05-18",
+   "start": "2026-03-19",
+   "detail": "Opened 2026-03-19, still open in the log",
+   "source": {
+    "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+    "loc": "sheet 'NCR Log' row 34",
+    "quote": "NCR no.: NCR-26-006 | Opened: 2026-03-19 | Part / item: AMB-240 | Job / PO: J-26-0218 | Source: In-process | Description: Gusset G14 (Bayline lot, Jan delivery) does not sit flat on frame - gap 1.5-2…",
+    "role": "NCR log",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "ticket:Ewa Zielinski",
+   "kind": "ticket",
+   "subject": "Ewa Zielinski",
+   "red_on": "2026-05-31",
+   "start": null,
+   "detail": "Welder ticket (WCA): LAPSED May-2026",
+   "source": {
+    "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+    "loc": "sheet 'Matrix 2026' row 22",
+    "quote": "Name: Ewa Zielinski | Dept: Shop | Role: Welder (TIG, aluminium) | Start date: 2017-02-27 | Orientation: 2017-02-28 | WHMIS: ✓ | Welder ticket (WCA): LAPSED May-2026 | Notes: TIG aluminium (AMB-230)",
+    "role": "training matrix",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-003 Micrometer 0-25 mm",
+   "kind": "calibration",
+   "subject": "AV-CAL-003 Micrometer 0-25 mm",
+   "red_on": "2026-06-30",
+   "start": "2025-06-30",
+   "detail": "Last calibrated 2025-06-30, due 2026-06-30",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 7",
+    "quote": "ID: AV-CAL-003 | Instrument: Micrometer 0-25 mm | Used for: Machining | Interval (months): 12 | Last cal: 2025-06-30 | Due: 2026-06-30 | Status: OVERDUE | Days overdue: 143",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "certificate:Alumarel inc.",
+   "kind": "certificate",
+   "subject": "Alumarel inc.",
+   "red_on": "2026-06-30",
+   "start": null,
+   "detail": "ISO 9001 certificate expires 2026-06-30 (from the certificate)",
+   "source": {
+    "source_file": "03_Purchasing/Alumarel_FR/Certificat_ISO9001_Alumarel.pdf",
+    "loc": "p.1 row 8 (ocr)",
+    "quote": "Norme | ISO 9001:2015 — Systèmes de | Date d'expiration | 2026-06-30",
+    "role": "supplier certificate",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-012 Granite surface plate",
+   "kind": "calibration",
+   "subject": "AV-CAL-012 Granite surface plate",
+   "red_on": "2026-08-15",
+   "start": "2024-08-15",
+   "detail": "Last calibrated 2024-08-15, due 2026-08-15",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 16",
+    "quote": "ID: AV-CAL-012 | Instrument: Granite surface plate | Used for: Inspection | Interval (months): 24 | Last cal: 2024-08-15 | Due: 2026-08-15 | Status: OVERDUE | Days overdue: 97 | Certificate: Calvero -",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "car:CAR-26-011",
+   "kind": "car",
+   "subject": "CAR-26-011",
+   "red_on": "2026-08-15",
+   "start": null,
+   "detail": "Response due 2026-08-15; no closure recorded",
+   "source": {
+    "source_file": "06_Quality/Records/NCR_CAR/CAR-26-011_Harrowgate_audit.docx",
+    "loc": "table 1 row 4",
+    "quote": "Due Date | 2026-08-15",
+    "role": "CAR form",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "ticket:Tyler Novak",
+   "kind": "ticket",
+   "subject": "Tyler Novak",
+   "red_on": "2026-08-31",
+   "start": null,
+   "detail": "Welder ticket (WCA): LAPSED Aug-2026",
+   "source": {
+    "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+    "loc": "sheet 'Matrix 2026' row 20",
+    "quote": "Name: Tyler Novak | Dept: Shop | Role: Welder | Start date: 2021-04-19 | Orientation: 2021-04-20 | WHMIS: ✓ | Welder ticket (WCA): LAPSED Aug-2026",
+    "role": "training matrix",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-005 Height gauge 300 mm",
+   "kind": "calibration",
+   "subject": "AV-CAL-005 Height gauge 300 mm",
+   "red_on": "2026-09-01",
+   "start": "2025-09-01",
+   "detail": "Last calibrated 2025-09-01, due 2026-09-01",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 9",
+    "quote": "ID: AV-CAL-005 | Instrument: Height gauge 300 mm | Used for: Inspection | Interval (months): 12 | Last cal: 2025-09-01 | Due: 2026-09-01 | Status: OVERDUE | Days overdue: 80",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "ncr:NCR-26-014",
+   "kind": "ncr",
+   "subject": "NCR-26-014",
+   "red_on": "2026-09-08",
+   "start": "2026-07-10",
+   "detail": "Opened 2026-07-10, still open in the log",
+   "source": {
+    "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+    "loc": "sheet 'NCR Log' row 42",
+    "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+    "role": "NCR log",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "ticket:Hugo Fortin",
+   "kind": "ticket",
+   "subject": "Hugo Fortin",
+   "red_on": "2026-10-31",
+   "start": null,
+   "detail": "Welder ticket (WCA): LAPSED Oct-2026",
+   "source": {
+    "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+    "loc": "sheet 'Matrix 2026' row 23",
+    "quote": "Name: Hugo Fortin | Dept: Shop | Role: Welder | Start date: 2023-04-10 | Orientation: 2023-04-11 | WHMIS: ✓ | Welder ticket (WCA): LAPSED Oct-2026",
+    "role": "training matrix",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "reevaluation:Supplier Eval Valdora 2025",
+   "kind": "reevaluation",
+   "subject": "Supplier Eval Valdora 2025",
+   "red_on": "2026-11-25",
+   "start": null,
+   "detail": "Re-evaluation due 2026-11-25",
+   "source": {
+    "source_file": "06_Quality/Records/Supplier_Eval/Supplier_Eval_Valdora_2025.pdf",
+    "loc": "p.1 row 8 (ocr)",
+    "quote": "Address | Blvd. Fundadores 2215, Parque | Re-evaluation Due | 2026-11-25",
+    "role": "supplier evaluation",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "ncr:NCR-26-017",
+   "kind": "ncr",
+   "subject": "NCR-26-017",
+   "red_on": "2026-11-28",
+   "start": "2026-09-29",
+   "detail": "Opened 2026-09-29, still open in the log",
+   "source": {
+    "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+    "loc": "sheet 'NCR Log' row 45",
+    "quote": "NCR no.: NCR-26-017 | Opened: 2026-09-29 | Part / item: AMB-240 | Job / PO: J-26-0547 | Source: In-process | Description: Aluminium cover scratched in assembly | Qty: 6 | Disposition: Pending | Owner…",
+    "role": "NCR log",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "reevaluation:Alumarel inc.",
+   "kind": "reevaluation",
+   "subject": "Alumarel inc.",
+   "red_on": "2026-11-30",
+   "start": null,
+   "detail": "Next supplier review due 2026-11-30",
+   "source": {
+    "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+    "loc": "sheet 'ASL' row 6",
+    "quote": "Code: ALU | Supplier: Alumarel inc. | Location: Saint-Hyacinthe, QC | Commodity: Aluminium extrusions and plate (6061) | Approved since: 2025-04-10 | Basis of approval: ISO 9001 certificate | ISO 900…",
+    "role": "approved supplier list",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "reevaluation:Kestwood Fastener Co.",
+   "kind": "reevaluation",
+   "subject": "Kestwood Fastener Co.",
+   "red_on": "2026-11-30",
+   "start": null,
+   "detail": "Next supplier review due 2026-11-30",
+   "source": {
+    "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+    "loc": "sheet 'ASL' row 7",
+    "quote": "Code: KFC | Supplier: Kestwood Fastener Co. | Location: Sterling Heights, MI | Commodity: Fasteners, grease fittings | Approved since: 2020-05-04 | Basis of approval: ISO 9001 certificate | ISO 9001 …",
+    "role": "approved supplier list",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "reevaluation:Maquinados Técnicos Valdora, S.A. de C.V.",
+   "kind": "reevaluation",
+   "subject": "Maquinados Técnicos Valdora, S.A. de C.V.",
+   "red_on": "2026-11-30",
+   "start": null,
+   "detail": "Next supplier review due 2026-11-30",
+   "source": {
+    "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+    "loc": "sheet 'ASL' row 8",
+    "quote": "Code: VAL | Supplier: Maquinados Técnicos Valdora, S.A. de C.V. | Location: Saltillo, Coah., MX | Commodity: Machined bushings (4140) | Approved since: 2025-11-25 | Basis of approval: Supplier questi…",
+    "role": "approved supplier list",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "reevaluation:Quillmont Industrial Supply Ltd.",
+   "kind": "reevaluation",
+   "subject": "Quillmont Industrial Supply Ltd.",
+   "red_on": "2026-11-30",
+   "start": null,
+   "detail": "Next supplier review due 2026-11-30",
+   "source": {
+    "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+    "loc": "sheet 'ASL' row 9",
+    "quote": "Code: QIS | Supplier: Quillmont Industrial Supply Ltd. | Location: Kitchener, ON | Commodity: Welding consumables, gas, powder coat | Approved since: 2016-08-02 | Basis of approval: Purchase history …",
+    "role": "approved supplier list",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "reevaluation:Ridgeharbour Steel Service Inc.",
+   "kind": "reevaluation",
+   "subject": "Ridgeharbour Steel Service Inc.",
+   "red_on": "2026-11-30",
+   "start": null,
+   "detail": "Next supplier review due 2026-11-30",
+   "source": {
+    "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
+    "loc": "sheet 'ASL' row 5",
+    "quote": "Code: RHS | Supplier: Ridgeharbour Steel Service Inc. | Location: Hamilton, ON | Commodity: Steel plate, bar, tube, stainless sheet | Approved since: 2019-03-11 | Basis of approval: Purchase history …",
+    "role": "approved supplier list",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "certificate:Maquinados Técnicos Valdora, S.A. de C.V.",
+   "kind": "certificate",
+   "subject": "Maquinados Técnicos Valdora, S.A. de C.V.",
+   "red_on": "2026-12-15",
+   "start": null,
+   "detail": "ISO 9001 certificate expires 2026-12-15 (from the certificate)",
+   "source": {
+    "source_file": "03_Purchasing/Valdora/Valdora_ISO9001_MX-EX-7720.pdf",
+    "loc": "p.1",
+    "quote": "Página 1 Certificadora Ejemplo, S.C.Monterrey, N.L., México Certificado de Registro / Certificate of Registration — ISO 9001:2015 Certificado No. / Certificate No. MX-EX-7720 Fecha de Emisión / Issue…",
+    "role": "supplier certificate",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-002 Digital caliper 0-300 mm",
+   "kind": "calibration",
+   "subject": "AV-CAL-002 Digital caliper 0-300 mm",
+   "red_on": "2026-12-20",
+   "start": "2025-12-20",
+   "detail": "Last calibrated 2025-12-20, due 2026-12-20",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 6",
+    "quote": "ID: AV-CAL-002 | Instrument: Digital caliper 0-300 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-12-20 | Due: 2026-12-20 | Status: OK - due soon | Certificate: Calvero - o",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "ticket:Andrés Morales",
+   "kind": "ticket",
+   "subject": "Andrés Morales",
+   "red_on": "2026-12-31",
+   "start": null,
+   "detail": "Welder ticket (WCA): Supervisor qual. exp 2026-12-31",
+   "source": {
+    "source_file": "06_Quality/Records/Training/Training_Matrix_2026.xlsx",
+    "loc": "sheet 'Matrix 2026' row 14",
+    "quote": "Name: Andrés Morales | Dept: Shop | Role: Welding supervisor / lead hand | Start date: 2012-10-01 | Orientation: 2012-10-02 | WHMIS: ✓ | ISO 9001 awareness: 2025-05-14 | Welder ticket (WCA): Supervis…",
+    "role": "training matrix",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-004 Micrometer 25-50 mm",
+   "kind": "calibration",
+   "subject": "AV-CAL-004 Micrometer 25-50 mm",
+   "red_on": "2027-01-10",
+   "start": "2026-01-10",
+   "detail": "Last calibrated 2026-01-10, due 2027-01-10",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 8",
+    "quote": "ID: AV-CAL-004 | Instrument: Micrometer 25-50 mm | Used for: Machining / bushing bore | Interval (months): 12 | Last cal: 2026-01-10 | Due: 2027-01-10 | Status: OK | Certificate: Calvero - on file",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "ncr:NCR-26-019",
+   "kind": "ncr",
+   "subject": "NCR-26-019",
+   "red_on": "2027-01-11",
+   "start": "2026-11-12",
+   "detail": "Opened 2026-11-12, still open in the log",
+   "source": {
+    "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+    "loc": "sheet 'NCR Log' row 47",
+    "quote": "NCR no.: NCR-26-019 | Opened: 2026-11-12 | Part / item: AMB-250 | Job / PO: J-26-0624 | Source: In-process | Description: Staining after passivation (outside service) | Qty: 18 | Disposition: Hold | …",
+    "role": "NCR log",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "calibration:AV-CAL-010 Thread plug gauges M10/M12",
+   "kind": "calibration",
+   "subject": "AV-CAL-010 Thread plug gauges M10/M12",
+   "red_on": "2027-03-01",
+   "start": "2026-03-01",
+   "detail": "Last calibrated 2026-03-01, due 2027-03-01",
+   "source": {
+    "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+    "loc": "sheet 'Register' row 14",
+    "quote": "ID: AV-CAL-010 | Instrument: Thread plug gauges M10/M12 | Used for: Thread check | Interval (months): 12 | Last cal: 2026-03-01 | Due: 2027-03-01 | Status: OK | Certificate: Calvero - on file",
+    "role": "calibration register",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  },
+  {
+   "id": "certificate:Kestwood Fastener Co.",
+   "kind": "certificate",
+   "subject": "Kestwood Fastener Co.",
+   "red_on": "2027-08-14",
+   "start": null,
+   "detail": "ISO 9001 certificate expires 2027-08-14 (from the certificate)",
+   "source": {
+    "source_file": "03_Purchasing/Kestwood/Kestwood_ISO9001.pdf",
+    "loc": "p.1",
+    "quote": "Page 1 Example Registrar LLCDetroit, MI, USA Certificate of Registration — ISO 9001:2015 Certificate Number KF-EX-20931 Issue Date 2024-08-15 Standard ISO 9001:2015 Valid From 2024-08-15 Certified Or…",
+    "role": "supplier certificate",
+    "confidence": 0.95,
+    "verified": false
+   },
+   "verified": false
+  }
+ ],
+ "assumption": "Nothing is fixed after the data snapshot: open items stay open until a person records otherwise.",
+ "generated_by": "rules (pipeline/alerts.py), no AI"
+}

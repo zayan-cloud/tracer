@@ -8,6 +8,7 @@ import docControlJson from "@/data/doc_control.json";
 import coverageJson from "@/data/coverage.json";
 import equipmentJson from "@/data/equipment.json";
 import actionsJson from "@/data/actions.json";
+import alertsJson from "@/data/alerts.json";
 
 export type Evidence = {
   source_file: string;
@@ -210,4 +211,10 @@ export const actions = actionsJson as unknown as {
   as_of: string; method: string; generated_by: string;
   plan: { source: Evidence; target: Evidence | null; steps: PlanStep[]; fallback: string | null } | null;
   workstreams: Workstream[]; drafts: Draft[];
+};
+
+// ---- Living evidence alerts (pipeline/alerts.py) ----
+export type AlertItem = { id: string; kind: string; subject: string; red_on: string; start: string | null; detail: string; source: Evidence };
+export const alerts = alertsJson as unknown as {
+  as_of: string; rule: string; assumption: string; kinds: Record<string, string>; ncr_red_after_days: number; items: AlertItem[];
 };

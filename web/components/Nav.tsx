@@ -10,6 +10,7 @@ const LINKS = [
   { href: "/trails", label: "Trails" },
   { href: "/equipment", label: "Equipment" },
   { href: "/actions", label: "Actions" },
+  { href: "/alerts", label: "Alerts" },
   { href: "/documents", label: "Documents" },
 ];
 
