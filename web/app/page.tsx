@@ -106,13 +106,23 @@ export default function Overview() {
             <Card className="p-4">
               <h2 className="font-medium">Auditor trail: job {trail.job}</h2>
               <p className="text-xs text-neutral-600 mt-1">Following customer complaint {trail.id.replace("TRAIL-", "")} record by record.</p>
-              <ol className="flex gap-1 mt-3 overflow-x-auto pb-1">
-                {trail.hops.map((h, i) => (
-                  <li key={i} className="flex-1 min-w-[3.6rem]" title={h.title}>
-                    <div className={`h-2 rounded ${h.status === "red" ? "bg-red-600" : h.status === "amber" ? "bg-amber-500" : "bg-emerald-600"} ${i === breakAt ? "ring-2 ring-offset-1 ring-red-600" : ""}`} />
-                    <div className={`text-[10px] leading-tight mt-1 ${i === breakAt ? "text-red-700 font-semibold" : "text-neutral-500"}`}>{hopLabel(h)}</div>
-                  </li>
-                ))}
+              {/* Equal columns always fit the card; labels alternate above/below so each can use two columns of width. */}
+              <ol className="grid gap-1 mt-3" style={{ gridTemplateColumns: `repeat(${trail.hops.length}, minmax(0, 1fr))` }}>
+                {trail.hops.map((h, i) => {
+                  const edge = i === 0 ? "left-0" : i === trail.hops.length - 1 ? "right-0" : "left-1/2 -translate-x-1/2";
+                  const label = (pos: string) => (
+                    <span className={`absolute ${pos} ${edge} whitespace-nowrap text-[10px] leading-none ${i === breakAt ? "text-red-700 font-semibold" : "text-neutral-500"}`}>
+                      {hopLabel(h)}
+                    </span>
+                  );
+                  return (
+                    <li key={i} className="min-w-0" title={`${hopLabel(h)}: ${h.title}`}>
+                      <div className="relative h-4">{i % 2 === 0 && label("bottom-1")}</div>
+                      <div className={`h-2 rounded ${h.status === "red" ? "bg-red-600" : h.status === "amber" ? "bg-amber-500" : "bg-emerald-600"} ${i === breakAt ? "ring-2 ring-offset-1 ring-red-600" : ""}`} />
+                      <div className="relative h-4">{i % 2 === 1 && label("top-1")}</div>
+                    </li>
+                  );
+                })}
               </ol>
               {breakAt > 0 && (
                 <p className="text-xs mt-2 text-neutral-700">
