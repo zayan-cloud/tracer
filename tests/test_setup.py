@@ -14,7 +14,8 @@ def test_as_of_default():
 
 def test_data_is_gitignored():
     ignore = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
-    assert "data/" in ignore
+    # Anchored to the repo root so the raw data room is excluded but web/data (derived JSON) is not.
+    assert "/data/" in ignore or "/data" in ignore
     assert ".env" in ignore
 
 

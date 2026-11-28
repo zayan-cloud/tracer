@@ -1,5 +1,5 @@
 # --- NEVER commit the dataset (must not be redistributed) ---
-data/
+/data/
 /data
 *.zip
 
