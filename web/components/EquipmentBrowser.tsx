@@ -100,7 +100,7 @@ export default function EquipmentBrowser({ instruments, asOf, method }: { instru
   const pct = (t: number) => `${(100 * (t - lo)) / (hi - lo)}%`;
   const todayT = new Date(asOf + "T00:00:00Z").getTime();
   // drop axis ticks that would collide with the "today" label
-  const tk = ticks(lo, hi).filter((t) => Math.abs(t.t - todayT) / (hi - lo) > 0.09);
+  const tk = ticks(lo, hi).filter((t) => Math.abs(t.t - todayT) / (hi - lo) > 0.11);
 
   useEffect(() => {
     const fromHash = () => {
@@ -126,38 +126,43 @@ export default function EquipmentBrowser({ instruments, asOf, method }: { instru
           <h2 className="font-medium">Calibration timeline</h2>
           <span className="text-xs text-neutral-500">Most overdue first · click a row for details</span>
         </div>
-        <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-neutral-600 mt-2">
-          <span className="flex items-center gap-1"><span className="w-4 h-2 rounded-sm bg-neutral-300" /> calibrated period (overdue)</span>
-          <span className="flex items-center gap-1"><span className="w-4 h-2 rounded-sm" style={{ background: EQ_COLOR.overdue }} /> overdue: due date → today</span>
-          <span className="flex items-center gap-1"><span className="w-4 h-2 rounded-sm" style={{ background: EQ_COLOR.due_soon }} /> due within 30 days</span>
-          <span className="flex items-center gap-1"><span className="w-4 h-2 rounded-sm" style={{ background: EQ_COLOR.ok }} /> OK</span>
-          <span className="flex items-center gap-1"><span className="w-4 h-2 rounded-sm border border-dashed border-gray-500 bg-gray-200" /> never calibrated (in use)</span>
-          <span className="flex items-center gap-1"><span className="w-px h-3 bg-neutral-900" /> today ({asOf})</span>
-        </div>
+        <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-neutral-600 mt-2" aria-label="Colour key">
+          <li className="flex items-center gap-1.5"><span className="w-4 h-2.5 rounded-sm" style={{ background: EQ_COLOR.overdue }} /> overdue (due date → today)</li>
+          <li className="flex items-center gap-1.5"><span className="w-4 h-2.5 rounded-sm" style={{ background: EQ_COLOR.due_soon }} /> due within 30 days</li>
+          <li className="flex items-center gap-1.5"><span className="w-4 h-2.5 rounded-sm" style={{ background: EQ_COLOR.ok }} /> OK</li>
+          <li className="flex items-center gap-1.5"><span className="w-4 h-2.5 rounded-sm border border-dashed border-gray-500 bg-gray-200" /> never calibrated</li>
+          <li className="flex items-center gap-1.5"><span className="w-4 h-2.5 rounded-sm bg-neutral-300" /> calibrated period</li>
+          <li className="flex items-center gap-1.5"><span className="w-0.5 h-3 bg-neutral-600" /> due date</li>
+        </ul>
         <div className="mt-3">
-          <div className="grid sm:grid-cols-[15rem_1fr] gap-x-3">
-            <div className="hidden sm:block" />
-            <div className="relative h-5 text-[10px] text-neutral-500">
-              {tk.map((t) => <span key={t.t} className="absolute -translate-x-1/2 whitespace-nowrap" style={{ left: pct(t.t) }}>{t.label}</span>)}
-              <span className="absolute -translate-x-1/2 -top-0.5 font-semibold text-neutral-900 bg-white px-0.5" style={{ left: pct(todayT) }}>today</span>
+          <div className="grid sm:grid-cols-[15rem_1fr] gap-x-3 px-1 border-b border-neutral-200 pb-1">
+            <div className="hidden sm:block text-[11px] uppercase tracking-wide text-neutral-500 self-end">Instrument</div>
+            <div className="relative h-6 text-[11px] text-neutral-500">
+              {tk.map((t) => (
+                <span key={t.t} style={{ left: pct(t.t) }}
+                      className={`absolute bottom-0 -translate-x-1/2 whitespace-nowrap tabular-nums ${Math.abs(t.t - todayT) / (hi - lo) < 0.22 ? "hidden md:block" : ""}`}>
+                  <span className="hidden md:inline">{t.label}</span><span className="md:hidden">{t.short}</span>
+                </span>
+              ))}
+              <span className="absolute bottom-0 -translate-x-1/2 whitespace-nowrap rounded bg-neutral-900 text-white font-semibold px-1.5 py-px"
+                    style={{ left: pct(todayT) }}>today</span>
             </div>
           </div>
-          <ul className="divide-y divide-neutral-100">
+          <ul>
             {timeline.map((i) => (
-              <li key={i.id}>
+              <li key={i.id} className="border-b border-neutral-100 last:border-0">
                 <button onClick={() => choose(i.id)}
-                        className={`w-full text-left grid sm:grid-cols-[15rem_1fr] gap-x-3 gap-y-1 items-center py-2 px-1 rounded ${sel === i.id ? "bg-neutral-100" : "hover:bg-neutral-50"}`}>
-                  <span className="min-w-0">
+                        className={`w-full text-left grid sm:grid-cols-[15rem_1fr] gap-x-3 gap-y-1.5 items-center py-2 px-1 border-l-[3px] ${i.status === "overdue" ? "border-l-red-600" : "border-l-transparent"} ${sel === i.id ? "bg-neutral-100" : "hover:bg-neutral-50"}`}>
+                  <span className="min-w-0 pl-1">
                     <span className="flex items-center justify-between gap-2">
                       <span className="text-sm font-medium tabular-nums">{i.id}</span>
                       <StatusPill i={i} />
                     </span>
-                    {/* full name, wrapping instead of being cut off */}
                     <span className="block text-xs text-neutral-500 leading-snug break-words mt-0.5">{i.name}</span>
                   </span>
                   {i.status === "not_required"
                     ? <span className="text-xs text-neutral-400">No calibration required per register</span>
-                    : <TimelineBar i={i} lo={lo} hi={hi} asOf={asOf} />}
+                    : <TimelineBar i={i} lo={lo} hi={hi} asOf={asOf} grid={tk.map((t) => t.t)} />}
                 </button>
               </li>
             ))}

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { coverage, equipment, findings, findingsSummary, readiness, trails, verified, blasts, type Finding, type Hop } from "@/lib/data";
-import { Card, SeverityBadge, Stat } from "@/components/ui";
+import { Card, Legend, SeverityBadge, Stat } from "@/components/ui";
 import { EQ_COLOR, StatusDonut } from "@/components/Equipment";
 import HumanVerified from "@/components/HumanVerified";
 
@@ -86,7 +86,8 @@ export default function Overview() {
       </section>
 
       <section className="grid lg:grid-cols-3 gap-4">
-        <Card className="lg:col-span-2 p-4 min-w-0">
+        <div className="lg:col-span-2 space-y-4 min-w-0">
+        <Card className="p-4">
           <div className="flex items-center justify-between gap-2">
             <h2 className="font-medium">Top findings</h2>
             <Link href="/findings" className="text-sm text-neutral-600 hover:underline shrink-0">All {findings.length} →</Link>
@@ -102,6 +103,26 @@ export default function Overview() {
             ))}
           </ul>
         </Card>
+        <Card className="p-4">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="font-medium">Data room coverage</h2>
+            <Link href="/documents" className="text-sm text-neutral-600 hover:underline shrink-0">Documents →</Link>
+          </div>
+          <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-3">
+            {[
+              [`${coverage.parsed}`, `of ${coverage.total_files} files read (${coverage.parsed_ocr} by local OCR)`],
+              [`${coverage.ocr_no_text}`, "photos for a person to look at"],
+              [`${Object.values(coverage.skipped).reduce((a, b) => a + b, 0)}`, `skipped on purpose (${skippedPrivacy} for privacy)`],
+              [`${coverage.errors}`, "files failed to parse"],
+            ].map(([v, l]) => (
+              <div key={l} className="min-w-0">
+                <dt className="text-xl font-semibold tabular-nums">{v}</dt>
+                <dd className="text-xs text-neutral-600 mt-0.5">{l}</dd>
+              </div>
+            ))}
+          </dl>
+        </Card>
+        </div>
         <div className="space-y-4 min-w-0">
           {trail && (
             <Card className="p-4">
@@ -125,6 +146,7 @@ export default function Overview() {
                   );
                 })}
               </ol>
+              <Legend className="mt-2" items={[["red", "missing or contradicts"], ["amber", "partial"], ["green", "checks out"]]} />
               {breakAt > 0 && (
                 <p className="text-xs mt-2 text-neutral-700">
                   <b className="text-red-700">Breaks at {hopLabel(trail.hops[breakAt])}:</b> {trail.hops[breakAt].issues[0]}
@@ -139,15 +161,15 @@ export default function Overview() {
               <h2 className="font-medium">Equipment</h2>
               <Link href="/equipment" className="text-sm text-neutral-600 hover:underline shrink-0">Details →</Link>
             </div>
-            <div className="flex items-center gap-3 mt-2">
-              <StatusDonut counts={equipment.counts} size={104} legend={false} />
-              <div className="text-xs text-neutral-600 space-y-0.5">
-                <div><b className="text-red-700">{equipment.counts.overdue}</b> overdue</div>
-                <div><b className="text-amber-600">{equipment.counts.due_soon}</b> due within 30 days</div>
-                <div><b className="text-emerald-700">{equipment.counts.ok}</b> OK</div>
-                <div><b className="text-gray-500">{equipment.counts.never}</b> never calibrated</div>
+            <div className="flex items-center gap-4 mt-3">
+              <StatusDonut counts={equipment.counts} size={112} legend={false} />
+              <div className="min-w-0">
+                <div className="text-3xl font-semibold tabular-nums text-red-700 leading-none">{equipment.counts.overdue + equipment.counts.never}
+                  <span className="text-sm font-medium text-neutral-500"> / {equipment.counts.overdue + equipment.counts.due_soon + equipment.counts.ok + equipment.counts.never}</span></div>
+                <div className="text-xs text-red-800 font-medium mt-1">instruments overdue or never calibrated</div>
               </div>
             </div>
+            <Legend className="mt-3" items={[["red", `${equipment.counts.overdue} overdue`], ["amber", `${equipment.counts.due_soon} due ≤30 d`], ["green", `${equipment.counts.ok} OK`], ["grey", `${equipment.counts.never} never calibrated`]]} />
             <div className="text-[11px] uppercase tracking-wide text-neutral-500 mt-3 mb-1">Fix first</div>
             <ol className="space-y-1.5">
               {equipment.instruments.filter((i) => i.rank && i.rank <= 3).map((i) => (
@@ -161,16 +183,6 @@ export default function Overview() {
                 </li>
               ))}
             </ol>
-          </Card>
-          <Card className="p-4">
-            <h2 className="font-medium">Data room coverage</h2>
-            <ul className="text-sm mt-2 space-y-1">
-              <li><b>{coverage.parsed}</b> of {coverage.total_files} files read ({coverage.parsed_ocr} by local OCR)</li>
-              <li><b>{coverage.ocr_no_text}</b> photos for a person to look at</li>
-              <li><b>{Object.values(coverage.skipped).reduce((a, b) => a + b, 0)}</b> skipped on purpose ({skippedPrivacy} for privacy)</li>
-              <li><b>{coverage.errors}</b> files failed to parse</li>
-            </ul>
-            <Link href="/documents" className="text-sm text-neutral-700 hover:underline mt-2 inline-block">Documents →</Link>
           </Card>
         </div>
       </section>

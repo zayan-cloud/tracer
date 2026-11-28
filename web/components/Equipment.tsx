@@ -41,8 +41,8 @@ export function StatusDonut({ counts, size = 180, legend = true }: { counts: Rec
           <text key={`t-${s.k}`} x={s.x} y={s.y} textAnchor="middle" dominantBaseline="central"
                 className="font-semibold" fontSize="17" fill={s.thin ? "#171717" : "#fff"}>{counts[s.k]}</text>
         ))}
-        <text x="100" y="94" textAnchor="middle" fontSize="30" className="font-semibold" fill="#171717">{total}</text>
-        <text x="100" y="118" textAnchor="middle" fontSize="12" fill="#737373">instruments</text>
+        <text x="100" y={size >= 140 ? 94 : 100} textAnchor="middle" dominantBaseline="central" fontSize={size >= 140 ? 30 : 38} className="font-semibold" fill="#171717">{total}</text>
+        {size >= 140 && <text x="100" y="120" textAnchor="middle" fontSize="12" fill="#737373">instruments</text>}
       </svg>
       {legend && (
         <ul className="text-sm space-y-1.5">
@@ -80,43 +80,47 @@ export function timelineDomain(items: Instrument[], asOf: string) {
   return { lo: lo - pad, hi: hi + pad };
 }
 
-export function ticks(lo: number, hi: number): { t: number; label: string }[] {
+export function ticks(lo: number, hi: number): { t: number; label: string; short: string }[] {
   const out = [];
   const d = new Date(lo);
   d.setUTCDate(1);
   d.setUTCMonth(Math.ceil((d.getUTCMonth() + 1) / 6) * 6);  // next Jan or Jul
   while (d.getTime() < hi) {
-    out.push({ t: d.getTime(), label: d.toLocaleString("en", { month: "short", year: "numeric", timeZone: "UTC" }) });
+    const m = d.toLocaleString("en", { month: "short", timeZone: "UTC" });
+    out.push({ t: d.getTime(), label: `${m} ${d.getUTCFullYear()}`, short: `${m} '${String(d.getUTCFullYear()).slice(2)}` });
     d.setUTCMonth(d.getUTCMonth() + 6);
   }
   return out;
 }
 
-/** One row's bar: last cal -> due (grey if overdue, green/amber otherwise), red from due -> today when overdue. */
-export function TimelineBar({ i, lo, hi, asOf }: { i: Instrument; lo: number; hi: number; asOf: string }) {
+/** One row's bar: last cal -> due (grey if overdue, green/amber otherwise), red from due -> today when overdue.
+ *  Gridlines and the today line extend into the row padding so they read as one continuous line down the chart. */
+export function TimelineBar({ i, lo, hi, asOf, grid = [] }: { i: Instrument; lo: number; hi: number; asOf: string; grid?: number[] }) {
   const pct = (t: number) => `${(100 * (t - lo)) / (hi - lo)}%`;
   const width = (a: number, b: number) => `${(100 * Math.max(0, b - a)) / (hi - lo)}%`;
   const today = day(asOf);
   const last = i.last_cal && /^\d{4}-/.test(i.last_cal) ? day(i.last_cal) : null;
   const due = i.due ? day(i.due) : null;
+  const bar = "absolute top-1/2 -translate-y-1/2 h-3";
   return (
     <div className="relative h-5">
-      <div className="absolute inset-y-0 w-px bg-neutral-900/70 z-10" style={{ left: pct(today) }} />
+      {grid.map((t) => <div key={t} className="absolute -top-2 -bottom-2 sm:-top-5 sm:-bottom-5 w-px bg-neutral-200" style={{ left: pct(t) }} />)}
       {i.status === "never" && (
-        <div className="absolute top-1/2 -translate-y-1/2 h-2.5 rounded border border-dashed border-gray-500 bg-gray-200"
+        <div className={`${bar} rounded border border-dashed border-gray-500 bg-gray-200`}
              style={{ left: pct(i.in_use_since ? day(i.in_use_since) : lo), width: width(i.in_use_since ? day(i.in_use_since) : lo, today) }}
              title={`In use since ${i.in_use_since ?? "?"}, never calibrated`} />
       )}
       {last !== null && due !== null && (
-        <div className="absolute top-1/2 -translate-y-1/2 h-2.5 rounded-l"
-             style={{ left: pct(last), width: width(last, due), background: i.status === "overdue" ? "#d4d4d4" : EQ_COLOR[i.status], borderRadius: i.status === "overdue" ? undefined : 4 }}
+        <div className={`${bar} ${i.status === "overdue" ? "rounded-l" : "rounded"}`}
+             style={{ left: pct(last), width: width(last, due), background: i.status === "overdue" ? "#d4d4d4" : EQ_COLOR[i.status] }}
              title={`Calibrated ${i.last_cal}, due ${i.due}`} />
       )}
       {i.status === "overdue" && due !== null && (
-        <div className="absolute top-1/2 -translate-y-1/2 h-2.5 rounded-r" style={{ left: pct(due), width: width(due, today), background: EQ_COLOR.overdue }}
+        <div className={`${bar} rounded-r`} style={{ left: pct(due), width: width(due, today), background: EQ_COLOR.overdue }}
              title={`${i.days_overdue} days overdue`} />
       )}
-      {due !== null && <div className="absolute top-0 bottom-0 w-0.5 bg-neutral-500" style={{ left: pct(due) }} title={`Due ${i.due}`} />}
+      {due !== null && <div className="absolute top-0 bottom-0 w-0.5 bg-neutral-600" style={{ left: pct(due) }} title={`Due ${i.due}`} />}
+      <div className="absolute -top-2 -bottom-2 sm:-top-5 sm:-bottom-5 w-0.5 bg-neutral-900 z-10" style={{ left: pct(today) }} />
     </div>
   );
 }

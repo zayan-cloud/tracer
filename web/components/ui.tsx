@@ -12,9 +12,25 @@ export const STATUS_STYLE: Record<string, string> = {
   amber: "bg-amber-500",
   green: "bg-emerald-600",
   Met: "bg-emerald-600 text-white",
-  Partly: "bg-amber-400 text-amber-950",
+  Partly: "bg-amber-500 text-amber-950",
   Missing: "bg-red-600 text-white",
 };
+
+/** One meaning per colour, everywhere: red = problem, amber = partial / due soon, green = OK, grey = no data / not checked. */
+export const TONE = { red: "#dc2626", amber: "#f59e0b", green: "#059669", grey: "#9ca3af" } as const;
+export type Tone = keyof typeof TONE;
+
+export function Legend({ items, className = "" }: { items: [Tone, string][]; className?: string }) {
+  return (
+    <ul className={`flex flex-wrap gap-x-4 gap-y-1 text-xs text-neutral-600 ${className}`} aria-label="Colour key">
+      {items.map(([t, label]) => (
+        <li key={label} className="flex items-center gap-1.5">
+          <span className="w-2.5 h-2.5 rounded-sm shrink-0" style={{ background: TONE[t] }} />{label}
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export function SeverityBadge({ s }: { s: string }) {
   return <span className={`text-[11px] uppercase tracking-wide font-medium px-2 py-0.5 rounded border shrink-0 ${SEV_STYLE[s] ?? ""}`}>{s}</span>;

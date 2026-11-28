@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import type { Hop } from "@/lib/data";
-import { Card, EvidenceList } from "@/components/ui";
+import { Card, EvidenceList, Legend } from "@/components/ui";
 
 const DOT: Record<string, string> = { red: "bg-red-600", amber: "bg-amber-500", green: "bg-emerald-600" };
 const RING: Record<string, string> = { red: "border-red-300", amber: "border-amber-300", green: "border-emerald-300" };
@@ -14,7 +14,8 @@ export default function TrailChain({ hops }: { hops: Hop[] }) {
   const [sel, setSel] = useState(() => Math.max(0, hops.findIndex((h) => h.type === "process_log")));
   const h = hops[sel];
   return (
-    <div className="space-y-4">
+    <div className="space-y-3">
+      <Legend items={[["red", "record missing or contradicts"], ["amber", "partial or unclear"], ["green", "record checks out"]]} />
       <div className="overflow-x-auto pb-2">
         <ol className="flex items-stretch gap-2 min-w-max">
           {hops.map((x, i) => (

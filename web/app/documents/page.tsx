@@ -14,7 +14,7 @@ export default function DocumentsPage() {
     <div className="space-y-5">
       <div>
         <h1 className="text-xl font-semibold tracking-tight">Documents</h1>
-        <p className="text-sm text-neutral-600">Every file in the data room, what Tracer thinks it is, and how it was read. Document control is worked out from the crawl itself.</p>
+        <p className="text-sm text-neutral-600 mt-1 max-w-3xl">Every file in the data room, what Tracer thinks it is, and how it was read. Document control is worked out from the crawl itself.</p>
       </div>
       <section className="grid grid-cols-2 md:grid-cols-4 gap-3">
         <Stat label="Files in data room" value={coverage.total_files} sub={`${coverage.manifest.hash_match}/${coverage.manifest.listed} match the manifest hash`} />

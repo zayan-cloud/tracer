@@ -30,7 +30,7 @@ async function TrailContent({ params }: { params: Promise<{ id: string }> }) {
       <div>
         <Link href="/trails" className="text-sm text-neutral-500 hover:underline">← Trails</Link>
         <h1 className="text-xl font-semibold tracking-tight mt-1">{t.id.replace("TRAIL-", "Complaint ")}: job {t.job ?? "?"}, part {t.part ?? "?"}</h1>
-        <p className="text-sm text-neutral-600">Click a step to see its source quotes. Red = contradicted or missing record, amber = gap or inconsistency, green = consistent.</p>
+        <p className="text-sm text-neutral-600 mt-1 max-w-3xl">Click a step to see its source quotes.</p>
       </div>
       {t.hops.length ? <TrailChain hops={t.hops} /> : <p className="text-sm text-neutral-500">No linked records were found for this complaint.</p>}
       {related.length > 0 && (

@@ -60,7 +60,7 @@ export default function ReadinessMap({ clauses, findings, aiPct, method }: {
         ))}
         <div className="flex gap-3 text-xs text-neutral-600 pt-1">
           <span><span className="inline-block w-3 h-3 rounded-sm bg-emerald-600 align-middle" /> Met</span>
-          <span><span className="inline-block w-3 h-3 rounded-sm bg-amber-400 align-middle" /> Partly</span>
+          <span><span className="inline-block w-3 h-3 rounded-sm bg-amber-500 align-middle" /> Partly</span>
           <span><span className="inline-block w-3 h-3 rounded-sm bg-red-600 align-middle" /> Missing</span>
           <span>✓ confirmed by a person</span>
         </div>

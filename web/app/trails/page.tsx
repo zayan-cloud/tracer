@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { blasts, trails } from "@/lib/data";
-import { Card } from "@/components/ui";
+import { Card, Legend } from "@/components/ui";
 import BlastList from "@/components/BlastList";
 
 export default function TrailsIndex() {
@@ -8,11 +8,12 @@ export default function TrailsIndex() {
     <div className="space-y-4">
       <div>
         <h1 className="text-xl font-semibold tracking-tight">Trails and blast radius</h1>
-        <p className="text-sm text-neutral-600">
+        <p className="text-sm text-neutral-600 mt-1 max-w-3xl">
           A trail follows a customer complaint through every record an auditor would pull. Blast radius goes the other
           way: from a bad instrument or process to every part, job and customer it touched.
         </p>
       </div>
+      <Legend items={[["red", "record missing or contradicts"], ["amber", "partial or unclear"], ["green", "record checks out"]]} />
       <div className="grid md:grid-cols-2 gap-3">
         {trails.map((t) => (
           <Link key={t.id} href={`/trails/${t.id}`}>

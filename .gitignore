@@ -38,3 +38,6 @@ out/*_partial.json
 # Ground-truth answer key: stays local, never published
 PROMPT_1.md
 PROMPT_2.md
+
+# Playwright MCP scratch output
+.playwright-mcp/
