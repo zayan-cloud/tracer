@@ -2,10 +2,10 @@
  "as_of": "2026-11-28",
  "generated_by": "pipeline/checks.py (deterministic rules)",
  "summary": {
-  "findings": 46,
+  "findings": 44,
   "by_severity": {
    "major": 23,
-   "minor": 18,
+   "minor": 16,
    "observation": 5
   },
   "by_check": {
@@ -17,7 +17,7 @@
    "internal_audit": 1,
    "management_review": 1,
    "ncr": 2,
-   "suppliers": 8,
+   "suppliers": 6,
    "training": 6,
    "objectives": 3
   },
@@ -135,14 +135,6 @@
      "verified": false
     },
     {
-     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
-     "loc": "para 18",
-     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
-     "role": "used 2026-11-16",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
      "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
      "loc": "p.1",
      "quote": "Page 1 Harrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9, Canada 519-555-0188 · o.pritchard@harrowgate.example Supplier Quality Audit Report — Avonbrook Precision Works (Example) I",
@@ -160,7 +152,7 @@
     }
    ],
    "evidence_for": [],
-   "explanation": "3 record(s) dated after the due date reference it.",
+   "explanation": "2 record(s) dated after the due date reference it.",
    "recommended_action": "Assess and, if needed, recall product checked with this instrument since the due date.",
    "confidence": 0.9,
    "status": "proposed",
@@ -288,14 +280,6 @@
      "verified": false
     },
     {
-     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
-     "loc": "para 18",
-     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
-     "role": "used 2026-11-16",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
      "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
      "loc": "p.2",
      "quote": "Page 2  Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly bench.  Powder-coat curing oven thermocouple TC-01 (calibration due date: 2025-12-31) actively moni",
@@ -304,16 +288,16 @@
      "verified": false
     },
     {
-     "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
-     "loc": "para 8",
-     "quote": "TC-01 thermocouple cal? — check register",
-     "role": "used 2026-07-15",
+     "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+     "loc": "row 11 (ocr)",
+     "quote": "(TC-01)",
+     "role": "used 2026-07-10",
      "confidence": 0.95,
      "verified": false
     }
    ],
    "evidence_for": [],
-   "explanation": "3 record(s) dated after the due date reference it.",
+   "explanation": "2 record(s) dated after the due date reference it.",
    "recommended_action": "Assess and, if needed, recall product checked with this instrument since the due date.",
    "confidence": 0.9,
    "status": "proposed",
@@ -355,14 +339,6 @@
      "verified": false
     },
     {
-     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
-     "loc": "para 18",
-     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
-     "role": "used in",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
      "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
      "loc": "p.2",
      "quote": "Page 2  Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly bench.  Powder-coat curing oven thermocouple TC-01 (calibration due date: 2025-12-31) actively moni",
@@ -380,7 +356,7 @@
     }
    ],
    "evidence_for": [],
-   "explanation": "Register: last calibration 'never', notes 'in use since Sep 2025'. It appears in 4 record(s) of product inspection or routing, so those results are not traceable to a calibrated standard.",
+   "explanation": "Register: last calibration 'never', notes 'in use since Sep 2025'. It appears in 3 record(s) of product inspection or routing, so those results are not traceable to a calibrated standard.",
    "recommended_action": "Calibrate before further use; re-verify the first articles measured on it.",
    "confidence": 0.9,
    "status": "proposed",
@@ -518,41 +494,81 @@
    ],
    "evidence_against": [
     {
-     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
-     "loc": "sheet 'Register' row 5",
-     "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
-     "role": "register still shows it overdue, not withdrawn",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
-     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
-     "loc": "para 18",
-     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
-     "role": "used on product 2026-11-16, after the claim",
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 11 (ocr)",
+     "quote": "Dimensional | AV-CAL-001 | Per drawing | Pass",
+     "role": "AV-CAL-001 used on product 2026-09-10, after the claim",
      "confidence": 0.95,
      "verified": false
     },
     {
      "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
-     "loc": "p.1 row 11 (ocr)",
-     "quote": "Dimensional | AV-CAL-001 | Per drawing | Pass",
-     "role": "used on product 2026-09-10, after the claim",
+     "loc": "p.1 row 12 (ocr)",
+     "quote": "Bolt Torque | AV-CAL-006 | 80 N·m | Pass",
+     "role": "AV-CAL-006 used on product 2026-09-10, after the claim",
      "confidence": 0.95,
      "verified": false
     },
     {
-     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
-     "loc": "sheet 'Register' row 7",
-     "quote": "ID: AV-CAL-003 | Instrument: Micrometer 0-25 mm | Used for: Machining | Interval (months): 12 | Last cal: 2025-06-30 | Due: 2026-06-30 | Status: OVERDUE | Days overdue: 143",
-     "role": "register still shows it overdue, not withdrawn",
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 13 (ocr)",
+     "quote": "Coating Thickness | AV-CAL-007 | Per spec | Pass",
+     "role": "AV-CAL-007 used on product 2026-09-10, after the claim",
      "confidence": 0.95,
      "verified": false
     },
     {
+     "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+     "loc": "row 11 (ocr)",
+     "quote": "(TC-01)",
+     "role": "AV-CAL-008 used on product 2026-07-10, after the claim",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/FAI_AMB-230_CMM_printout.pdf",
+     "loc": "p.1 row 7 (ocr)",
+     "quote": "Part | AMB-230 Rev A | Machine | CMM-01",
+     "role": "AV-CAL-011 used on product 2026-09-24, after the claim",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-220' row 10",
+     "quote": "Op: 60 | Operation: Torque check fasteners (M12 x 6) | Work centre: Assembly | Equipment / gauge: AV-CAL-006 | Notes: Torque wrench 20-100 N.m",
+     "role": "routing for AMB-220 requires AV-CAL-006",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+     "loc": "sheet 'NCR Log' row 43",
+     "quote": "NCR no.: NCR-26-015 | Opened: 2026-08-05 | Part / item: AMB-220 | Job / PO: J-26-0466 | Source: Final insp. | Description: Grease fitting missing | Qty: 4 | Disposition: Rework | Owner: D. Kowalchuk …",
+     "role": "NCR 2026-08-05 on AMB-220, a part checked with an overdue instrument",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+     "loc": "sheet 'NCR Log' row 46",
+     "quote": "NCR no.: NCR-26-018 | Opened: 2026-10-14 | Part / item: AMB-220 | Job / PO: J-26-0578 | Source: Final insp. | Description: Torque stripe missing on 10 pcs | Qty: 10 | Disposition: Re-check / mark | O…",
+     "role": "NCR 2026-10-14 on AMB-220, a part checked with an overdue instrument",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Calibration/overdue_sticker_torque_wrench.jpg",
+     "loc": "photo",
+     "quote": "Photo filed under calibration records named 'overdue_sticker_torque_wrench.jpg' (taken 2026:11:18 10:14:00). No legible text: a person must confirm what it shows.",
+     "role": "photo (filename only, weak)",
+     "confidence": 0.4,
+     "verified": false
+    },
+    {
      "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
-     "loc": "sheet 'Register' row 9",
-     "quote": "ID: AV-CAL-005 | Instrument: Height gauge 300 mm | Used for: Inspection | Interval (months): 12 | Last cal: 2025-09-01 | Due: 2026-09-01 | Status: OVERDUE | Days overdue: 80",
+     "loc": "sheet 'Register' row 5",
+     "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
      "role": "register still shows it overdue, not withdrawn",
      "confidence": 0.95,
      "verified": false
@@ -566,14 +582,6 @@
      "verified": false
     },
     {
-     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
-     "loc": "p.1 row 12 (ocr)",
-     "quote": "Bolt Torque | AV-CAL-006 | 80 N·m | Pass",
-     "role": "used on product 2026-09-10, after the claim",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
      "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
      "loc": "sheet 'Register' row 11",
      "quote": "ID: AV-CAL-007 | Instrument: Coating thickness gauge | Used for: Powder coat | Interval (months): 12 | Last cal: 2025-04-30 | Due: 2026-04-30 | Status: OVERDUE | Days overdue: 204",
@@ -582,41 +590,9 @@
      "verified": false
     },
     {
-     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
-     "loc": "p.1 row 13 (ocr)",
-     "quote": "Coating Thickness | AV-CAL-007 | Per spec | Pass",
-     "role": "used on product 2026-09-10, after the claim",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
      "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
      "loc": "sheet 'Register' row 12",
      "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
-     "role": "register still shows it overdue, not withdrawn",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
-     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
-     "loc": "para 18",
-     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), coating thickness gauge (-007), surface pl",
-     "role": "used on product 2026-11-16, after the claim",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
-     "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
-     "loc": "para 8",
-     "quote": "TC-01 thermocouple cal? — check register",
-     "role": "used on product 2026-07-15, after the claim",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
-     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
-     "loc": "sheet 'Register' row 16",
-     "quote": "ID: AV-CAL-012 | Instrument: Granite surface plate | Used for: Inspection | Interval (months): 24 | Last cal: 2024-08-15 | Due: 2026-08-15 | Status: OVERDUE | Days overdue: 97 | Certificate: Calvero …",
      "role": "register still shows it overdue, not withdrawn",
      "confidence": 0.95,
      "verified": false
@@ -1113,6 +1089,14 @@
    "claims": [],
    "evidence_against": [
     {
+     "source_file": "06_Quality/Records/Mgmt_Review/Management_Review_2026-06-25.ics",
+     "loc": "event 1 attendee",
+     "quote": "Calendar invite only: all 3 attendees still 'NEEDS-ACTION' (never accepted). Attendee: Meg Halvorsen PARTSTAT=NEEDS-ACTION; Attendee: Raj Dhaliwal PARTSTAT=NEEDS-ACTION; Attendee: Paul Beaudry PARTST…",
+     "role": "invite",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
      "source_file": "06_Quality/Records/Mgmt_Review/MR_Agenda_June2026.docx",
      "loc": "agenda items",
      "quote": "Agenda does not cover: changes in internal and external issues, nonconformities and corrective actions, monitoring and measurement results",
@@ -1139,7 +1123,7 @@
      "verified": false
     }
    ],
-   "explanation": "Found 1 management-review document(s), but none record what was reviewed or decided. Without minutes the review cannot be shown to have happened.",
+   "explanation": "Found 2 management-review document(s), but none record what was reviewed or decided. Without minutes the review cannot be shown to have happened.",
    "recommended_action": "Hold the review with all required inputs; record attendees, decisions and actions.",
    "confidence": 0.9,
    "status": "proposed",
@@ -1842,45 +1826,6 @@
   {
    "id": "F-034",
    "check": "suppliers",
-   "title": "Alumarel inc.: certificate scope does not cover plate (6061)",
-   "severity": "minor",
-   "clauses": [
-    {
-     "id": "8.4",
-     "title": "Control of externally provided processes, products and services"
-    }
-   ],
-   "verdict": "gap",
-   "claims": [],
-   "evidence_against": [
-    {
-     "source_file": "03_Purchasing/Alumarel_FR/Certificat_ISO9001_Alumarel.pdf",
-     "loc": "p.1 row 10 (ocr)",
-     "quote": "Organisme certifié | Alumarel inc., 3880, rue des | Portée de la | Extrusion, découpe et distribution",
-     "role": "certificate scope",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
-     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
-     "loc": "sheet 'ASL' row 6",
-     "quote": "Code: ALU | Supplier: Alumarel inc. | Location: Saint-Hyacinthe, QC | Commodity: Aluminium extrusions and plate (6061) | Approved since: 2025-04-10 | Basis of approval: ISO 9001 certificate | ISO 900…",
-     "role": "approved supplier list",
-     "confidence": 0.95,
-     "verified": false
-    }
-   ],
-   "evidence_for": [],
-   "explanation": "Certificate scope: 'Extrusion, découpe et distribution'. The ASL approves them for 'Aluminium extrusions and plate (6061)'.",
-   "recommended_action": "Evaluate these items separately (e.g. receiving inspection, CoC) or get a scope statement.",
-   "confidence": 0.9,
-   "status": "proposed",
-   "verified": false,
-   "tags": []
-  },
-  {
-   "id": "F-035",
-   "check": "suppliers",
    "title": "Kestwood Fastener Co.: certificate scope does not cover grease fittings",
    "severity": "minor",
    "clauses": [
@@ -1926,7 +1871,7 @@
     }
    ],
    "evidence_for": [],
-   "explanation": "Certificate scope: 'Kestwood Fastener Co. 6120 Corrigan Court, Sterling Heights, MI 48399, USA'. The ASL approves them for 'Fasteners, grease fittings'.",
+   "explanation": "Certificate scope: 'Manufacture and distribution of threaded fasteners'. The ASL approves them for 'Fasteners, grease fittings'.",
    "recommended_action": "Evaluate these items separately (e.g. receiving inspection, CoC) or get a scope statement.",
    "confidence": 0.9,
    "status": "proposed",
@@ -1934,46 +1879,7 @@
    "tags": []
   },
   {
-   "id": "F-036",
-   "check": "suppliers",
-   "title": "Maquinados Técnicos Valdora, S.A. de C.V.: certificate scope does not cover Machined bushings (4140)",
-   "severity": "minor",
-   "clauses": [
-    {
-     "id": "8.4",
-     "title": "Control of externally provided processes, products and services"
-    }
-   ],
-   "verdict": "gap",
-   "claims": [],
-   "evidence_against": [
-    {
-     "source_file": "03_Purchasing/Valdora/Valdora_ISO9001_MX-EX-7720.pdf",
-     "loc": "p.1",
-     "quote": "Página 1 Certificadora Ejemplo, S.C.Monterrey, N.L., México Certificado de Registro / Certificate of Registration — ISO 9001:2015 Certificado No. / Certificate No. MX-EX-7720 Fecha de Emisión / Issue…",
-     "role": "certificate scope",
-     "confidence": 0.95,
-     "verified": false
-    },
-    {
-     "source_file": "03_Purchasing/AP/Approved_Supplier_List_2025-11.xlsx",
-     "loc": "sheet 'ASL' row 8",
-     "quote": "Code: VAL | Supplier: Maquinados Técnicos Valdora, S.A. de C.V. | Location: Saltillo, Coah., MX | Commodity: Machined bushings (4140) | Approved since: 2025-11-25 | Basis of approval: Supplier questi…",
-     "role": "approved supplier list",
-     "confidence": 0.95,
-     "verified": false
-    }
-   ],
-   "evidence_for": [],
-   "explanation": "Certificate scope: 'Maquinados Técnicos Valdora, S.A. de C.V. Blvd. Fundadores 2215, Parque Industrial Ejemplo,'. The ASL approves them for 'Machined bushings (4140)'.",
-   "recommended_action": "Evaluate these items separately (e.g. receiving inspection, CoC) or get a scope statement.",
-   "confidence": 0.9,
-   "status": "proposed",
-   "verified": false,
-   "tags": []
-  },
-  {
-   "id": "F-037",
+   "id": "F-035",
    "check": "suppliers",
    "title": "Supplier re-evaluation due 2026-11-25 has passed (Supplier_Eval_Valdora_2025.pdf)",
    "severity": "minor",
@@ -2004,7 +1910,7 @@
    "tags": []
   },
   {
-   "id": "F-038",
+   "id": "F-036",
    "check": "training",
    "title": "Priya Raman (started 2026-09-08) has no orientation record",
    "severity": "minor",
@@ -2039,7 +1945,7 @@
    "tags": []
   },
   {
-   "id": "F-039",
+   "id": "F-037",
    "check": "training",
    "title": "Colin Ferreira works on 'CMM' with no training recorded",
    "severity": "minor",
@@ -2070,7 +1976,7 @@
    "tags": []
   },
   {
-   "id": "F-040",
+   "id": "F-038",
    "check": "training",
    "title": "Tyler Novak: welding qualification lapsed (LAPSED Aug-2026)",
    "severity": "minor",
@@ -2101,7 +2007,7 @@
    "tags": []
   },
   {
-   "id": "F-041",
+   "id": "F-039",
    "check": "training",
    "title": "Hugo Fortin: welding qualification lapsed (LAPSED Oct-2026)",
    "severity": "minor",
@@ -2132,7 +2038,7 @@
    "tags": []
   },
   {
-   "id": "F-042",
+   "id": "F-040",
    "check": "doc_control",
    "title": "Identical copy of Equipment_List_2026.xlsx",
    "severity": "observation",
@@ -2174,7 +2080,7 @@
    ]
   },
   {
-   "id": "F-043",
+   "id": "F-041",
    "check": "doc_control",
    "title": "Superseded revision of AMB-220-D01 in circulation",
    "severity": "observation",
@@ -2216,7 +2122,7 @@
    ]
   },
   {
-   "id": "F-044",
+   "id": "F-042",
    "check": "doc_control",
    "title": "Uncontrolled copy: WPDS-07_Rev2_shopcopy.pdf",
    "severity": "observation",
@@ -2258,7 +2164,7 @@
    ]
   },
   {
-   "id": "F-045",
+   "id": "F-043",
    "check": "suppliers",
    "title": "Maquinados Técnicos Valdora, S.A. de C.V.: ISO 9001 certificate expires 2026-12-15 (17 days)",
    "severity": "observation",
@@ -2297,7 +2203,7 @@
    "tags": []
   },
   {
-   "id": "F-046",
+   "id": "F-044",
    "check": "training",
    "title": "Andrés Morales: qualification expires soon (Supervisor qual. exp 2026-12-31)",
    "severity": "observation",

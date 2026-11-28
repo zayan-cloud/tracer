@@ -132,7 +132,15 @@ class Store:
                 if d:
                     return date.fromisoformat(d[0]["date"])
         ds = parse_dates(e["name"].replace("_", " "))
-        return date.fromisoformat(ds[0]["date"]) if ds else None
+        if ds:
+            return date.fromisoformat(ds[0]["date"])
+        # a period / reporting-date line near the top ("reporting_period | 2026-09-14 to ...")
+        for s in self.segments(path)[:8]:
+            if re.search(r"period|week|as of", s["text"], re.I):
+                d = parse_dates(s["text"])
+                if d:
+                    return date.fromisoformat(d[0]["date"])
+        return None
 
     def ents(self, text: str):
         return find_entities(text, self.names)

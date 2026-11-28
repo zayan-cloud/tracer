@@ -1,0 +1,1294 @@
+{
+ "as_of": "2026-11-28",
+ "trails": [
+  {
+   "id": "TRAIL-CC-26-004",
+   "start": {
+    "type": "complaint",
+    "id": "CC-26-004"
+   },
+   "job": null,
+   "part": null,
+   "status": "amber",
+   "hops": [],
+   "issues": [],
+   "equipment": {}
+  },
+  {
+   "id": "TRAIL-CC-26-007",
+   "start": {
+    "type": "complaint",
+    "id": "CC-26-007"
+   },
+   "job": "J-26-0412",
+   "part": "AMB-210",
+   "status": "red",
+   "hops": [
+    {
+     "type": "complaint",
+     "title": "Customer complaint CC-26-007",
+     "status": "red",
+     "date": "2026-07-09",
+     "evidence": [
+      {
+       "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+       "loc": "header Subject",
+       "quote": "Subject: RE: Complaint CC-26-007: Powder-coat flaking on AMB-210 (HAG-77104) lot J-26-0412",
+       "role": "customer complaint",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+       "loc": "body line 10",
+       "quote": "[Attachment: CC-26-007_flaking_photo.jpg]",
+       "role": "customer complaint",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "02_Sales/Harrowgate/Complaint_CC-26-007_coating_adhesion.eml",
+       "loc": "body line 15",
+       "quote": "> We have found powder-coat flaking on AMB-210 (HAG-77104) from lot J-26-0412 (500 pcs invoiced on INV-26-0598) at Harrowgate's line. 37 pcs have been rejected so far. The tape test failed.",
+       "role": "customer complaint",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ],
+     "issues": [
+      "Customer found nonconforming product in the field."
+     ],
+     "facts": {}
+    },
+    {
+     "type": "ncr",
+     "title": "NCR NCR-26-014",
+     "status": "red",
+     "date": "2026-07-10",
+     "evidence": [
+      {
+       "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+       "loc": "sheet 'NCR Log' row 42",
+       "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+       "role": "NCR log",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ],
+     "issues": [
+      "Still open 141 days; disposition 'Pending'."
+     ],
+     "facts": {}
+    },
+    {
+     "type": "traveller",
+     "title": "Job traveller J-26-0412",
+     "status": "amber",
+     "date": "2026-06-15",
+     "evidence": [
+      {
+       "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+       "loc": "row 11 (ocr)",
+       "quote": "Laser | 06/15 | JB",
+       "role": "traveller row",
+       "confidence": 0.995,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+       "loc": "row 12 (ocr)",
+       "quote": "Brake | 06/16 | MT",
+       "role": "traveller row",
+       "confidence": 0.995,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+       "loc": "row 13 (ocr)",
+       "quote": "Robot weld R1 | 06/17 | JB",
+       "role": "traveller row",
+       "confidence": 0.995,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+       "loc": "row 14 (ocr)",
+       "quote": "Powder coat | 06/19 | KB | oven 185?",
+       "role": "traveller row",
+       "confidence": 0.995,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+       "loc": "row 15 (ocr)",
+       "quote": "Final inspection | 06/22 | SI",
+       "role": "traveller row",
+       "confidence": 0.995,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+       "loc": "row 16 (ocr)",
+       "quote": "Ship | 06/29 | BM",
+       "role": "traveller row",
+       "confidence": 0.995,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Traveller_J-26-0412.jpg",
+       "loc": "row 1 (ocr)",
+       "quote": "Avonbrook Precision Works (Example) en 185?",
+       "role": "possible handwriting (OCR, confirm by eye)",
+       "confidence": 0.5,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+       "loc": "sheet 'NCR Log' row 42",
+       "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+       "role": "NCR log",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ],
+     "issues": [
+      "Note on 'Powder coat' (2026-06-19): 'oven 185?'.",
+      "Ship date conflict: traveller says 2026-06-29, NCR log says 2026-06-30."
+     ],
+     "facts": {
+      "operations": [
+       {
+        "operation": "Laser",
+        "date": "2026-06-15",
+        "initials": "JB",
+        "note": ""
+       },
+       {
+        "operation": "Brake",
+        "date": "2026-06-16",
+        "initials": "MT",
+        "note": ""
+       },
+       {
+        "operation": "Robot weld R1",
+        "date": "2026-06-17",
+        "initials": "JB",
+        "note": ""
+       },
+       {
+        "operation": "Powder coat",
+        "date": "2026-06-19",
+        "initials": "KB",
+        "note": "oven 185?"
+       },
+       {
+        "operation": "Final inspection",
+        "date": "2026-06-22",
+        "initials": "SI",
+        "note": ""
+       },
+       {
+        "operation": "Ship",
+        "date": "2026-06-29",
+        "initials": "BM",
+        "note": ""
+       }
+      ]
+     }
+    },
+    {
+     "type": "process_log",
+     "title": "Oven_Log_Jun-Jul2026.jpg for 'Powder coat' on 2026-06-19",
+     "status": "red",
+     "date": "2026-06-19",
+     "evidence": [
+      {
+       "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+       "loc": "row 6 (ocr)",
+       "quote": "Period | June 22 to July 10, 2026 | Time at Temp | 10 min",
+       "role": "log period",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+       "loc": "row 15 (ocr)",
+       "quote": "06/29 | Load D | 200 | 186 | 10 min | KB",
+       "role": "out of tolerance",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+       "loc": "row 16 (ocr)",
+       "quote": "06/30 | Load E | 200 | 184 | 10 min | KB",
+       "role": "out of tolerance",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+       "loc": "row 17 (ocr)",
+       "quote": "07/02",
+       "role": "blank row",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+       "loc": "row 18 (ocr)",
+       "quote": "07/05",
+       "role": "blank row",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+       "loc": "row 19 (ocr)",
+       "quote": "07/08",
+       "role": "blank row",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+       "loc": "sheet 'AMB-210' row 8",
+       "quote": "Op: 40 | Operation: Powder coat black + cure | Work centre: Powder coat | Equipment / gauge: EQ-12 | Notes: Record oven temp on oven log",
+       "role": "routing",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ],
+     "issues": [
+      "No log entry for 2026-06-19 (the day of 'Powder coat'); the log only starts 2026-06-22.",
+      "2026-06-29: actual 186 vs setpoint 200 (-14).",
+      "2026-06-30: actual 184 vs setpoint 200 (-16).",
+      "Blank entries: 2026-07-02, 2026-07-05, 2026-07-08."
+     ],
+     "facts": {
+      "setpoint": 200.0,
+      "rows": 10,
+      "equipment": "EQ-12"
+     }
+    },
+    {
+     "type": "calibration",
+     "title": "Calibration of AV-CAL-008 (Oven thermocouple TC-01)",
+     "status": "red",
+     "date": "2025-12-31",
+     "evidence": [
+      {
+       "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+       "loc": "sheet 'Register' row 12",
+       "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
+       "role": "calibration register",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ],
+     "issues": [
+      "AV-CAL-008 (Oven thermocouple TC-01) was overdue on 2026-06-19 (due 2025-12-31), so the recorded temperatures cannot be trusted."
+     ],
+     "facts": {}
+    },
+    {
+     "type": "investigation",
+     "title": "Investigation: CC-26-007_investigation_notes.docx",
+     "status": "red",
+     "date": "2026-07-15",
+     "evidence": [
+      {
+       "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+       "loc": "para 5",
+       "quote": "Checked powder batch: OK",
+       "role": "investigation",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+       "loc": "para 7",
+       "quote": "Oven log has gaps in early July",
+       "role": "investigation",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+       "loc": "para 8",
+       "quote": "TC-01 thermocouple cal? — check register",
+       "role": "investigation",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+       "loc": "para 9",
+       "quote": "maybe oven running cold (Dale mentioned)",
+       "role": "investigation",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+       "loc": "para 10",
+       "quote": "Conclusion:",
+       "role": "investigation",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ],
+     "issues": [
+      "Investigation looks at early July, but production was 2026-06-15–2026-06-19: wrong time window.",
+      "No conclusion / root cause recorded."
+     ],
+     "facts": {}
+    },
+    {
+     "type": "later_signal",
+     "title": "Same condition reported again (Shift_Notes_week38.docx, 2026-09-14)",
+     "status": "red",
+     "date": "2026-09-14",
+     "evidence": [
+      {
+       "source_file": "06_Quality/Records/Inspection/Shift_Notes_week38.docx",
+       "loc": "para 13",
+       "quote": "Powder oven seems to be running cold again, parts tacky? Kayla to keep an eye on the next batches.",
+       "role": "later report",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "06_Quality/Records/Inspection/Shift_Notes_week38.docx",
+       "loc": "table 2 row 4",
+       "quote": "Powder oven | Seems to be running cold again; parts tacky? | Kayla to monitor",
+       "role": "later report",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ],
+     "issues": [
+      "The process problem was seen again after this job, and no NCR was raised: product processed since then is at risk."
+     ],
+     "facts": {}
+    }
+   ],
+   "issues": [
+    "Customer found nonconforming product in the field.",
+    "Still open 141 days; disposition 'Pending'.",
+    "Note on 'Powder coat' (2026-06-19): 'oven 185?'.",
+    "Ship date conflict: traveller says 2026-06-29, NCR log says 2026-06-30.",
+    "No log entry for 2026-06-19 (the day of 'Powder coat'); the log only starts 2026-06-22.",
+    "2026-06-29: actual 186 vs setpoint 200 (-14).",
+    "2026-06-30: actual 184 vs setpoint 200 (-16).",
+    "Blank entries: 2026-07-02, 2026-07-05, 2026-07-08.",
+    "AV-CAL-008 (Oven thermocouple TC-01) was overdue on 2026-06-19 (due 2025-12-31), so the recorded temperatures cannot be trusted.",
+    "Investigation looks at early July, but production was 2026-06-15–2026-06-19: wrong time window.",
+    "No conclusion / root cause recorded.",
+    "The process problem was seen again after this job, and no NCR was raised: product processed since then is at risk."
+   ],
+   "equipment": {
+    "Laser": "EQ-01",
+    "Robot weld R1": "EQ-08",
+    "Powder coat": "EQ-12"
+   }
+  }
+ ],
+ "blast_radius": [
+  {
+   "id": "BLAST-AV-CAL-001",
+   "source": "AV-CAL-001 Digital caliper 0-150 mm (overdue since 2026-03-15)",
+   "window": {
+    "from": "2026-03-15",
+    "to": "2026-11-28"
+   },
+   "why": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 5",
+     "quote": "ID: AV-CAL-001 | Instrument: Digital caliper 0-150 mm | Used for: General inspection | Interval (months): 12 | Last cal: 2025-03-15 | Due: 2026-03-15 | Status: OVERDUE | Days overdue: 250",
+     "role": "calibration register",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "parts": [],
+   "routing": [],
+   "jobs": [],
+   "customers": [],
+   "direct_use": [
+    {
+     "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+     "loc": "para 18",
+     "quote": "Calibration. 7 instruments are overdue: caliper 0–150 (AV-CAL-001), micrometer 0–25 (-003), height gauge (-005), torque wrench (-006, used on every AMB-220), c…",
+     "role": "direct use",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.1",
+     "quote": "Page 1 Harrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9, Canada 519-555-0188 · o.pritchard@harrowgate.example Supplier Quality Audit Report…",
+     "role": "direct use",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.2",
+     "quote": "Page 2  Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly bench.  Powder-coat curing oven thermocouple TC-01 (calibra…",
+     "role": "direct use",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 11 (ocr)",
+     "quote": "Dimensional | AV-CAL-001 | Per drawing | Pass",
+     "role": "direct use",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "note": "Jobs listed are those with a dated record in the data room; production records are incomplete, so the true exposure can be larger."
+  },
+  {
+   "id": "BLAST-AV-CAL-006",
+   "source": "AV-CAL-006 Torque wrench 20-100 N.m (overdue since 2026-02-28)",
+   "window": {
+    "from": "2026-02-28",
+    "to": "2026-11-28"
+   },
+   "why": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 10",
+     "quote": "ID: AV-CAL-006 | Instrument: Torque wrench 20-100 N.m | Used for: AMB-220 fastener torque | Interval (months): 12 | Last cal: 2025-02-28 | Due: 2026-02-28 | Status: OVERDUE | Days overdue: 265 | Cert…",
+     "role": "calibration register",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "parts": [
+    "AMB-220"
+   ],
+   "routing": [
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-220' row 10",
+     "quote": "Op: 60 | Operation: Torque check fasteners (M12 x 6) | Work centre: Assembly | Equipment / gauge: AV-CAL-006 | Notes: Torque wrench 20-100 N.m",
+     "role": "AMB-220 routed through AV-CAL-006",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "jobs": [
+    {
+     "job": "J-26-0102",
+     "part": "AMB-220",
+     "date": "2026-04-08",
+     "ncr": "NCR-26-007",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 35",
+      "quote": "NCR no.: NCR-26-007 | Opened: 2026-04-08 | Part / item: AMB-220 | Job / PO: J-26-0102 | Source: In-process | Description: Powder run on tube face | Qty: 6 | Disposition: Rework | Owner: S. Iyer | Sta…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0466",
+     "part": "AMB-220",
+     "date": "2026-08-05",
+     "ncr": "NCR-26-015",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 43",
+      "quote": "NCR no.: NCR-26-015 | Opened: 2026-08-05 | Part / item: AMB-220 | Job / PO: J-26-0466 | Source: Final insp. | Description: Grease fitting missing | Qty: 4 | Disposition: Rework | Owner: D. Kowalchuk …",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0533",
+     "part": "AMB-220",
+     "date": "2026-09-10",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) f. overdue? 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142·info@avonbrook.fabieworks.com Business Number 100000001 RT00",
+      "role": "Inspection",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0578",
+     "part": "AMB-220",
+     "date": "2026-10-14",
+     "ncr": "NCR-26-018",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 46",
+      "quote": "NCR no.: NCR-26-018 | Opened: 2026-10-14 | Part / item: AMB-220 | Job / PO: J-26-0578 | Source: Final insp. | Description: Torque stripe missing on 10 pcs | Qty: 10 | Disposition: Re-check / mark | O…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-220",
+     "date": "2026-11-16",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) Inc. 77 Millrace Industrial Road, Stratford, ON N5A 9Z9 Tel. 519-555-0142 · Fax 519-555-0143 · info@avonbrook.fabieworks.com # MEMO — ISO 9001 p",
+      "role": "Memo / letter",
+      "confidence": 0.95,
+      "verified": false
+     }
+    }
+   ],
+   "customers": [
+    {
+     "customer": "Brennick",
+     "evidence": [
+      {
+       "source_file": "02_Sales/Brennick/4500011234_Brennick_PO_2025.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000112…",
+       "role": "AMB-220 on po for Brennick",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "02_Sales/Brennick/4500012877.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000128…",
+       "role": "AMB-220 on po for Brennick",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ]
+    }
+   ],
+   "direct_use": [
+    {
+     "source_file": "06_Quality/Records/Audits/Harrowgate_Supplier_Audit_Report_2026-06-18.pdf",
+     "loc": "p.2",
+     "quote": "Page 2  Torque wrench AV-CAL-006 (calibration due date: 2026-02-28) staged at mechanical assembly bench.  Powder-coat curing oven thermocouple TC-01 (calibra…",
+     "role": "direct use",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 12 (ocr)",
+     "quote": "Bolt Torque | AV-CAL-006 | 80 N·m | Pass",
+     "role": "direct use",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "note": "Jobs listed are those with a dated record in the data room; production records are incomplete, so the true exposure can be larger."
+  },
+  {
+   "id": "BLAST-AV-CAL-007",
+   "source": "AV-CAL-007 Coating thickness gauge (overdue since 2026-04-30)",
+   "window": {
+    "from": "2026-04-30",
+    "to": "2026-11-28"
+   },
+   "why": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 11",
+     "quote": "ID: AV-CAL-007 | Instrument: Coating thickness gauge | Used for: Powder coat | Interval (months): 12 | Last cal: 2025-04-30 | Due: 2026-04-30 | Status: OVERDUE | Days overdue: 204",
+     "role": "calibration register",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "parts": [],
+   "routing": [],
+   "jobs": [],
+   "customers": [],
+   "direct_use": [
+    {
+     "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+     "loc": "p.1 row 13 (ocr)",
+     "quote": "Coating Thickness | AV-CAL-007 | Per spec | Pass",
+     "role": "direct use",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "status": "proposed",
+   "verified": false,
+   "note": "Jobs listed are those with a dated record in the data room; production records are incomplete, so the true exposure can be larger."
+  },
+  {
+   "id": "BLAST-AV-CAL-008",
+   "source": "AV-CAL-008 Oven thermocouple TC-01 (overdue since 2025-12-31)",
+   "window": {
+    "from": "2025-12-31",
+    "to": "2026-11-28"
+   },
+   "why": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 12",
+     "quote": "ID: AV-CAL-008 | Instrument: Oven thermocouple TC-01 | Used for: Powder-coat cure oven EQ-12 | Interval (months): 12 | Last cal: 2024-12-31 | Due: 2025-12-31 | Status: OVERDUE | Days overdue: 324",
+     "role": "calibration register",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "parts": [
+    "AMB-210",
+    "AMB-220",
+    "AMB-240"
+   ],
+   "routing": [
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-210' row 8",
+     "quote": "Op: 40 | Operation: Powder coat black + cure | Work centre: Powder coat | Equipment / gauge: EQ-12 | Notes: Record oven temp on oven log",
+     "role": "AMB-210 routed through EQ-12",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-220' row 11",
+     "quote": "Op: 70 | Operation: Powder coat black + cure | Work centre: Powder coat | Equipment / gauge: EQ-12",
+     "role": "AMB-220 routed through EQ-12",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-240' row 8",
+     "quote": "Op: 40 | Operation: Powder coat steel frame | Work centre: Powder coat | Equipment / gauge: EQ-12",
+     "role": "AMB-240 routed through EQ-12",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "jobs": [
+    {
+     "job": "J-26-0008",
+     "part": "AMB-210",
+     "date": "2026-01-09",
+     "ncr": "NCR-26-001",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 29",
+      "quote": "NCR no.: NCR-26-001 | Opened: 2026-01-09 | Part / item: AMB-210 | Job / PO: J-26-0008 | Source: In-process | Description: Laser burr on slots | Qty: 35 | Disposition: Rework | Owner: T. Lindgren | St…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0041",
+     "part": "AMB-220",
+     "date": "2026-02-17",
+     "ncr": "NCR-26-003",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 31",
+      "quote": "NCR no.: NCR-26-003 | Opened: 2026-02-17 | Part / item: AMB-220 | Job / PO: J-26-0041 | Source: In-process | Description: Bushing press fit loose on 3 pcs | Qty: 3 | Disposition: Rework | Owner: A. M…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0071",
+     "part": "AMB-210",
+     "date": "2026-03-11",
+     "ncr": "NCR-26-005",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 33",
+      "quote": "NCR no.: NCR-26-005 | Opened: 2026-03-11 | Part / item: AMB-210 | Job / PO: J-26-0071 | Source: In-process | Description: Weld spatter - R1 nozzle | Qty: 18 | Disposition: Rework | Owner: D. Kowalchu…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0218",
+     "part": "AMB-240",
+     "date": "2026-03-19",
+     "ncr": "NCR-26-006",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 34",
+      "quote": "NCR no.: NCR-26-006 | Opened: 2026-03-19 | Part / item: AMB-240 | Job / PO: J-26-0218 | Source: In-process | Description: Gusset G14 (Bayline lot, Jan delivery) does not sit flat on frame - gap 1.5-2…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0218",
+     "part": "AMB-240",
+     "date": "2026-03-19",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR-26-006_gusset_misfit.pdf",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) ags is - shim 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142·info@avonbrook.fabieworks.com Business Number 100000001 RT",
+      "role": "NCR / CAR / complaint",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0102",
+     "part": "AMB-220",
+     "date": "2026-04-08",
+     "ncr": "NCR-26-007",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 35",
+      "quote": "NCR no.: NCR-26-007 | Opened: 2026-04-08 | Part / item: AMB-220 | Job / PO: J-26-0102 | Source: In-process | Description: Powder run on tube face | Qty: 6 | Disposition: Rework | Owner: S. Iyer | Sta…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0230",
+     "part": "AMB-210",
+     "date": "2026-05-06",
+     "ncr": "NCR-26-009",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 37",
+      "quote": "NCR no.: NCR-26-009 | Opened: 2026-05-06 | Part / item: AMB-210 | Job / PO: J-26-0230 | Source: In-process | Description: Hole position - brake offset | Qty: 14 | Disposition: Scrap | Owner: K. Bress…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0298",
+     "part": "AMB-240",
+     "date": "2026-06-09",
+     "ncr": "NCR-26-011",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 39",
+      "quote": "NCR no.: NCR-26-011 | Opened: 2026-06-09 | Part / item: AMB-240 | Job / PO: J-26-0298 | Source: Final insp. | Description: Isolator pad orientation reversed | Qty: 12 | Disposition: Rework | Owner: T…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0340",
+     "part": "AMB-210",
+     "date": "2026-06-16",
+     "ncr": "NCR-26-012",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 40",
+      "quote": "NCR no.: NCR-26-012 | Opened: 2026-06-16 | Part / item: AMB-210 | Job / PO: J-26-0340 | Source: In-process | Description: Powder thickness low on edges | Qty: 25 | Disposition: Recoat | Owner: S. Iye…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-210",
+     "date": "2026-07-10",
+     "ncr": "NCR-26-014",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 42",
+      "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-210",
+     "date": "2026-07-15",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) Inc. 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142 · info@avonbrook.fabieworks.com Business Number 100000001 RT0001 (S",
+      "role": "NCR / CAR / complaint",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0466",
+     "part": "AMB-220",
+     "date": "2026-08-05",
+     "ncr": "NCR-26-015",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 43",
+      "quote": "NCR no.: NCR-26-015 | Opened: 2026-08-05 | Part / item: AMB-220 | Job / PO: J-26-0466 | Source: Final insp. | Description: Grease fitting missing | Qty: 4 | Disposition: Rework | Owner: D. Kowalchuk …",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0490",
+     "part": "AMB-240",
+     "date": "2026-08-20",
+     "ncr": "NCR-26-016",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 44",
+      "quote": "NCR no.: NCR-26-016 | Opened: 2026-08-20 | Part / item: AMB-240 | Job / PO: J-26-0490 | Source: In-process | Description: Clevis pin hole misaligned on cover | Qty: 5 | Disposition: Rework | Owner: T…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0533",
+     "part": "AMB-220",
+     "date": "2026-09-10",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) f. overdue? 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142·info@avonbrook.fabieworks.com Business Number 100000001 RT00",
+      "role": "Inspection",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0547",
+     "part": "AMB-240",
+     "date": "2026-09-29",
+     "ncr": "NCR-26-017",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 45",
+      "quote": "NCR no.: NCR-26-017 | Opened: 2026-09-29 | Part / item: AMB-240 | Job / PO: J-26-0547 | Source: In-process | Description: Aluminium cover scratched in assembly | Qty: 6 | Disposition: Pending | Owner…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0578",
+     "part": "AMB-220",
+     "date": "2026-10-14",
+     "ncr": "NCR-26-018",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 46",
+      "quote": "NCR no.: NCR-26-018 | Opened: 2026-10-14 | Part / item: AMB-220 | Job / PO: J-26-0578 | Source: Final insp. | Description: Torque stripe missing on 10 pcs | Qty: 10 | Disposition: Re-check / mark | O…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-220",
+     "date": "2026-11-16",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) Inc. 77 Millrace Industrial Road, Stratford, ON N5A 9Z9 Tel. 519-555-0142 · Fax 519-555-0143 · info@avonbrook.fabieworks.com # MEMO — ISO 9001 p",
+      "role": "Memo / letter",
+      "confidence": 0.95,
+      "verified": false
+     }
+    }
+   ],
+   "customers": [
+    {
+     "customer": "Brennick",
+     "evidence": [
+      {
+       "source_file": "02_Sales/Brennick/4500011234_Brennick_PO_2025.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000112…",
+       "role": "AMB-220 on po for Brennick",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "02_Sales/Brennick/4500012877.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000128…",
+       "role": "AMB-220 on po for Brennick",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ]
+    },
+    {
+     "customer": "Harrowgate",
+     "evidence": [
+      {
+       "source_file": "02_Sales/Harrowgate/HAG-PO-118402_Blanket_2025.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Harrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9 519-555-0188 · s.achterberg@harrowgate.example Blanket Purchase Order PO Number HAG…",
+       "role": "AMB-210 on po for Harrowgate",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "02_Sales/Harrowgate/HAG-PO-121977_blanket2026.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Harrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9 519-555-0188 · s.achterberg@harrowgate.example Blanket Purchase Order PO Number HAG…",
+       "role": "AMB-210 on po for Harrowgate",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ]
+    }
+   ],
+   "direct_use": [],
+   "status": "proposed",
+   "verified": false,
+   "note": "Jobs listed are those with a dated record in the data room; production records are incomplete, so the true exposure can be larger."
+  },
+  {
+   "id": "BLAST-AV-CAL-011",
+   "source": "AV-CAL-011 CMM EQ-15 (manual, used) (never calibrated)",
+   "window": {
+    "from": "2025-09-01",
+    "to": "2026-11-28"
+   },
+   "why": [
+    {
+     "source_file": "06_Quality/Records/Calibration/Calibration_Register_2026.xlsx",
+     "loc": "sheet 'Register' row 15",
+     "quote": "ID: AV-CAL-011 | Instrument: CMM EQ-15 (manual, used) | Used for: First article / AMB-230 | Interval (months): - | Last cal: never | Status: NEVER CALIBRATED | Notes: in use since Sep 2025",
+     "role": "calibration register",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "parts": [
+    "AMB-230"
+   ],
+   "routing": [
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-230' row 9",
+     "quote": "Op: 50 | Operation: Inspection | Work centre: QC | Equipment / gauge: EQ-15 | Notes: CMM (used)",
+     "role": "AMB-230 routed through EQ-15",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "jobs": [
+    {
+     "job": "J-26-0611",
+     "part": "AMB-230",
+     "date": "2026-09-24",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/Records/Inspection/FAI_AMB-230_CMM_printout.pdf",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) Inc. 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142·info@avonbrook.fabieworks.com Business Number 100000001 RT0001 (SAM",
+      "role": "Inspection",
+      "confidence": 0.95,
+      "verified": false
+     }
+    }
+   ],
+   "customers": [
+    {
+     "customer": "Lindqvist & Haag",
+     "evidence": [
+      {
+       "source_file": "02_Sales/LindqvistHaag/LH-BE-2026-0311.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Lindqvist & Haag Industriebedarf GmbHBeispielstraße 14, 28199 Bremen, Germany +49 421 555 0190 · j.ferber@lindqvist-haag.example, t.rehm@lindqvist-haag.…",
+       "role": "AMB-230 on po for Lindqvist & Haag",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "02_Sales/LindqvistHaag/SO-26-0388_Ack_LH.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Avonbrook Precision Works (Example) Inc.77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142 · info@avonbrook.fabieworks.com Business…",
+       "role": "AMB-230 on po for Lindqvist & Haag",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ]
+    }
+   ],
+   "direct_use": [],
+   "status": "proposed",
+   "verified": false,
+   "note": "Jobs listed are those with a dated record in the data room; production records are incomplete, so the true exposure can be larger."
+  },
+  {
+   "id": "BLAST-EQ-12-condition",
+   "source": "Process condition on EQ-12 (out-of-tolerance / repeated reports, from 2026-06-19)",
+   "window": {
+    "from": "2026-06-19",
+    "to": "2026-11-28"
+   },
+   "why": [
+    {
+     "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+     "loc": "row 6 (ocr)",
+     "quote": "Period | June 22 to July 10, 2026 | Time at Temp | 10 min",
+     "role": "log period",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+     "loc": "row 15 (ocr)",
+     "quote": "06/29 | Load D | 200 | 186 | 10 min | KB",
+     "role": "out of tolerance",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Oven_Log_Jun-Jul2026.jpg",
+     "loc": "row 16 (ocr)",
+     "quote": "06/30 | Load E | 200 | 184 | 10 min | KB",
+     "role": "out of tolerance",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Shift_Notes_week38.docx",
+     "loc": "para 13",
+     "quote": "Powder oven seems to be running cold again, parts tacky? Kayla to keep an eye on the next batches.",
+     "role": "later report",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "06_Quality/Records/Inspection/Shift_Notes_week38.docx",
+     "loc": "table 2 row 4",
+     "quote": "Powder oven | Seems to be running cold again; parts tacky? | Kayla to monitor",
+     "role": "later report",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "parts": [
+    "AMB-210",
+    "AMB-220",
+    "AMB-240"
+   ],
+   "routing": [
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-210' row 8",
+     "quote": "Op: 40 | Operation: Powder coat black + cure | Work centre: Powder coat | Equipment / gauge: EQ-12 | Notes: Record oven temp on oven log",
+     "role": "AMB-210 routed through EQ-12",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-220' row 11",
+     "quote": "Op: 70 | Operation: Powder coat black + cure | Work centre: Powder coat | Equipment / gauge: EQ-12",
+     "role": "AMB-220 routed through EQ-12",
+     "confidence": 0.95,
+     "verified": false
+    },
+    {
+     "source_file": "04_Engineering/Routings/Routings_AMB-2xx.xlsx",
+     "loc": "sheet 'AMB-240' row 8",
+     "quote": "Op: 40 | Operation: Powder coat steel frame | Work centre: Powder coat | Equipment / gauge: EQ-12",
+     "role": "AMB-240 routed through EQ-12",
+     "confidence": 0.95,
+     "verified": false
+    }
+   ],
+   "jobs": [
+    {
+     "job": "J-26-0412",
+     "part": "AMB-210",
+     "date": "2026-07-10",
+     "ncr": "NCR-26-014",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 42",
+      "quote": "NCR no.: NCR-26-014 | Opened: 2026-07-10 | Part / item: AMB-210 | Job / PO: J-26-0412 | Source: Customer | Description: Powder coat flaking at edges - Harrowgate complaint CC-26-007 (500 pcs shipped …",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-210",
+     "date": "2026-07-15",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/CC-26-007_investigation_notes.docx",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) Inc. 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142 · info@avonbrook.fabieworks.com Business Number 100000001 RT0001 (S",
+      "role": "NCR / CAR / complaint",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0466",
+     "part": "AMB-220",
+     "date": "2026-08-05",
+     "ncr": "NCR-26-015",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 43",
+      "quote": "NCR no.: NCR-26-015 | Opened: 2026-08-05 | Part / item: AMB-220 | Job / PO: J-26-0466 | Source: Final insp. | Description: Grease fitting missing | Qty: 4 | Disposition: Rework | Owner: D. Kowalchuk …",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0490",
+     "part": "AMB-240",
+     "date": "2026-08-20",
+     "ncr": "NCR-26-016",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 44",
+      "quote": "NCR no.: NCR-26-016 | Opened: 2026-08-20 | Part / item: AMB-240 | Job / PO: J-26-0490 | Source: In-process | Description: Clevis pin hole misaligned on cover | Qty: 5 | Disposition: Rework | Owner: T…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0533",
+     "part": "AMB-220",
+     "date": "2026-09-10",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/Records/Inspection/Final_Inspection_AMB-220_J-26-0533.pdf",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) f. overdue? 77 Millrace Industrial Road, Stratford, ON N5A 9Z9, Canada 519-555-0142·info@avonbrook.fabieworks.com Business Number 100000001 RT00",
+      "role": "Inspection",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0547",
+     "part": "AMB-240",
+     "date": "2026-09-29",
+     "ncr": "NCR-26-017",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 45",
+      "quote": "NCR no.: NCR-26-017 | Opened: 2026-09-29 | Part / item: AMB-240 | Job / PO: J-26-0547 | Source: In-process | Description: Aluminium cover scratched in assembly | Qty: 6 | Disposition: Pending | Owner…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0578",
+     "part": "AMB-220",
+     "date": "2026-10-14",
+     "ncr": "NCR-26-018",
+     "evidence": {
+      "source_file": "06_Quality/Records/NCR_CAR/NCR_Log_2025-2026.xlsx",
+      "loc": "sheet 'NCR Log' row 46",
+      "quote": "NCR no.: NCR-26-018 | Opened: 2026-10-14 | Part / item: AMB-220 | Job / PO: J-26-0578 | Source: Final insp. | Description: Torque stripe missing on 10 pcs | Qty: 10 | Disposition: Re-check / mark | O…",
+      "role": "NCR log",
+      "confidence": 0.95,
+      "verified": false
+     }
+    },
+    {
+     "job": "J-26-0412",
+     "part": "AMB-220",
+     "date": "2026-11-16",
+     "ncr": null,
+     "evidence": {
+      "source_file": "06_Quality/ISO_Project/ISO_Status_Memo_to_Meg_Nov2026.docx",
+      "loc": "p.1",
+      "quote": "Avonbrook Precision Works (Example) Inc. 77 Millrace Industrial Road, Stratford, ON N5A 9Z9 Tel. 519-555-0142 · Fax 519-555-0143 · info@avonbrook.fabieworks.com # MEMO — ISO 9001 p",
+      "role": "Memo / letter",
+      "confidence": 0.95,
+      "verified": false
+     }
+    }
+   ],
+   "customers": [
+    {
+     "customer": "Brennick",
+     "evidence": [
+      {
+       "source_file": "02_Sales/Brennick/4500011234_Brennick_PO_2025.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000112…",
+       "role": "AMB-220 on po for Brennick",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "02_Sales/Brennick/4500012877.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Brennick Material Handling Inc.3300 Example Parkway, Toledo, OH 43699, USA 419-555-0174 · d.whitcombe@brennick.example PURCHASE ORDER po_number 45000128…",
+       "role": "AMB-220 on po for Brennick",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ]
+    },
+    {
+     "customer": "Harrowgate",
+     "evidence": [
+      {
+       "source_file": "02_Sales/Harrowgate/HAG-PO-118402_Blanket_2025.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Harrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9 519-555-0188 · s.achterberg@harrowgate.example Blanket Purchase Order PO Number HAG…",
+       "role": "AMB-210 on po for Harrowgate",
+       "confidence": 0.95,
+       "verified": false
+      },
+      {
+       "source_file": "02_Sales/Harrowgate/HAG-PO-121977_blanket2026.pdf",
+       "loc": "p.1",
+       "quote": "Page 1 Harrowgate Agri-Systems Ltd.1200 Example Line, Woodstock, ON N4S 9Z9 519-555-0188 · s.achterberg@harrowgate.example Blanket Purchase Order PO Number HAG…",
+       "role": "AMB-210 on po for Harrowgate",
+       "confidence": 0.95,
+       "verified": false
+      }
+     ]
+    }
+   ],
+   "direct_use": [],
+   "status": "proposed",
+   "verified": false,
+   "note": "Jobs listed are those with a dated record in the data room; production records are incomplete, so the true exposure can be larger."
+  }
+ ]
+}

@@ -197,7 +197,11 @@ def check_calibration(r: Results):
                 continue
             for seg in d["segments"]:
                 if any(re.search(rf"\b{re.escape(i)}\b", seg["text"]) for i in ids):
+                    # a USE is an inspection record, routing, process log or traveller - not a memo
+                    # or investigation note that merely mentions the instrument
+                    sub = s.by_path[p].get("subtype") or ""
                     if s.by_path[p]["category"] in ("Record", "Engineering", "Report", "Log") and \
+                            not re.search(r"memo|letter|notes|bulletin|NCR|CAR|complaint|management|supplier", sub, re.I) and \
                             not re.search(r"calibration register", seg["text"], re.I):
                         uses.append((p, seg))
                         break
@@ -257,12 +261,13 @@ def check_containment(r: Results):
         if e["category"] != "Record" or not re.search(r"equipment|instrument|gauge|measur|tool", c["quote"], re.I):
             continue
         cdate = s.doc_date(c["source_file"])
-        against = []
+        against, registers = [], []
         for o in bad.values():
-            against.append(ev(o["file"], o["loc"], o["line"], "register still shows it overdue, not withdrawn"))
-            for u in o.get("uses", []):
-                if cdate and u["date"] and u["date"] > str(cdate):
-                    against.append(ev(u["file"], u["loc"], u["quote"], f"used on product {u['date']}, after the claim"))
+            used_after = [u for u in o.get("uses", []) if cdate and u["date"] and u["date"] > str(cdate)]
+            for u in used_after:
+                against.append(ev(u["file"], u["loc"], u["quote"], f"{o['id']} used on product {u['date']}, after the claim"))
+            if used_after:
+                registers.append(ev(o["file"], o["loc"], o["line"], "register still shows it overdue, not withdrawn"))
         # NCRs after the claim on parts whose routing uses an overdue instrument
         routed = defaultdict(set)
         for p, t in s.tables_with(r"^op$|operation", r"equipment|gauge"):
@@ -287,12 +292,14 @@ def check_containment(r: Results):
                               f"(taken {x.get('exif_datetime', '?')}). No legible text: a person must confirm what it shows.",
                               "photo (filename only, weak)", conf=0.4))
         if against:
+            # strongest first: use on product after the claim, later NCRs, photos, then register rows
+            against = against + registers
             r.add("containment", "Containment claim 'quarantined measuring equipment' is contradicted by later records",
                   "major", ["10.2", "7.1.5"],
                   f"{PurePosixPath(c['source_file']).name} (dated {cdate}) states the affected equipment was quarantined. "
                   "The calibration register still lists the instruments as overdue (not withdrawn), and records after "
                   "that date show them still in use on product.",
-                  claim=c, verdict="contradicted", against=against[:14],
+                  claim=c, verdict="contradicted", against=against[:20],
                   action="Physically quarantine and tag the instruments; record the containment with dates and names.")
 
 
@@ -395,10 +402,21 @@ def _cert_expiry(s: Store, path: str):
 
 
 def _cert_scope(s: Store, path: str):
+    """Text after 'Scope' / 'Portée' / 'Alcance' on its line, plus short continuation lines."""
     for sg in s.segments(path):
-        m = re.search(r"(scope(?: of (?:registration|certification))?|portée|alcance)[^:|]*[:|]\s*(.+)", sg["text"], re.I)
-        if m and len(m[2]) > 8:
-            return m[2].strip(" .|"), sg
+        lines = sg["text"].splitlines()
+        for i, ln in enumerate(lines):
+            m = re.search(r"\b(scope|portée|alcance)\b(?:\s+(?:of|de la)\s+\w+)?(?:\s*/\s*\w+)?\s*[:|]?\s*(.*)", ln, re.I)
+            if not m:
+                continue
+            parts = [m[2].strip()] if m[2].strip() else []
+            for nxt in lines[i + 1:i + 4]:
+                if re.search(r"[:|]|certif|registration|registro", nxt, re.I) or len(nxt) > 90:
+                    break
+                parts.append(nxt.strip())
+            scope = re.sub(r"^(registration|certification)\s+", "", " ".join(p for p in parts if p), flags=re.I).strip(" .|")
+            if len(scope) > 8:
+                return scope, sg
     return None, None
 
 
@@ -456,12 +474,13 @@ def check_suppliers(r: Results):
                                     ["8.4"], f"Certificate valid on {s.as_of}.")
                     # scope vs what is bought
                     scope, sseg = _cert_scope(s, ce["path"])
-                    if scope and c.get(com_h):
-                        sc = scope.lower()
+                    # Only compare scopes written in English; another language needs a human reading.
+                    if scope and c.get(com_h) and ce.get("language") in ("en", "mixed", None):
+                        stems = {w[:5] for w in re.findall(r"[a-z]{4,}", scope.lower())}
                         uncovered = []
                         for term in re.split(r",|;|/|\band\b", c[com_h]):
-                            words = [w.rstrip("s") for w in re.findall(r"[a-z]{4,}", term.lower())]
-                            if words and not any(w in sc for w in words):
+                            words = [w[:5] for w in re.findall(r"[a-z]{4,}", term.lower())]
+                            if words and not any(w in stems for w in words):
                                 uncovered.append(term.strip())
                         if uncovered:
                             buys = []
@@ -539,7 +558,7 @@ def check_suppliers(r: Results):
 def check_management_review(r: Results):
     s = r.s
     mr_docs = [e for e in s.inventory if e["path"] in s.docs and
-               re.search(r"management review|mgmt review|\bmr[_ ]", e["path"] + " " + (e.get("title") or ""), re.I)]
+               re.search(r"management[ _-]review|mgmt[ _-]review|(^|[/_ ])mr[_ ]", e["path"] + " " + (e.get("title") or ""), re.I)]
     minutes = [e for e in mr_docs if re.search(r"minutes|decisions|actions agreed", s.text(e["path"]), re.I)
                and not re.search(r"agenda", e["name"], re.I)]
     against, support = [], []
