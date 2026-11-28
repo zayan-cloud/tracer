@@ -119,11 +119,26 @@ def send_message(content: str, *, provider: str, model: str, system: str, purpos
     resp = r.json()
     if not keep_thread:
         _delete_thread(resp.get("thread_id"))
+        # Attachments are indexed as documents; deleting the thread normally removes them,
+        # but make sure (404 = already gone).
+        for att in resp.get("attachments") or []:
+            _delete_document(att.get("document_id"))
     _log_usage(provider, model, purpose, source, resp)
     status = (resp.get("status") or "").upper()
     if status and status != "COMPLETED":
-        raise BackboardError(f"run status {status}")
+        reason = (resp.get("content") or "").strip().replace("\n", " ")[:300]
+        raise BackboardError(f"run status {status}: {reason}" if reason else f"run status {status}")
     return resp
+
+
+def _delete_document(document_id: str | None) -> None:
+    if not document_id:
+        return
+    try:
+        _request("DELETE", f"/documents/{document_id}")
+    except BackboardError as e:
+        if "HTTP 404" not in str(e):
+            print(f"    ! could not delete Backboard document {document_id}: {e}")
 
 
 def _log_usage(provider: str, model: str, purpose: str, source: str, resp: dict) -> None:
