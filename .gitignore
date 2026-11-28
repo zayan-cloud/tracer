@@ -34,3 +34,6 @@ Thumbs.db
 
 # partial extract runs (--only) are for inspection only
 out/*_partial.json
+
+# Ground-truth answer key: stays local, never published
+PROMPT_1.md
