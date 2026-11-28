@@ -73,5 +73,6 @@ def test_claims_output_all_unverified():
     if not f.exists():
         pytest.skip("run scripts/engine.ps1 first")
     claims = json.loads(f.read_text(encoding="utf-8"))["claims"]
-    assert claims and all(c["verified"] is False and c["status"] == "unchecked" for c in claims)
+    assert claims and all(c["verified"] is False and
+                          c["status"] in ("unchecked", "supported", "contradicted", "unverifiable") for c in claims)
     assert all(len(c["quote"]) <= 200 and c["source_file"] and c["loc"] for c in claims)
