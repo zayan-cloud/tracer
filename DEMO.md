@@ -9,7 +9,7 @@ Live site: **https://kdubflow.tech** · Target: **2:55**. The spoken lines total
   saved and human-verified readiness starts at **0%**. Otherwise: **Findings** → Approvals log → **Clear all**.
 - Leave the **Reviewer** box in the top bar **empty**, so the "Who is reviewing?" dialog appears on camera.
 - Open tabs in order: `/`, `/readiness`, `/trails/TRAIL-CC-26-007`, `/equipment`, `/actions`,
-  the GitHub README scrolled to **How it works, in 4 steps** (the diagram), then `/alerts`.
+  the GitHub README scrolled to **How it works in 4 steps** (the diagram), then `/alerts`.
 - Zoom the browser to 110%. Rehearse once with a timer; if you're over 3:00, use the cuts at the bottom.
 
 | # | Part | Time | Words |
@@ -84,7 +84,7 @@ row, and point at **How priority is calculated**.
 
 ## 6. Architecture and trade-offs (2:10 – 2:32)
 
-**Click:** the GitHub README tab, at the **How it works, in 4 steps** diagram.
+**Click:** the GitHub README tab, at the **How it works in 4 steps** diagram.
 
 **Say:**
 > "Under the hood: a Python pipeline reads, checks and traces on the company's machine. OCR is local, so files
