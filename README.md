@@ -92,6 +92,25 @@ flowchart LR
 - ISO 9001 is referenced by clause number and title only, with our own plain-language summaries.
 - The planted test traps are used only in `tests/test_traps.py`, never in the checks.
 
+## Models and services used
+
+| What | Used for | Where it runs |
+|---|---|---|
+| **RapidOCR** (PP-OCR models in ONNX format, run with onnxruntime) | Reading the 28 scans and phone photos (travellers, oven log, certificates, inspection reports) | Locally, on CPU. The models ship inside the pip package, so no image leaves the machine |
+| pypdf, python-docx, openpyxl, icalendar, Pillow | Reading PDFs, Word, Excel, calendar invites and photo metadata | Locally |
+| **Next.js 16** + **Tailwind CSS 4** | The website (statically pre-rendered from the derived JSON) | Built on Vercel |
+| **Vercel** | Hosting [kdubflow.tech](https://kdubflow.tech) | Vercel (serves static pages; no server-side data processing) |
+| Browser `localStorage` | Saving reviewer decisions (with JSON export/import) | The reviewer's browser |
+
+**No language model at runtime.** Every finding, claim check, trail, readiness score, priority, alert and
+draft (CAR response, 8D) comes from deterministic Python rules in `pipeline/`. The same input always gives the
+same output, and the rules are shown on the pages. The code keeps an optional, **off-by-default** path
+(`TRACER_VISION_ENGINE=backboard` in `pipeline/llm.py`) to send scans to a vision model through Backboard.
+The submitted results don't use it.
+
+**Development:** built with **Claude Code** (Anthropic's coding agent, running Claude Opus 5.5) as a pair
+programmer: code, tests, UI work and documentation, with the author reviewing each step and committing it.
+
 ## Run it locally (Windows PowerShell)
 
 The live site needs nothing installed. To rebuild from the raw data:

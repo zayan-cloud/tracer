@@ -1,113 +1,112 @@
 # Tracer: 3-minute demo script
 
-Live site: **https://kdubflow.tech** · Total: about 3:00 (about 430 spoken words at a calm pace).
+Live site: **https://kdubflow.tech** · Target: **2:55**. The spoken lines total 363 words (about
+2:25 at a calm 150 words a minute), which leaves about 30 seconds for clicks, typing your name, and pauses.
 
 ## Before you record
 
 - Use a **fresh browser window** (or a private window) at desktop width (about 1280 px), so no approvals are
-  saved yet and human-verified readiness starts at **0%**. If you've clicked around before, open the
-  **Findings** page and use **Clear all** under the Approvals log.
+  saved and human-verified readiness starts at **0%**. Otherwise: **Findings** → Approvals log → **Clear all**.
 - Leave the **Reviewer** box in the top bar **empty**, so the "Who is reviewing?" dialog appears on camera.
-- Open tabs in this order: Overview `/`, `/readiness`, `/trails/TRAIL-CC-26-007`, `/equipment`, `/actions`, `/alerts`.
-- Zoom the browser to 110% so the text reads well on video.
+- Open tabs in order: `/`, `/readiness`, `/trails/TRAIL-CC-26-007`, `/equipment`, `/actions`,
+  the GitHub README scrolled to **How it works, in 4 steps** (the diagram), then `/alerts`.
+- Zoom the browser to 110%. Rehearse once with a timer; if you're over 3:00, use the cuts at the bottom.
+
+| # | Part | Time | Words |
+|---|---|---|---|
+| 1 | Hook: Overview | 0:00 – 0:22 | 56 |
+| 2 | Live approval: 5.2 Quality policy | 0:22 – 0:42 | 32 + typing your name |
+| 3 | Trail: job J-26-0412 | 0:42 – 1:20 | 86 |
+| 4 | Equipment priorities | 1:20 – 1:42 | 46 |
+| 5 | Action plan + CAR-26-011 draft approval | 1:42 – 2:10 | 49 + opening the draft |
+| 6 | Architecture and trade-offs | 2:10 – 2:32 | 54 (about 22 s) |
+| 7 | Alerts and close | 2:32 – 2:55 | 40 |
 
 ---
 
-## 1. The hook: Overview (0:00 – 0:25)
+## 1. Hook: Overview (0:00 – 0:22)
 
-**Click:** nothing yet. Start on the Overview. Then move the mouse over the **Top findings** list, and stop on
-"Register says a certificate is on file for AV-CAL-006, but none exists".
-
-**Say:**
-> "Small manufacturers getting ready for ISO 9001 have binders full of documents that say the right things.
-> The problem is that a lot of it isn't true. Tracer reads every file in the data room, 193 here, including
-> scans, phone photos and French certificates. It treats every statement as a claim and checks it against the
-> real records. Here the calibration register says a certificate is on file. There isn't one. 45 findings,
-> 24 major, and every one is only a proposal until a person approves it."
-
-**Point at:** the two readiness cards: **AI-estimated 44.6%** next to **Human-verified 0%**.
-
-## 2. A live approval: Readiness, 5.2 Quality policy (0:25 – 0:50)
-
-**Click:** **Readiness** tab → the green tile **5.2 Quality policy** → (right panel) leave the dropdown on
-**Met** → **Confirm** → type your reviewer name (e.g. "Teresa Lindgren") → **Save and continue**.
+**Click:** nothing. Start on the Overview; move the mouse to the first **Top findings** row ("Register says a
+certificate is on file for AV-CAL-006, but none exists"), then to **AI-estimated 44.6%** vs **Human-verified 0%**.
 
 **Say:**
-> "The AI never signs off. On the readiness map, clause 5.2, quality policy, looks met. There's a signed policy
-> on file. But that's the AI's estimate. I check it, confirm it, and Tracer asks who I am, because every decision
-> is logged with a name and a time."
+> "Getting ready for ISO 9001, a small manufacturer's documents say the right things, but often they aren't
+> true. Tracer read all 193 files here, scans and photos included, and checked every claim against the real
+> records. The register says this certificate is on file. It isn't. 45 findings, and none counts until a person
+> approves it."
 
-**Point at:** the top line changing from **Human-verified 0%** to **3.6% (1/28 clauses verified)**, and the ✓ on the tile.
+## 2. Live approval: Readiness, 5.2 Quality policy (0:22 – 0:42)
+
+**Click:** **Readiness** → green tile **5.2 Quality policy** → leave the dropdown on **Met** → **Confirm** →
+type "Teresa Lindgren" → **Save and continue**.
+
+**Say:**
+> "The AI never signs off. Clause 5.2 looks met: there's a signed policy. I confirm it, and Tracer logs my name
+> and the time."
+
+**Point at:** **Human-verified 0% → 3.6% (1/28 clauses verified)** and the ✓ on the tile.
 
 > "Human-verified readiness only moves when a person decides."
 
-## 3. The auditor trail: job J-26-0412 (0:50 – 1:35)
+## 3. Trail: job J-26-0412 (0:42 – 1:20)
 
-**Click:** **Trails** tab → **Complaint CC-26-007** card (or go straight to `/trails/TRAIL-CC-26-007`). The
-**Process log** step is already selected. Then click across the chain left to right: **Complaint** →
-**Traveller** → **Process log** → **Calibration** → **Later signal**.
-
-**Say:**
-> "This is what an auditor does: pick a customer complaint and follow it record by record. Harrowgate found
-> powder coat flaking on 37 parts from job J-26-0412. The traveller says the parts were coated on June 19th,
-> with a handwritten note: 'oven 185?'. The oven log, read from a photo, has no entry for June 19th; it starts
-> on the 22nd. Later entries run 14 to 16 degrees below the 200-degree setpoint. And the oven's thermocouple was
-> overdue for calibration, so even the logged temperatures can't be trusted. Then, in September, the shift
-> notes say the oven is 'running cold again', and nobody raised an NCR."
-
-**Scroll down** to **Blast radius**, the EQ-12 oven condition.
-
-> "Tracer then traces it forward: every job through that oven since June, for two customers. That's the
-> exposure the company doesn't know it has."
-
-## 4. Equipment priorities (1:35 – 2:05)
-
-**Click:** **Equipment** tab. Point at the red card ("**8 of 11 instruments cannot be trusted today**"), then
-the **calibration timeline**. Click the **AV-CAL-008 Oven thermocouple TC-01** row, then scroll to the
-**How priority is calculated** box.
+**Click:** the **Trails** tab (`/trails/TRAIL-CC-26-007`). Click across the chain: **Complaint** →
+**Traveller** → **Process log** → **Calibration** → **Later signal**. Then scroll to **Blast radius**.
 
 **Say:**
-> "7 instruments are past due and one has never been calibrated. The red is how long each one has been
-> overdue. Tracer ranks what to fix first with a rule you can read: days overdue, whether it's used to accept
-> product, linked findings and jobs at risk. The oven thermocouple is number one: 332 days overdue and 17 jobs
-> in its blast radius. There's no AI in this ranking. What the data can't tell us, like how critical each
-> measurement is, is listed and left to a person."
+> "Like an auditor, Tracer follows a customer complaint record by record. Harrowgate found powder coat flaking
+> on job J-26-0412. The traveller says it was coated June 19th, with a note: 'oven 185?'. The oven log, read
+> from a photo, has no entry that day, and later runs are 14 to 16 degrees cold. The oven's thermocouple was
+> overdue for calibration. In September the shift notes say 'running cold again', and nobody raised an NCR. So
+> Tracer traces forward: every job through that oven, for two customers."
 
-## 5. Action plan and approving the CAR-26-011 draft (2:05 – 2:40)
+## 4. Equipment priorities (1:20 – 1:42)
 
-**Click:** **Actions** tab. Point at the **Critical path** (steps 1–5, ending "Stage 1 in March"). Then click
-the **CAR-26-011: corrective action response** card → scroll briefly past the red **Problem** box under
-**Containment** → scroll back up → **Approve draft**.
-
-**Say:**
-> "Findings become a ranked plan, on the company's own timeline: the dates come from the quality
-> coordinator's memo, not from us. The customer's corrective action request is 105 days overdue, so Tracer
-> drafts the response from the evidence. Facts are quoted from files, fixes are marked as proposals, and the
-> blanks, like root cause, are left for a person. And look: it warns us not to send the containment
-> statement, because later inspection records show the 'quarantined' equipment still in use."
-
-**Point at:** the badge changing from **DRAFT · not approved** to **approved by Teresa Lindgren**.
-
-> "Approving the draft doesn't close the finding. That still needs evidence the work was done."
-
-## 6. Alerts, and the close (2:40 – 3:00)
-
-**Click:** **Alerts** tab (shows **16 Red now**). Click **+90 days**, then **Stage 1 (Mar 2027)**.
+**Click:** **Equipment**. Point at the red card (**8 of 11**), then the timeline. Click the **AV-CAL-008**
+row, and point at **How priority is calculated**.
 
 **Say:**
-> "Last, the evidence keeps moving. Today 16 things are red. Pick a date, say the Stage 1 audit in March,
-> and if nothing's fixed, 27 are red: supplier certificates, calibrations, welder tickets, open NCRs."
+> "8 of 11 instruments can't be trusted today. Red is how long each has been overdue. The ranking is a rule you
+> can read: days overdue, used to accept product, linked findings, jobs at risk. The oven thermocouple comes
+> first: 332 days overdue, 17 jobs exposed."
 
-**Click:** back to **Overview** (human-verified now shows **3.6%**).
+## 5. Action plan + CAR-26-011 draft approval (1:42 – 2:10)
 
-> "Tracer: ISO 9001 readiness that doesn't believe the paperwork. It reads everything, checks every claim, and
-> leaves every decision to a person. Thanks."
+**Click:** **Actions**. Point at the **Critical path** (ending "Stage 1 in March"). Open the
+**CAR-26-011** draft → point at the red **Problem** box under **Containment** → scroll up → **Approve draft**.
+
+**Say:**
+> "Findings become a ranked plan on the company's own timeline, taken from their memo. The customer's corrective
+> action is 105 days overdue, so Tracer drafts the reply from the evidence, and warns us: the 'quarantined'
+> equipment was still in use. Blanks like root cause are left for a person."
+
+**Point at:** **DRAFT · not approved → approved by Teresa Lindgren**.
+
+## 6. Architecture and trade-offs (2:10 – 2:32)
+
+**Click:** the GitHub README tab, at the **How it works, in 4 steps** diagram.
+
+**Say:**
+> "Under the hood: a Python pipeline reads, checks and traces on the company's machine. OCR is local, so files
+> never leave. Only derived JSON with short quotes reaches the website on Vercel. The trade-off: rules instead
+> of a language model. It catches less fuzzy stuff, but every result is repeatable and shows its source."
+
+## 7. Alerts and close (2:32 – 2:55)
+
+**Click:** **Alerts** (shows **16 Red now**) → **Stage 1 (Mar 2027)** (shows **27**). Then the **Overview**
+tab, where human-verified now shows **3.6%**.
+
+**Say:**
+> "And evidence keeps moving. Sixteen things are red today. By the Stage 1 audit in March, if nothing's fixed,
+> twenty-seven. Tracer: ISO 9001 readiness that doesn't believe the paperwork. It checks every claim, and leaves
+> every decision to a person."
 
 ---
 
-## If something goes wrong on camera
+## If you run long or something goes wrong
 
-- **No name dialog appeared:** a reviewer name was already saved. Carry on, since the approval still logs it.
+- **Over 3:00 in rehearsal:** in part 3, skip the September sentence (about 8 s). In part 4, drop the second
+  sentence (about 5 s). Keep the approval, the CAR draft and the architecture part: the judges look for those.
+- **No name dialog appeared:** a reviewer name was already saved. Carry on, since the approval is still logged.
 - **Human-verified didn't start at 0%:** Findings → Approvals log → **Clear all** → **Clear N decisions**, then re-record.
-- **Already approved the CAR draft in a test run:** click **Undo** on the draft page before recording.
-- **Running long:** cut the Equipment scroll to the priority box (section 4) to about 15 seconds; keep the trail and the approval.
+- **CAR draft already approved from a test run:** click **Undo** on the draft page first.
