@@ -26,7 +26,7 @@ On the Avonbrook data it finds **45 findings (24 major)** and **8 claims that ch
 complaint CC-26-007 to the step where the trail breaks: the oven log is missing for the day the parts were
 coated, and the oven's thermocouple was overdue for calibration.
 
-## How it works, in 4 steps
+## How it works in 4 steps
 
 1. **Read.** Every file is hashed against the manifest, classified, and parsed with the right extractor. Scans
    and photos go through local OCR. Each piece of text keeps its file, page/sheet/row, and confidence.
