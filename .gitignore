@@ -41,3 +41,6 @@ PROMPT_2.md
 
 # Playwright MCP scratch output
 .playwright-mcp/
+
+# Demo video renders (large; not committed)
+/video/
