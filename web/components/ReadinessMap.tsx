@@ -89,7 +89,7 @@ export default function ReadinessMap({ clauses, findings, aiPct, method }: {
           </ul>
         </div>
         <div>
-          <div className="text-[11px] uppercase tracking-wide text-neutral-500 mb-1">Evidence documents ({c.evidence_count})</div>
+          <div className="text-[11px] uppercase tracking-wide text-neutral-500 mb-1">Evidence documents ({c.evidence.length})</div>
           <ul className="text-xs text-neutral-700 space-y-0.5">
             {c.evidence.map((e) => <li key={e.path} className="break-all">{e.path.split("/").pop()} <span className="text-neutral-400">· {e.subtype}</span></li>)}
             {c.evidence.length === 0 && <li className="text-neutral-400">No documents of the expected kind</li>}
