@@ -56,7 +56,7 @@ flowchart LR
 ## What's on the site
 
 | Page | What it shows |
-|---|---|
+
 | **Overview** | Readiness (AI-estimated vs human-verified), one example of each kind of problem, the complaint trail, equipment status |
 | **Findings** | Each finding with the claim and the evidence side by side; Approve / Edit / Reject; approvals log with export/import |
 | **Readiness** | ISO 9001 clauses 4–10 as Met / Partly / Missing, with why; a person can confirm each clause |
