@@ -3,7 +3,7 @@
     python -m pipeline.readiness
 
 For each clause: which documents are evidence for it (by type), which findings hit it,
-and a status: Met / Partly / Missing. The percentages are "AI-estimated"; the
+and a status: Met / Partly / Missing. The percentages are rule-based estimates; the
 "human-verified" percentage starts at 0 and only rises when a person approves findings
 in the website (the site recomputes it from its approvals).
 
@@ -84,7 +84,7 @@ def run():
         elif hits:
             status, why = "Partly", f"Evidence exists, but {len(hits)} open finding(s) ({len(majors)} major)."
         else:
-            status, why = "Met", "Evidence found and no open findings (AI estimate; confirm by sampling)."
+            status, why = "Met", "Evidence found and no open findings (rule-based estimate; confirm by sampling)."
         ev_list = [{"path": e["path"], "category": e["category"], "subtype": e.get("subtype")} for e in evid[:12]]
         if in_manual:
             ev_list.insert(0, {"path": manuals[-1]["path"], "category": "Manual", "subtype": f"draft section {cid}"})
@@ -96,11 +96,11 @@ def run():
     top = [c for c in clauses if c["id"].count(".") <= 1]
     ai = round(100 * sum(score[c["status"]] for c in top) / len(top), 1)
     out = {"as_of": config.AS_OF.isoformat(), "ai_estimated_pct": ai, "human_verified_pct": 0.0,
-           "method": "Met=1, Partly=0.5, Missing=0 averaged over clauses 4.1-10.3. AI-estimated only; a quality "
+           "method": "Met=1, Partly=0.5, Missing=0 averaged over clauses 4.1-10.3. Rule-based estimate only; a quality "
                      "professional must confirm each clause.", "clauses": clauses}
     (config.OUT_DIR / "readiness.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     from collections import Counter
-    print(f"Readiness | AI-estimated {ai}% | human-verified 0% | {dict(Counter(c['status'] for c in clauses))}")
+    print(f"Readiness | rule-based estimate {ai}% | human-verified 0% | {dict(Counter(c['status'] for c in clauses))}")
     for c in clauses:
         print(f"  {c['id']:6s} {c['status']:8s} {c['title'][:50]:50s} findings={len(c['findings'])} evidence={c['evidence_count']}")
     return out
