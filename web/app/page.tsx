@@ -70,14 +70,14 @@ export default function Overview() {
       <section>
         <h1 className="text-2xl font-semibold tracking-tight">ISO 9001 readiness that doesn’t believe the paperwork</h1>
         <p className="text-sm text-neutral-600 mt-1 max-w-3xl">
-          Tracer read all {coverage.total_files} files in the data room, turned what documents say about the quality
+          Tracer read {coverage.parsed} of the {coverage.total_files} files in the data room, turned what documents say about the quality
           system into claims, and checked each claim against primary evidence: certificates, logs, travellers, emails,
           photos. Contradictions and confirmations are shown side by side, and a person decides on every one.
         </p>
       </section>
 
       <section className="grid grid-cols-2 lg:grid-cols-4 gap-3">
-        <Stat label="AI-estimated readiness" value={`${readiness.ai_estimated_pct}%`}
+        <Stat label="Estimated readiness (rule-based)" value={`${readiness.ai_estimated_pct}%`}
               sub={`${statusCount.Met ?? 0} met · ${statusCount.Partly ?? 0} partly · ${statusCount.Missing ?? 0} missing`} />
         <Card className="p-4"><HumanVerified clauses={readiness.clauses} aiPct={readiness.ai_estimated_pct} /></Card>
         <Stat label="Findings (proposed)" value={findingsSummary.findings}
