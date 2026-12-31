@@ -137,7 +137,7 @@ export function ReviewerDialog({ onSave, onCancel }: { onSave: (name: string) =>
       <form onSubmit={(e) => { e.preventDefault(); if (name.trim()) onSave(name.trim()); }}
             className="bg-white rounded-lg shadow-xl w-full max-w-sm p-5 space-y-3">
         <h2 id="reviewer-title" className="font-semibold">Who is reviewing?</h2>
-        <p className="text-sm text-neutral-600">Every decision is logged with the reviewer’s name and time. The AI never approves its own findings.</p>
+        <p className="text-sm text-neutral-600">Every decision is logged with the reviewer’s name and time. Tracer never approves its own findings.</p>
         <label className="block text-xs text-neutral-600">Your name
           <input ref={ref} value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Teresa Lindgren"
                  className="mt-1 w-full border border-neutral-300 rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-neutral-400" />
@@ -215,7 +215,7 @@ export default function FindingsBrowser({ findings, verified, clauses, aiPct }: 
       <Card className={`p-3 flex flex-wrap items-center gap-x-6 gap-y-2 transition-colors duration-500 ${flash ? "bg-emerald-50 border-emerald-300" : ""}`}>
         <div>
           <div className="text-xs text-neutral-500">Human-verified readiness</div>
-          <div className="text-xl font-semibold tabular-nums">{ready ? h.pct : 0}% <span className="text-sm font-normal text-neutral-500">of {aiPct}% AI-estimated</span></div>
+          <div className="text-xl font-semibold tabular-nums">{ready ? h.pct : 0}% <span className="text-sm font-normal text-neutral-500">of {aiPct}% estimated by rules</span></div>
         </div>
         <div className="text-sm text-neutral-600"><b className="tabular-nums">{ready ? h.confirmed : 0}</b> of {h.total} clauses verified</div>
         <div className="text-sm text-neutral-600"><b className="tabular-nums">{ready ? reviewed : 0}</b> of {findings.length} findings reviewed</div>

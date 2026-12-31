@@ -57,7 +57,7 @@ flowchart LR
 
 | Page | What it shows |
 
-| **Overview** | Readiness (AI-estimated vs human-verified), one example of each kind of problem, the complaint trail, equipment status |
+| **Overview** | Readiness (rule-based estimate vs human-verified), one example of each kind of problem, the complaint trail, equipment status |
 | **Findings** | Each finding with the claim and the evidence side by side; Approve / Edit / Reject; approvals log with export/import |
 | **Readiness** | ISO 9001 clauses 4–10 as Met / Partly / Missing, with why; a person can confirm each clause |
 | **Trails** | Complaint CC-26-007 followed record by record; blast radius of each overdue instrument and the cold oven |
@@ -71,7 +71,7 @@ flowchart LR
 - Every finding, draft and readiness score starts as **proposed / DRAFT** with `verified=false`.
 - The first decision asks for the reviewer's name. Each decision is logged with who, when, and before → after.
 - **Human-verified readiness** counts a clause only when all its findings are reviewed or a person confirms it.
-  It starts at 0% and rises as the reviewer works, separate from the 44.6% AI estimate.
+  It starts at 0% and rises as the reviewer works, separate from the 44.6% rule-based estimate.
 - Drafts (CAR response, 8D) separate what is **quoted from a file**, what is **proposed**, what is a
   **problem to fix first**, and what a **person must complete**. Approving a draft does not close the
   finding: that needs evidence the action was done.

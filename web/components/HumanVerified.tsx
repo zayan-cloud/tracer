@@ -33,7 +33,7 @@ export default function HumanVerified({ clauses, aiPct }: { clauses: Clause[]; a
       <div className="text-xs text-neutral-500">Human-verified readiness</div>
       <div className="text-2xl font-semibold mt-1 tabular-nums">{ready ? `${h.pct}%` : "–"}</div>
       {aiPct !== undefined && (
-        <div className="h-1.5 bg-neutral-100 rounded mt-2 overflow-hidden" title={`AI estimate ${aiPct}%`}>
+        <div className="h-1.5 bg-neutral-100 rounded mt-2 overflow-hidden" title={`Rule-based estimate ${aiPct}%`}>
           <div className="h-full bg-emerald-600 transition-all duration-500" style={{ width: `${Math.min(100, (100 * (ready ? h.pct : 0)) / Math.max(aiPct, 1))}%` }} />
         </div>
       )}
