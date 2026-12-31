@@ -35,7 +35,7 @@ export default function ReadinessMap({ clauses, findings, aiPct, method }: {
     <div className="grid lg:grid-cols-[1fr_24rem] gap-4 items-start">
       <div className="space-y-3">
         <div className="flex gap-6 text-sm">
-          <div><span className="text-neutral-500">AI-estimated</span> <b className="tabular-nums">{aiPct}%</b></div>
+          <div><span className="text-neutral-500">Rule-based estimate</span> <b className="tabular-nums">{aiPct}%</b></div>
           <div><span className="text-neutral-500">Human-verified</span> <b className="tabular-nums">{ready ? h.pct : 0}%</b>
             <span className="text-neutral-500 text-xs"> ({h.confirmed}/{h.total} clauses verified)</span></div>
         </div>
@@ -73,7 +73,7 @@ export default function ReadinessMap({ clauses, findings, aiPct, method }: {
           <p className="text-sm text-neutral-600 mt-1">{c.summary}</p>
         </div>
         <div className="text-sm">
-          <span className={`text-xs px-2 py-0.5 rounded ${STATUS_STYLE[c.status]}`}>AI: {c.status}</span>
+          <span className={`text-xs px-2 py-0.5 rounded ${STATUS_STYLE[c.status]}`}>Estimate: {c.status}</span>
           <p className="text-xs text-neutral-600 mt-1">{c.why}</p>
         </div>
         <div>
