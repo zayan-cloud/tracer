@@ -27,11 +27,11 @@ Live site: **https://kdubflow.tech** · Target: **2:55**. The spoken lines total
 ## 1. Hook: Overview (0:00 – 0:22)
 
 **Click:** nothing. Start on the Overview; move the mouse to the first **Top findings** row ("Register says a
-certificate is on file for AV-CAL-006, but none exists"), then to **AI-estimated 44.6%** vs **Human-verified 0%**.
+certificate is on file for AV-CAL-006, but none exists"), then to **Rule-based estimate 44.6%** vs **Human-verified 0%**.
 
 **Say:**
 > "Getting ready for ISO 9001, a small manufacturer's documents say the right things, but often they aren't
-> true. Tracer read all 193 files here, scans and photos included, and checked every claim against the real
+> true. Tracer read 172 of the 193 files here, scans and photos included, and checked their claims against the real
 > records. The register says this certificate is on file. It isn't. 45 findings, and none counts until a person
 > approves it."
 
