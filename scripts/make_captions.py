@@ -16,8 +16,8 @@ OUT = ROOT / "video"
 
 NARRATION = {
     "overview": "Getting ready for ISO 9001, a small manufacturer's documents say the right things, but often they "
-                "aren't true. Tracer reads every file and checks every claim against the real records.",
-    "how_it_works": "Tracer read all 193 files here: PDFs, scans, phone photos, spreadsheets and emails. OCR runs "
+                "aren't true. Tracer reads the files and checks their claims against the real records.",
+    "how_it_works": "Tracer read 172 of the 193 files here: PDFs, scans, phone photos, spreadsheets and emails. OCR runs "
                     "locally, so files never leave the company; only short quotes reach this website. The trade-off: "
                     "rules instead of a language model, so every result is repeatable and shows its source.",
     "finding": "Here's a typical finding. The calibration register says a certificate is on file for this torque "
